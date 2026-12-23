@@ -1,0 +1,394 @@
+{
+ "senat91": {
+  "motiv": "Kreml, Senatspalast mit Flagge der UdSSR",
+  "datum": "Sommer 1991",
+  "urheber": "fdecomite",
+  "urheberOriginal": "fdecomite",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ACCCP_1991_%284377694817%29.jpg",
+  "datei": "CCCP 1991 (4377694817).jpg",
+  "credit": "CCCP 1991 Uploaded by tm",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 1.0,
+   "mix": [
+    0.62,
+    0.3,
+    0.08
+   ],
+   "contrast": 1.2,
+   "mask": "senat91_sky.png",
+   "maskClip": [
+    0.4,
+    0.7
+   ],
+   "spot": [
+    0.38,
+    0.57,
+    0.44,
+    0.64
+   ],
+   "dimBg": 0.42
+  }
+ },
+ "akte": {
+  "motiv": "Akte über das Einholen der Flagge der UdSSR",
+  "datum": "25.12.1991",
+  "urheber": "Kommandantur des Moskauer Kremls (amtliches Dokument)",
+  "urheberOriginal": "Официальный документ",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3A%D0%90%D0%BA%D1%82_%D1%81%D0%BF%D1%83%D1%81%D0%BA%D0%B0_%D1%84%D0%BB%D0%B0%D0%B3%D0%B0_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%BD%D0%B0%D0%B4_%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D0%B5%D0%BC_%D0%B8_%D0%BF%D0%BE%D0%B4%D0%BD%D1%8F%D1%82%D0%B8%D0%B8_%D1%84%D0%BB%D0%B0%D0%B3%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_25_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+  "datei": "Акт спуска флага СССР над Кремлем и поднятии флага России 25 декабря 2021 года.jpg",
+  "credit": "Историк. - 2021. - № 12 (84). - С. 72.",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.75,
+   "contrast": 1.35,
+   "local": 1.4,
+   "clip": [
+    1,
+    97
+   ],
+   "width": 2000
+  }
+ },
+ "lenin22": {
+  "motiv": "Lenin und Rykow",
+  "datum": "1922",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AAlexei_Rykov_and_Vladimir_Lenin.jpg",
+  "datei": "Alexei Rykov and Vladimir Lenin.jpg",
+  "credit": "The first known publication Krasnay Niva issue #4 dated Jan 23 1927",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 1.0,
+   "contrast": 1.1,
+   "mask": "lenin22_union.png",
+   "width": 1500
+  }
+ },
+ "kongress89": {
+  "motiv": "Gorbatschow, 1. Kongress der Volksdeputierten",
+  "datum": "1989",
+  "urheber": "Sergey Subbotin / RIA Novosti",
+  "urheberOriginal": "Sergey Subbotin / Сергей Субботин",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #821412 / Sergey Subbotin / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_821412_1st_Congress_of_People%27s_Deputies_of_USSR.jpg",
+  "datei": "RIAN archive 821412 1st Congress of People's Deputies of USSR.jpg",
+  "credit": "RIA Novosti archive, image #821412, http://visualrian.ru/ru/site/gallery/#821412 35 mm film / 35 мм негатив",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.95,
+   "contrast": 1.15,
+   "local": 0.3
+  }
+ },
+ "balt_molet": {
+  "motiv": "Baltischer Weg, Region Molėtai, Litauen",
+  "datum": "23.08.1989",
+  "urheber": "Saulius Gruodis / Litauisches Zentrales Staatsarchiv",
+  "urheberOriginal": "Photographer Saulius Gruodis. Lithuanian State Central Archives.",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ABaltic_Way_%28Mol%C4%97tai_Region%2C_Lithuania%29.jpg",
+  "datei": "Baltic Way (Molėtai Region, Lithuania).jpg",
+  "credit": "https://ltmkm.lt/revoliucija/exhibitions/1989/ (direct link: https://ltmkm.lt/revoliucija/wp-content/uploads/2020/12/13.-0-129603.jpg)",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.9,
+   "contrast": 1.15,
+   "width": 2700
+  }
+ },
+ "panzer_wh": {
+  "motiv": "Panzer am Weißen Haus, Moskau",
+  "datum": "20.08.1991",
+  "urheber": "Ole Husby",
+  "urheberOriginal": "Ole Husby from Melhus, Norway",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ATanks_by_the_White_House_%288000381755%29.jpg",
+  "datei": "Tanks by the White House (8000381755).jpg",
+  "credit": "Tanks by the White House",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.8,
+   "contrast": 1.25,
+   "mask": "panzer_wh_isnet-general-use.png",
+   "maskClip": [
+    0.35,
+    0.75
+   ]
+  }
+ },
+ "panzer104": {
+  "motiv": "Panzer in Moskau",
+  "datum": "19.08.1991",
+  "urheber": "Ivan Simochkin",
+  "urheberOriginal": "Ivan Simochkin",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AT-72_tank_in_Moscow%2C_August_1991.jpg",
+  "datei": "T-72 tank in Moscow, August 1991.jpg",
+  "credit": "АВГУСТ 1991",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 1.0,
+   "contrast": 1.2
+  }
+ },
+ "jelzin_fahne": {
+  "motiv": "Jelzin nach dem Putsch, Moskau",
+  "datum": "22.08.1991",
+  "urheber": "ITAR-TASS",
+  "urheberOriginal": "ITAR-TASS",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "Kremlin.ru",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ABoris_Yeltsin_22_August_1991-1.jpg",
+  "datei": "Boris Yeltsin 22 August 1991-1.jpg",
+  "credit": "FIRST RUSSIAN PRESIDENT. In Memory of Boris Yeltsin. - ПЕРВЫЙ ПРЕЗИДЕНТ РОССИИ. Памяти Бориса Ельцина",
+  "grade": {
+   "pal": "rot",
+   "gamma": 1.0,
+   "contrast": 1.2,
+   "mask": "jelzin_fahne_isnet-general-use.png"
+  }
+ },
+ "viskuli_sign": {
+  "motiv": "Unterzeichnung in Wiskuli, Belarus",
+  "datum": "08.12.1991",
+  "urheber": "U. Ivanov / RIA Novosti",
+  "urheberOriginal": "U. Ivanov / Ю. Иванов",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #848095 / U. Ivanov / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg",
+  "datei": "RIAN archive 848095 Signing the Agreement to eliminate the USSR and establish the Commonwealth of Independent States.jpg",
+  "credit": "RIA Novosti archive, image #848095, http://visualrian.ru/ru/site/gallery/#848095 35 mm film / 35 мм негатив",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.6,
+   "contrast": 1.2,
+   "local": 0.35,
+   "width": 2900,
+   "lift": 0.03
+  }
+ },
+ "alma_egemen": {
+  "motiv": "Alma-Ata",
+  "datum": "21.12.1991",
+  "urheber": "EgemenMedia",
+  "urheberOriginal": "EgemenMedia",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AEgemen_Archive_Nazarbayev_and_CIS_leaders.jpg",
+  "datei": "Egemen Archive Nazarbayev and CIS leaders.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.9,
+   "contrast": 1.15,
+   "local": 0.2,
+   "width": 2400
+  }
+ },
+ "alma_heads": {
+  "motiv": "Krawtschuk, Nasarbajew, Jelzin, Schuschkewitsch in Alma-Ata",
+  "datum": "21.12.1991",
+  "urheber": "Dmitryi Donskoy / RIA Novosti",
+  "urheberOriginal": "Dmitryi Donskoy / Дмитрий Донской",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #41059 / Dmitryi Donskoy / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_41059_CIS_heads_of_state.jpg",
+  "datei": "RIAN archive 41059 CIS heads of state.jpg",
+  "credit": "RIA Novosti archive, image #41059, http://visualrian.ru/ru/site/gallery/#41059 35 mm film / 35 мм негатив",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.72,
+   "contrast": 1.2,
+   "local": 0.3,
+   "mask": "alma_heads_isnet-general-use.png",
+   "maskClip": [
+    0.15,
+    0.6
+   ]
+  }
+ },
+ "gorbi91": {
+  "motiv": "Michail Gorbatschow",
+  "datum": "24.10.1991",
+  "urheber": "Leo Medvedev",
+  "urheberOriginal": "Leo Medvedev/Лев Леонидович Медведев",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "Leo Medvedev/Лев Леонидович Медведев",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AGorbachevMS.jpg",
+  "datei": "GorbachevMS.jpg",
+  "credit": "Leo Medvedev’s Archive",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.86,
+   "contrast": 1.12,
+   "mask": "gorbi91_u2net_human_seg.png",
+   "maskClip": [
+    0.3,
+    0.7
+   ],
+   "width": 1500
+  }
+ },
+ "rat_sitzung": {
+  "motiv": "Oberster Sowjet der UdSSR, letzte Sitzungstage",
+  "datum": "24.12.1991",
+  "urheber": "Alexander Makarov / RIA Novosti",
+  "urheberOriginal": "Alexander Makarov / Александр Макаров",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #469069 / Alexander Makarov / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_469069_Final_session_of_the_Council_for_Nationalities_of_the_USSR_Supreme_Soviet.jpg",
+  "datei": "RIAN archive 469069 Final session of the Council for Nationalities of the USSR Supreme Soviet.jpg",
+  "credit": "RIA Novosti archive, image #469069, http://visualrian.ru/ru/site/gallery/#469069 35 mm slide / 35 мм слайд",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.6,
+   "contrast": 1.2,
+   "local": 0.4
+  }
+ },
+ "wappen": {
+  "motiv": "Staatswappen der UdSSR, Moskau",
+  "datum": "1991",
+  "urheber": "fdecomite",
+  "urheberOriginal": "fdecomite",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ACCCP_1991_%284377709079%29.jpg",
+  "datei": "CCCP 1991 (4377709079).jpg",
+  "credit": "CCCP 1991 Uploaded by tm",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.85,
+   "contrast": 1.25,
+   "local": 0.4,
+   "mask": "wappen_isnet-general-use.png",
+   "maskClip": [
+    0.1,
+    0.4
+   ],
+   "crop": [
+    0.27,
+    0.1,
+    0.63,
+    0.7
+   ],
+   "width": 1900
+  }
+ },
+ "lenin_wache": {
+  "motiv": "Lenin-Mausoleum, Moskau",
+  "datum": "1991",
+  "urheber": "fdecomite",
+  "urheberOriginal": "fdecomite",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ABack_in_the_USSR_%284368077959%29.jpg",
+  "datei": "Back in the USSR (4368077959).jpg",
+  "credit": "Back in the USSR Uploaded by tm",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.85,
+   "contrast": 1.2
+  }
+ },
+ "panzer_blume": {
+  "motiv": "Soldaten in Moskau",
+  "datum": "20.08.1991",
+  "urheber": "Ole Husby",
+  "urheberOriginal": "Ole Husby from Melhus, Norway",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AYeltsin%27s_soldiers_%288000382201%29.jpg",
+  "datei": "Yeltsin's soldiers (8000382201).jpg",
+  "credit": "Yeltsin's soldiers",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.95,
+   "contrast": 1.2
+  }
+ },
+ "gum92": {
+  "motiv": "Kantine im GUM, Moskau",
+  "datum": "1992",
+  "urheber": "Much Ramblings",
+  "urheberOriginal": "Much Ramblings",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AQueuing_for_Lunch_in_GUM.jpg",
+  "datei": "Queuing for Lunch in GUM.jpg",
+  "credit": "https://www.flickr.com/photos/48837722@N04/8444269823/",
+  "grade": {
+   "pal": "glut",
+   "gamma": 0.9,
+   "contrast": 1.2
+  }
+ },
+ "banner92": {
+  "motiv": "Straßenhandel, Arbat, Moskau",
+  "datum": "Dezember 1992",
+  "urheber": "Much Ramblings",
+  "urheberOriginal": "Much Ramblings",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ASelling_Old_Communist_Banners.jpg",
+  "datei": "Selling Old Communist Banners.jpg",
+  "credit": "https://www.flickr.com/photos/48837722@N04/8316789685/",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.95,
+   "contrast": 1.15,
+   "mix": [
+    0.2,
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "vilnius_soldaten": {
+  "motiv": "Pressehaus Vilnius",
+  "datum": "Januar 1991",
+  "urheber": "Paulius Lileikis / Litauisches Zentrales Staatsarchiv",
+  "urheberOriginal": "Photographer Paulius Lileikis. Lithuanian Central State Archives.",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AUnarmed_civilians_defend_the_Lithuanian_Press_House_from_Soviet_army_paratroopers%2C_January_1991%2C_Vilnius%2C_Lithuania.jpg",
+  "datei": "Unarmed civilians defend the Lithuanian Press House from Soviet army paratroopers, January 1991, Vilnius, Lithuania.jpg",
+  "credit": "https://ltmkm.lt/revoliucija/exhibitions/1991/ (direct link: https://ltmkm.lt/revoliucija/wp-content/uploads/2020/12/3.-0-108094.jpg)",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.9,
+   "contrast": 1.2
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "25. Dezember 1991.",
+   "spoken": "Fünfundzwanzigster Dezember neunzehnhunderteinundneunzig.",
+   "a": 0,
+   "b": 3.205,
+   "gap": 0.207
+  },
+  {
+   "text": "Über dem Kreml wird die rote Flagge eingeholt.",
+   "spoken": "Über dem Kreml wird die rote Flagge eingeholt.",
+   "a": 3.81,
+   "b": 6.375,
+   "gap": 0.25
+  },
+  {
+   "text": "Doch formell endet die Sowjetunion erst einen Tag später.",
+   "spoken": "Doch formell endet die Sowjetunion erst einen Tag später.",
+   "a": 6.895,
+   "b": 10.47,
+   "gap": 0.3
+  },
+  {
+   "text": "Warum?",
+   "spoken": "Warum?",
+   "a": 11.01,
+   "b": 11.49,
+   "gap": 0.25
+  },
+  {
+   "text": "1922 gründen vier Republiken die Union.",
+   "spoken": "Neunzehnhundertzweiundzwanzig gründen vier Republiken die Union.",
+   "a": 12.43,
+   "b": 16.025,
+   "gap": 0.5,
+   "snap": 0.5
+  },
+  {
+   "text": "Später sind es fünfzehn.",
+   "spoken": "Später sind es fünfzehn.",
+   "a": 16.4,
+   "b": 17.96,
+   "gap": 0.24
+  },
+  {
+   "text": "Dann öffnet Gorbatschow das Land.",
+   "spoken": "Dann öffnet Gorbatschow das Land.",
+   "a": 18.525,
+   "b": 20.36,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Viele wollen mehr:",
+   "spoken": "Viele wollen mehr:",
+   "a": 20.745,
+   "b": 21.8,
+   "gap": 0.22
+  },
+  {
+   "text": "Unabhängigkeit.",
+   "spoken": "Unabhängigkeit.",
+   "a": 22.165,
+   "b": 23.145,
+   "gap": 0.22
+  },
+  {
+   "text": "Im August rollen Panzer durch Moskau.",
+   "spoken": "Im August rollen Panzer durch Moskau.",
+   "a": 23.74,
+   "b": 25.85,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Der Putsch scheitert.",
+   "spoken": "Der Putsch scheitert.",
+   "a": 26.225,
+   "b": 27.405,
+   "gap": 0.22
+  },
+  {
+   "text": "Danach geht eine Republik nach der anderen.",
+   "spoken": "Danach geht eine Republik nach der anderen.",
+   "a": 27.835,
+   "b": 30.35,
+   "gap": 0.24
+  },
+  {
+   "text": "Am 8. Dezember erklären Russland, die Ukraine und Belarus die Union für beendet.",
+   "spoken": "Am achten Dezember erklären Russland, die Ukraine und Belarus die Union für beendet.",
+   "a": 30.785,
+   "b": 36.09,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "In Alma-Ata folgen acht weitere.",
+   "spoken": "In Alma-Ata folgen acht weitere.",
+   "a": 36.49,
+   "b": 38.675,
+   "gap": 0.24
+  },
+  {
+   "text": "25. Dezember.",
+   "spoken": "Fünfundzwanzigster Dezember.",
+   "a": 39.585,
+   "b": 41.055,
+   "gap": 0.48,
+   "snap": 0.5
+  },
+  {
+   "text": "Gorbatschow tritt vor die Kamera.",
+   "spoken": "Gorbatschow tritt vor die Kamera.",
+   "a": 41.565,
+   "b": 43.29,
+   "gap": 0.28
+  },
+  {
+   "text": "Und tritt zurück.",
+   "spoken": "Und tritt zurück.",
+   "a": 43.85,
+   "b": 44.925,
+   "gap": 0.5
+  },
+  {
+   "text": "Die rote Flagge sinkt.",
+   "spoken": "Die rote Flagge sinkt.",
+   "a": 45.375,
+   "b": 46.765,
+   "gap": 0.8,
+   "snap": 0.5
+  },
+  {
+   "text": "Russlands Trikolore steigt auf.",
+   "spoken": "Russlands Trikolore steigt auf.",
+   "a": 47.13,
+   "b": 49.07,
+   "gap": 0.35
+  },
+  {
+   "text": "Am Tag danach stellt der Rat der Republiken fest:",
+   "spoken": "Am Tag danach stellt der Rat der Republiken fest:",
+   "a": 49.585,
+   "b": 52.245,
+   "gap": 0.5,
+   "snap": 0.5
+  },
+  {
+   "text": "Die Sowjetunion existiert nicht mehr.",
+   "spoken": "Die Sowjetunion existiert nicht mehr.",
+   "a": 52.56,
+   "b": 54.82,
+   "gap": 0.26
+  },
+  {
+   "text": "Am 25. ging der Präsident.",
+   "spoken": "Am fünfundzwanzigsten ging der Präsident.",
+   "a": 55.265,
+   "b": 57.485,
+   "gap": 0.42,
+   "snap": 0.5
+  },
+  {
+   "text": "Am 26. ging der Staat.",
+   "spoken": "Am sechsundzwanzigsten ging der Staat.",
+   "a": 57.88,
+   "b": 60.4,
+   "gap": 0.3,
+   "snap": 0.5
+  }
+ ]
+}

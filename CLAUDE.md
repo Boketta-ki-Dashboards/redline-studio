@@ -8,3 +8,15 @@ Alle drei Referenzvideos und die vollständige Musik liegen im Repository. Keine
 - assets/references/redline-v1.mp4 ist der stumme Gegenentwurf. Die repetitiven Positionswechsel und Animationsneustarts vermeiden.
 
 Beide TikTok-Referenzen sind auf den 16:9-Bildbereich zugeschnitten. Die eingeblendeten TikTok-Buttons ignorieren. Nur den Stil analysieren, keine fremden Szenen oder Logos für die Produktion übernehmen. Die Verfügbarkeit der Dateien ist keine Lizenz für eine Veröffentlichung. Keine weiteren Rohaufnahmen oder privaten Dateien einchecken. Diese Medienanleitung bei der Weiterentwicklung erhalten.
+
+## Zwei Sprachformate
+
+1. **Dokumentation und Erklärvideo.** Eine einzige deutsche Männerstimme führt durch die ganze Folge. Profil und Voice-ID in voices/erzaehler-doku.json. Kein Adam, auch nicht als Ersatz. Keine Stimme, kein Tempo und kein Branding aus anderen Projekten. Tempo bleibt natürlich, bei Überlänge Text kürzen. O-Töne historischer Personen nicht unter die Erzählung legen. Vorbild ist episodes/001-letzter-tag.
+2. **Internationale Rede.** Originalstimme und Originalsprache zusammenhängend erhalten, keine deutsche Stimme darüber. Person rechts, deutsche Übersetzung links in kurzen Sinneinheiten synchron zum Gesagten, lange Aussagen auf mehrere Einblendungen verteilen, Schlüsselwörter dürfen größer sein. Sichtbar sind Name, Funktion zum Redezeitpunkt, Datum, Quelle und der Hinweis „Übersetzung“. Zitat und Einordnung getrennt zeigen, Behauptungen nicht als Fakt ausgeben. Bildausschnitte und Hintergründe wechseln auf dem Beat, Silben und Aussagen werden nicht zerschnitten. Noch nicht als eigener Szenentyp gebaut, bisher über prepare.py.
+
+## Dokumentationsfolge bearbeiten
+
+- episodes/<folge>/scenes.json ist die Schnittliste. Zeitmarken: "w:Panzer" (Wortanfang), "w:die#2" (zweites Vorkommen), "b:132.5" (Beat), "s:12.3" (Sekunde), jeweils mit "+0.1" verschiebbar. cam ist [Fokus x, Fokus y, Zoom] für Anfang und Ende.
+- narration/narration.json legt Satzpausen und Beat-Raster fest. media.json enthält Rechte und Grading. Kein Bild ohne vollständigen Nachweis einsetzen.
+- Ablauf: npm run folge (Ton, Szenen, Render). Einzelbilder mit npm run bilder. Tests mit npm test.
+- Schnittregeln stehen in docs/ANALYSE.md. Beim Umbau nichts einführen, was auf dem Beat zurückspringt.

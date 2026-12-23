@@ -7,7 +7,9 @@
     "render": "remotion render src/index.jsx Redline out/redline.mp4 --concurrency=3",
     "studio": "remotion studio src/index.jsx",
     "postinstall": "node scripts/restore-audio.mjs",
-    "audio": "node scripts/restore-audio.mjs"
+    "audio": "node scripts/restore-audio.mjs",
+    "folge": "python3 scripts/narration.py episodes/001-letzter-tag && node scripts/build-episode.mjs episodes/001-letzter-tag && remotion render src/index.jsx Doku out/001-letzter-tag.mp4 --concurrency=4 --crf=17 --color-space=bt709 --audio-bitrate=320k",
+    "bilder": "node scripts/stills.mjs src/index.jsx out/bilder"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +17,7 @@
   "dependencies": {
     "@fontsource/ibm-plex-mono": "5.3.2",
     "@fontsource/oswald": "5.3.1",
+    "@fontsource/sofia-sans-extra-condensed": "5.3.1",
     "@remotion/cli": "4.0.551",
     "react": "19.3.1",
     "react-dom": "19.3.1",

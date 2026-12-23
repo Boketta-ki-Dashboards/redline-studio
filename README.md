@@ -2,6 +2,10 @@
 
 Eigenständiges Remotion-Projekt für 1920 × 1080 bei 60 fps. 145 BPM, erster Schlag auf Frame 0. Die Medien liegen in assets. Hinweise zur Nutzung stehen in CLAUDE.md.
 
+## Dokumentationsfolge
+
+Die Pilotfolge „Der letzte Tag der Sowjetunion“ liegt in episodes/001-letzter-tag. `pip install numpy`, dann `npm run folge`. Das Ergebnis liegt unter out/001-letzter-tag.mp4. Bearbeitet wird scenes.json, die Marken erklärt CLAUDE.md. Quellen, Mediennachweise und Uploadtext liegen im selben Ordner. Der Workflow Redline rendert ohne weitere Eingaben diese Folge.
+
 ## Mac
 
 Node 22+, Python 3.10+, FFmpeg und Git installieren. Im Projektordner einmal npm ci und npm test ausführen. Für die stumme Schallplatten-Demo genügt npm run render. Das Ergebnis liegt unter out/redline.mp4.

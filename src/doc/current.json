@@ -1,0 +1,1897 @@
+{
+ "name": "001-letzter-tag",
+ "beatmap": {
+  "source": "assets/audio/matryoshka-ii.wav",
+  "bpm": 145.02,
+  "firstBeat": 0.0576,
+  "startBeat": 0,
+  "beats": 144,
+  "fps": 60,
+  "musicOffset": 0.0576,
+  "duration": 59.577989,
+  "durationInFrames": 3575,
+  "times": [
+   0,
+   0.41374,
+   0.82747,
+   1.24121,
+   1.65494,
+   2.06868,
+   2.48242,
+   2.89615,
+   3.30989,
+   3.72362,
+   4.13736,
+   4.5511,
+   4.96483,
+   5.37857,
+   5.7923,
+   6.20604,
+   6.61978,
+   7.03351,
+   7.44725,
+   7.86098,
+   8.27472,
+   8.68846,
+   9.10219,
+   9.51593,
+   9.92966,
+   10.3434,
+   10.75714,
+   11.17087,
+   11.58461,
+   11.99835,
+   12.41208,
+   12.82582,
+   13.23955,
+   13.65329,
+   14.06703,
+   14.48076,
+   14.8945,
+   15.30823,
+   15.72197,
+   16.13571,
+   16.54944,
+   16.96318,
+   17.37691,
+   17.79065,
+   18.20439,
+   18.61812,
+   19.03186,
+   19.44559,
+   19.85933,
+   20.27307,
+   20.6868,
+   21.10054,
+   21.51427,
+   21.92801,
+   22.34175,
+   22.75548,
+   23.16922,
+   23.58295,
+   23.99669,
+   24.41043,
+   24.82416,
+   25.2379,
+   25.65163,
+   26.06537,
+   26.47911,
+   26.89284,
+   27.30658,
+   27.72031,
+   28.13405,
+   28.54779,
+   28.96152,
+   29.37526,
+   29.78899,
+   30.20273,
+   30.61647,
+   31.0302,
+   31.44394,
+   31.85767,
+   32.27141,
+   32.68515,
+   33.09888,
+   33.51262,
+   33.92635,
+   34.34009,
+   34.75383,
+   35.16756,
+   35.5813,
+   35.99504,
+   36.40877,
+   36.82251,
+   37.23624,
+   37.64998,
+   38.06372,
+   38.47745,
+   38.89119,
+   39.30492,
+   39.71866,
+   40.1324,
+   40.54613,
+   40.95987,
+   41.3736,
+   41.78734,
+   42.20108,
+   42.61481,
+   43.02855,
+   43.44228,
+   43.85602,
+   44.26976,
+   44.68349,
+   45.09723,
+   45.51096,
+   45.9247,
+   46.33844,
+   46.75217,
+   47.16591,
+   47.57964,
+   47.99338,
+   48.40712,
+   48.82085,
+   49.23459,
+   49.64832,
+   50.06206,
+   50.4758,
+   50.88953,
+   51.30327,
+   51.717,
+   52.13074,
+   52.54448,
+   52.95821,
+   53.37195,
+   53.78568,
+   54.19942,
+   54.61316,
+   55.02689,
+   55.44063,
+   55.85436,
+   56.2681,
+   56.68184,
+   57.09557,
+   57.50931,
+   57.92305,
+   58.33678,
+   58.75052,
+   59.16425,
+   59.57799
+  ],
+  "frames": [
+   0,
+   25,
+   50,
+   74,
+   99,
+   124,
+   149,
+   174,
+   199,
+   223,
+   248,
+   273,
+   298,
+   323,
+   348,
+   372,
+   397,
+   422,
+   447,
+   472,
+   496,
+   521,
+   546,
+   571,
+   596,
+   621,
+   645,
+   670,
+   695,
+   720,
+   745,
+   770,
+   794,
+   819,
+   844,
+   869,
+   894,
+   918,
+   943,
+   968,
+   993,
+   1018,
+   1043,
+   1067,
+   1092,
+   1117,
+   1142,
+   1167,
+   1192,
+   1216,
+   1241,
+   1266,
+   1291,
+   1316,
+   1341,
+   1365,
+   1390,
+   1415,
+   1440,
+   1465,
+   1489,
+   1514,
+   1539,
+   1564,
+   1589,
+   1614,
+   1638,
+   1663,
+   1688,
+   1713,
+   1738,
+   1763,
+   1787,
+   1812,
+   1837,
+   1862,
+   1887,
+   1911,
+   1936,
+   1961,
+   1986,
+   2011,
+   2036,
+   2060,
+   2085,
+   2110,
+   2135,
+   2160,
+   2185,
+   2209,
+   2234,
+   2259,
+   2284,
+   2309,
+   2333,
+   2358,
+   2383,
+   2408,
+   2433,
+   2458,
+   2482,
+   2507,
+   2532,
+   2557,
+   2582,
+   2607,
+   2631,
+   2656,
+   2681,
+   2706,
+   2731,
+   2755,
+   2780,
+   2805,
+   2830,
+   2855,
+   2880,
+   2904,
+   2929,
+   2954,
+   2979,
+   3004,
+   3029,
+   3053,
+   3078,
+   3103,
+   3128,
+   3153,
+   3177,
+   3202,
+   3227,
+   3252,
+   3277,
+   3302,
+   3326,
+   3351,
+   3376,
+   3401,
+   3426,
+   3451,
+   3475,
+   3500,
+   3525,
+   3550,
+   3575
+  ]
+ },
+ "words": [
+  {
+   "w": "Fünfundzwanzigster",
+   "t": 0.207,
+   "e": 1.007
+  },
+  {
+   "w": "Dezember",
+   "t": 1.087,
+   "e": 1.647
+  },
+  {
+   "w": "neunzehnhunderteinundneunzig.",
+   "t": 1.807,
+   "e": 3.412
+  },
+  {
+   "w": "Über",
+   "t": 3.662,
+   "e": 3.772
+  },
+  {
+   "w": "dem",
+   "t": 3.852,
+   "e": 3.932
+  },
+  {
+   "w": "Kreml",
+   "t": 4.012,
+   "e": 4.412
+  },
+  {
+   "w": "wird",
+   "t": 4.492,
+   "e": 4.652
+  },
+  {
+   "w": "die",
+   "t": 4.692,
+   "e": 4.732
+  },
+  {
+   "w": "rote",
+   "t": 4.812,
+   "e": 5.132
+  },
+  {
+   "w": "Flagge",
+   "t": 5.212,
+   "e": 5.452
+  },
+  {
+   "w": "eingeholt.",
+   "t": 5.532,
+   "e": 6.227
+  },
+  {
+   "w": "Doch",
+   "t": 6.527,
+   "e": 6.672
+  },
+  {
+   "w": "formell",
+   "t": 6.752,
+   "e": 7.232
+  },
+  {
+   "w": "endet",
+   "t": 7.392,
+   "e": 7.632
+  },
+  {
+   "w": "die",
+   "t": 7.672,
+   "e": 7.712
+  },
+  {
+   "w": "Sowjetunion",
+   "t": 7.792,
+   "e": 8.512
+  },
+  {
+   "w": "erst",
+   "t": 8.592,
+   "e": 8.832
+  },
+  {
+   "w": "einen",
+   "t": 8.992,
+   "e": 9.232
+  },
+  {
+   "w": "Tag",
+   "t": 9.312,
+   "e": 9.472
+  },
+  {
+   "w": "später.",
+   "t": 9.552,
+   "e": 10.102
+  },
+  {
+   "w": "Warum?",
+   "t": 10.352,
+   "e": 10.832
+  },
+  {
+   "w": "Neunzehnhundertzweiundzwanzig",
+   "t": 11.378,
+   "e": 12.788
+  },
+  {
+   "w": "gründen",
+   "t": 12.948,
+   "e": 13.268
+  },
+  {
+   "w": "vier",
+   "t": 13.428,
+   "e": 13.588
+  },
+  {
+   "w": "Republiken",
+   "t": 13.668,
+   "e": 14.228
+  },
+  {
+   "w": "die",
+   "t": 14.308,
+   "e": 14.388
+  },
+  {
+   "w": "Union.",
+   "t": 14.468,
+   "e": 14.973
+  },
+  {
+   "w": "Später",
+   "t": 15.213,
+   "e": 15.693
+  },
+  {
+   "w": "sind",
+   "t": 15.773,
+   "e": 15.933
+  },
+  {
+   "w": "es",
+   "t": 16.013,
+   "e": 16.093
+  },
+  {
+   "w": "fünfzehn.",
+   "t": 16.173,
+   "e": 16.773
+  },
+  {
+   "w": "Dann",
+   "t": 17.17,
+   "e": 17.445
+  },
+  {
+   "w": "öffnet",
+   "t": 17.525,
+   "e": 17.845
+  },
+  {
+   "w": "Gorbatschow",
+   "t": 17.925,
+   "e": 18.405
+  },
+  {
+   "w": "das",
+   "t": 18.485,
+   "e": 18.565
+  },
+  {
+   "w": "Land.",
+   "t": 18.645,
+   "e": 19.005
+  },
+  {
+   "w": "Viele",
+   "t": 19.225,
+   "e": 19.52
+  },
+  {
+   "w": "wollen",
+   "t": 19.6,
+   "e": 19.84
+  },
+  {
+   "w": "mehr:",
+   "t": 19.88,
+   "e": 20.28
+  },
+  {
+   "w": "Unabhängigkeit.",
+   "t": 20.5,
+   "e": 21.48
+  },
+  {
+   "w": "Im",
+   "t": 21.928,
+   "e": 22.028
+  },
+  {
+   "w": "August",
+   "t": 22.268,
+   "e": 22.508
+  },
+  {
+   "w": "rollen",
+   "t": 22.628,
+   "e": 22.828
+  },
+  {
+   "w": "Panzer",
+   "t": 22.908,
+   "e": 23.228
+  },
+  {
+   "w": "durch",
+   "t": 23.268,
+   "e": 23.388
+  },
+  {
+   "w": "Moskau.",
+   "t": 23.468,
+   "e": 24.038
+  },
+  {
+   "w": "Der",
+   "t": 24.258,
+   "e": 24.353
+  },
+  {
+   "w": "Putsch",
+   "t": 24.433,
+   "e": 24.753
+  },
+  {
+   "w": "scheitert.",
+   "t": 24.913,
+   "e": 25.438
+  },
+  {
+   "w": "Danach",
+   "t": 25.678,
+   "e": 26.083
+  },
+  {
+   "w": "geht",
+   "t": 26.163,
+   "e": 26.323
+  },
+  {
+   "w": "eine",
+   "t": 26.403,
+   "e": 26.643
+  },
+  {
+   "w": "Republik",
+   "t": 26.723,
+   "e": 27.283
+  },
+  {
+   "w": "nach",
+   "t": 27.363,
+   "e": 27.443
+  },
+  {
+   "w": "der",
+   "t": 27.523,
+   "e": 27.603
+  },
+  {
+   "w": "anderen.",
+   "t": 27.683,
+   "e": 28.193
+  },
+  {
+   "w": "Am",
+   "t": 28.548,
+   "e": 28.643
+  },
+  {
+   "w": "achten",
+   "t": 28.723,
+   "e": 28.963
+  },
+  {
+   "w": "Dezember",
+   "t": 29.043,
+   "e": 29.523
+  },
+  {
+   "w": "erklären",
+   "t": 29.603,
+   "e": 30.083
+  },
+  {
+   "w": "Russland,",
+   "t": 30.163,
+   "e": 30.803
+  },
+  {
+   "w": "die",
+   "t": 30.843,
+   "e": 30.883
+  },
+  {
+   "w": "Ukraine",
+   "t": 30.963,
+   "e": 31.523
+  },
+  {
+   "w": "und",
+   "t": 31.603,
+   "e": 31.763
+  },
+  {
+   "w": "Belarus",
+   "t": 31.843,
+   "e": 32.403
+  },
+  {
+   "w": "die",
+   "t": 32.483,
+   "e": 32.563
+  },
+  {
+   "w": "Union",
+   "t": 32.643,
+   "e": 33.043
+  },
+  {
+   "w": "für",
+   "t": 33.123,
+   "e": 33.203
+  },
+  {
+   "w": "beendet.",
+   "t": 33.283,
+   "e": 33.853
+  },
+  {
+   "w": "In",
+   "t": 34.093,
+   "e": 34.163
+  },
+  {
+   "w": "Alma-Ata",
+   "t": 34.243,
+   "e": 34.883
+  },
+  {
+   "w": "folgen",
+   "t": 35.043,
+   "e": 35.363
+  },
+  {
+   "w": "acht",
+   "t": 35.443,
+   "e": 35.683
+  },
+  {
+   "w": "weitere.",
+   "t": 35.763,
+   "e": 36.278
+  },
+  {
+   "w": "Fünfundzwanzigster",
+   "t": 36.823,
+   "e": 37.638
+  },
+  {
+   "w": "Dezember.",
+   "t": 37.718,
+   "e": 38.293
+  },
+  {
+   "w": "Gorbatschow",
+   "t": 38.573,
+   "e": 39.168
+  },
+  {
+   "w": "tritt",
+   "t": 39.248,
+   "e": 39.408
+  },
+  {
+   "w": "vor",
+   "t": 39.488,
+   "e": 39.568
+  },
+  {
+   "w": "die",
+   "t": 39.648,
+   "e": 39.728
+  },
+  {
+   "w": "Kamera.",
+   "t": 39.808,
+   "e": 40.298
+  },
+  {
+   "w": "Und",
+   "t": 40.798,
+   "e": 41.028
+  },
+  {
+   "w": "tritt",
+   "t": 41.188,
+   "e": 41.348
+  },
+  {
+   "w": "zurück.",
+   "t": 41.428,
+   "e": 41.873
+  },
+  {
+   "w": "Die",
+   "t": 42.615,
+   "e": 42.68
+  },
+  {
+   "w": "rote",
+   "t": 42.76,
+   "e": 43
+  },
+  {
+   "w": "Flagge",
+   "t": 43.16,
+   "e": 43.4
+  },
+  {
+   "w": "sinkt.",
+   "t": 43.56,
+   "e": 44.005
+  },
+  {
+   "w": "Russlands",
+   "t": 44.355,
+   "e": 44.825
+  },
+  {
+   "w": "Trikolore",
+   "t": 44.905,
+   "e": 45.545
+  },
+  {
+   "w": "steigt",
+   "t": 45.625,
+   "e": 45.865
+  },
+  {
+   "w": "auf.",
+   "t": 45.945,
+   "e": 46.295
+  },
+  {
+   "w": "Am",
+   "t": 46.752,
+   "e": 46.847
+  },
+  {
+   "w": "Tag",
+   "t": 46.927,
+   "e": 47.087
+  },
+  {
+   "w": "danach",
+   "t": 47.207,
+   "e": 47.567
+  },
+  {
+   "w": "stellt",
+   "t": 47.647,
+   "e": 47.807
+  },
+  {
+   "w": "der",
+   "t": 47.887,
+   "e": 47.967
+  },
+  {
+   "w": "Rat",
+   "t": 48.047,
+   "e": 48.207
+  },
+  {
+   "w": "der",
+   "t": 48.247,
+   "e": 48.287
+  },
+  {
+   "w": "Republiken",
+   "t": 48.367,
+   "e": 48.927
+  },
+  {
+   "w": "fest:",
+   "t": 49.007,
+   "e": 49.412
+  },
+  {
+   "w": "Die",
+   "t": 49.672,
+   "e": 49.752
+  },
+  {
+   "w": "Sowjetunion",
+   "t": 49.832,
+   "e": 50.632
+  },
+  {
+   "w": "existiert",
+   "t": 50.792,
+   "e": 51.352
+  },
+  {
+   "w": "nicht",
+   "t": 51.432,
+   "e": 51.592
+  },
+  {
+   "w": "mehr.",
+   "t": 51.672,
+   "e": 51.932
+  },
+  {
+   "w": "Am",
+   "t": 52.338,
+   "e": 52.433
+  },
+  {
+   "w": "fünfundzwanzigsten",
+   "t": 52.513,
+   "e": 53.393
+  },
+  {
+   "w": "ging",
+   "t": 53.553,
+   "e": 53.633
+  },
+  {
+   "w": "der",
+   "t": 53.713,
+   "e": 53.793
+  },
+  {
+   "w": "Präsident.",
+   "t": 53.873,
+   "e": 54.558
+  },
+  {
+   "w": "Am",
+   "t": 54.82,
+   "e": 54.94
+  },
+  {
+   "w": "sechsundzwanzigsten",
+   "t": 55.02,
+   "e": 55.98
+  },
+  {
+   "w": "ging",
+   "t": 56.3,
+   "e": 56.46
+  },
+  {
+   "w": "der",
+   "t": 56.54,
+   "e": 56.62
+  },
+  {
+   "w": "Staat.",
+   "t": 56.7,
+   "e": 57.34
+  }
+ ],
+ "sentences": [
+  {
+   "text": "25. Dezember 1991.",
+   "t": 0.207,
+   "e": 3.412,
+   "beat": 0.5
+  },
+  {
+   "text": "Über dem Kreml wird die rote Flagge eingeholt.",
+   "t": 3.662,
+   "e": 6.227,
+   "beat": 8.85
+  },
+  {
+   "text": "Doch formell endet die Sowjetunion erst einen Tag später.",
+   "t": 6.527,
+   "e": 10.102,
+   "beat": 15.78
+  },
+  {
+   "text": "Warum?",
+   "t": 10.352,
+   "e": 10.832,
+   "beat": 25.02
+  },
+  {
+   "text": "1922 gründen vier Republiken die Union.",
+   "t": 11.378,
+   "e": 14.973,
+   "beat": 27.5
+  },
+  {
+   "text": "Später sind es fünfzehn.",
+   "t": 15.213,
+   "e": 16.773,
+   "beat": 36.77
+  },
+  {
+   "text": "Dann öffnet Gorbatschow das Land.",
+   "t": 17.17,
+   "e": 19.005,
+   "beat": 41.5
+  },
+  {
+   "text": "Viele wollen mehr:",
+   "t": 19.225,
+   "e": 20.28,
+   "beat": 46.47
+  },
+  {
+   "text": "Unabhängigkeit.",
+   "t": 20.5,
+   "e": 21.48,
+   "beat": 49.55
+  },
+  {
+   "text": "Im August rollen Panzer durch Moskau.",
+   "t": 21.928,
+   "e": 24.038,
+   "beat": 53
+  },
+  {
+   "text": "Der Putsch scheitert.",
+   "t": 24.258,
+   "e": 25.438,
+   "beat": 58.63
+  },
+  {
+   "text": "Danach geht eine Republik nach der anderen.",
+   "t": 25.678,
+   "e": 28.193,
+   "beat": 62.06
+  },
+  {
+   "text": "Am 8. Dezember erklären Russland, die Ukraine und Belarus die Union für beendet.",
+   "t": 28.548,
+   "e": 33.853,
+   "beat": 69
+  },
+  {
+   "text": "In Alma-Ata folgen acht weitere.",
+   "t": 34.093,
+   "e": 36.278,
+   "beat": 82.4
+  },
+  {
+   "text": "25. Dezember.",
+   "t": 36.823,
+   "e": 38.293,
+   "beat": 89
+  },
+  {
+   "text": "Gorbatschow tritt vor die Kamera.",
+   "t": 38.573,
+   "e": 40.298,
+   "beat": 93.23
+  },
+  {
+   "text": "Und tritt zurück.",
+   "t": 40.798,
+   "e": 41.873,
+   "beat": 98.61
+  },
+  {
+   "text": "Die rote Flagge sinkt.",
+   "t": 42.615,
+   "e": 44.005,
+   "beat": 103
+  },
+  {
+   "text": "Russlands Trikolore steigt auf.",
+   "t": 44.355,
+   "e": 46.295,
+   "beat": 107.21
+  },
+  {
+   "text": "Am Tag danach stellt der Rat der Republiken fest:",
+   "t": 46.752,
+   "e": 49.412,
+   "beat": 113
+  },
+  {
+   "text": "Die Sowjetunion existiert nicht mehr.",
+   "t": 49.672,
+   "e": 51.932,
+   "beat": 120.06
+  },
+  {
+   "text": "Am 25. ging der Präsident.",
+   "t": 52.338,
+   "e": 54.558,
+   "beat": 126.5
+  },
+  {
+   "text": "Am 26. ging der Staat.",
+   "t": 54.82,
+   "e": 57.34,
+   "beat": 132.5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "kreml",
+   "type": "photo",
+   "at": "s:0",
+   "img": "senat91",
+   "cam": [
+    [
+     0.44,
+     0.5,
+     1.06
+    ],
+    [
+     0.385,
+     0.565,
+     1.5
+    ]
+   ],
+   "text": {
+    "lines": [
+     "25. DEZEMBER"
+    ],
+    "size": 330,
+    "x": 90,
+    "y": 70,
+    "color": "rot"
+   },
+   "sub": {
+    "t": "Moskau, Kreml",
+    "x": 96,
+    "y": 880,
+    "size": 104,
+    "from": "ort"
+   },
+   "cues": {
+    "ort": "w:Dezember",
+    "jahr": "w:neunzehnhunderteinundneunzig"
+   },
+   "text2": {
+    "lines": [
+     "1991"
+    ],
+    "size": 330,
+    "x": 90,
+    "y": 344,
+    "color": "weiss",
+    "from": "jahr"
+   }
+  },
+  {
+   "id": "akte",
+   "type": "doc",
+   "at": "w:Über",
+   "img": "akte",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.2,
+     1
+    ],
+    [
+     0.47,
+     0.262,
+     1.14
+    ]
+   ],
+   "marks": [
+    {
+     "box": [
+      0.378,
+      0.187,
+      0.655,
+      0.213
+     ],
+     "at": "flagge"
+    },
+    {
+     "box": [
+      0.045,
+      0.229,
+      0.66,
+      0.254
+     ],
+     "at": "ein"
+    }
+   ],
+   "label": {
+    "big": "19:35 UHR",
+    "small": "Die Flagge der UdSSR wird eingeholt"
+   },
+   "cues": {
+    "flagge": "w:rote",
+    "ein": "w:eingeholt"
+   }
+  },
+  {
+   "id": "zweidaten",
+   "type": "dates",
+   "at": "w:Doch",
+   "cues": {
+    "ahnung": "w:Sowjetunion",
+    "rechts": "w:einen"
+   }
+  },
+  {
+   "id": "warum",
+   "type": "card",
+   "at": "w:Warum",
+   "bg": [
+    "geist"
+   ],
+   "ghost": "ПОЧЕМУ",
+   "text": {
+    "lines": [
+     "WARUM?"
+    ],
+    "size": 530,
+    "align": "center"
+   }
+  },
+  {
+   "id": "lenin",
+   "type": "photo",
+   "at": "w:Neunzehnhundertzweiundzwanzig",
+   "img": "lenin22",
+   "solo": true,
+   "place": {
+    "x": 980,
+    "y": -20,
+    "w": 860,
+    "grow": 0.09
+   },
+   "behind": {
+    "lines": [
+     "1922"
+    ],
+    "size": 900,
+    "x": 60,
+    "y": 90,
+    "color": "rot"
+   },
+   "credit": true
+  },
+  {
+   "id": "vier",
+   "type": "list",
+   "at": "w:vier",
+   "rows": [
+    [
+     "RUSSLAND",
+     "РСФСР"
+    ],
+    [
+     "UKRAINE",
+     "УССР"
+    ],
+    [
+     "BELARUS",
+     "БССР"
+    ],
+    [
+     "TRANSKAUKASIEN",
+     "ЗСФСР"
+    ]
+   ],
+   "step": 0.5,
+   "note": "Gründung am 30. Dezember 1922"
+  },
+  {
+   "id": "karte",
+   "type": "map",
+   "at": "w:Später",
+   "mode": "an",
+   "big": "15",
+   "small": "Republiken",
+   "note": "Grenzen 1991",
+   "cues": {
+    "zahl": "w:fünfzehn"
+   }
+  },
+  {
+   "id": "glasnost",
+   "type": "photo",
+   "at": "w:Dann",
+   "img": "kongress89",
+   "cam": [
+    [
+     0.5,
+     0.42,
+     1.02
+    ],
+    [
+     0.5,
+     0.26,
+     1.36
+    ]
+   ],
+   "shade": "unten",
+   "text": {
+    "lines": [
+     "GLASNOST"
+    ],
+    "size": 430,
+    "x": 90,
+    "y": 640,
+    "color": "rot",
+    "from": "wort"
+   },
+   "cues": {
+    "wort": "w:öffnet"
+   },
+   "tag2": {
+    "t": "Offenheit",
+    "from": "wort"
+   }
+  },
+  {
+   "id": "vilnius",
+   "type": "photo",
+   "at": "w:Viele",
+   "img": "vilnius_soldaten",
+   "cam": [
+    [
+     0.62,
+     0.5,
+     1.12
+    ],
+    [
+     0.72,
+     0.52,
+     1.24
+    ]
+   ],
+   "tag": "Vilnius, Januar 1991"
+  },
+  {
+   "id": "kette",
+   "type": "photo",
+   "at": "w:Unabhängigkeit",
+   "img": "balt_molet",
+   "cam": [
+    [
+     0.5,
+     0.52,
+     1.18
+    ],
+    [
+     0.66,
+     0.56,
+     1.24
+    ]
+   ],
+   "text": {
+    "lines": [
+     "UNABHÄNGIGKEIT"
+    ],
+    "size": 272,
+    "x": 84,
+    "y": 78,
+    "color": "weiss"
+   },
+   "tag": "Baltischer Weg, 23. August 1989"
+  },
+  {
+   "id": "panzer",
+   "type": "photo",
+   "at": "w:Im",
+   "img": "panzer_wh",
+   "glitch": true,
+   "cam": [
+    [
+     0.46,
+     0.6,
+     1.16
+    ],
+    [
+     0.54,
+     0.58,
+     1.22
+    ]
+   ],
+   "behind": {
+    "lines": [
+     "AUGUST"
+    ],
+    "size": 640,
+    "x": 70,
+    "y": 76,
+    "color": "tiefrot"
+   }
+  },
+  {
+   "id": "panzer104",
+   "type": "photo",
+   "at": "w:durch",
+   "img": "panzer104",
+   "cam": [
+    [
+     0.55,
+     0.42,
+     1.2
+    ],
+    [
+     0.6,
+     0.4,
+     1.27
+    ]
+   ],
+   "tag": "Moskau, 19. August 1991"
+  },
+  {
+   "id": "putsch",
+   "type": "photo",
+   "at": "w:Der",
+   "img": "jelzin_fahne",
+   "cam": [
+    [
+     0.44,
+     0.52,
+     1.06
+    ],
+    [
+     0.44,
+     0.44,
+     1.18
+    ]
+   ],
+   "behind": {
+    "lines": [
+     "GESCHEITERT"
+    ],
+    "size": 366,
+    "x": 80,
+    "y": 96,
+    "color": "schwarz",
+    "from": "wort"
+   },
+   "tag": "Boris Jelzin, 22. August 1991",
+   "cues": {
+    "wort": "w:scheitert"
+   }
+  },
+  {
+   "id": "karteaus",
+   "type": "map",
+   "at": "w:Danach",
+   "mode": "aus",
+   "cues": {
+    "los": "w:geht"
+   },
+   "note": "Unabhängigkeitserklärungen bis Dezember 1991"
+  },
+  {
+   "id": "wiskuli",
+   "type": "photo",
+   "at": "w:Am",
+   "img": "viskuli_sign",
+   "path": [
+    [
+     0,
+     0.5,
+     0.42,
+     1.02
+    ],
+    [
+     "ru",
+     0.7,
+     0.47,
+     1.8
+    ],
+    [
+     "ua",
+     0.265,
+     0.48,
+     1.8
+    ],
+    [
+     "by",
+     0.4,
+     0.47,
+     1.9
+    ]
+   ],
+   "text": {
+    "lines": [
+     "8. DEZEMBER"
+    ],
+    "size": 300,
+    "x": 90,
+    "y": 690,
+    "color": "rot",
+    "until": "ru"
+   },
+   "names": [
+    [
+     "ru",
+     "RUSSLAND"
+    ],
+    [
+     "ua",
+     "UKRAINE"
+    ],
+    [
+     "by",
+     "BELARUS"
+    ]
+   ],
+   "shade": "unten",
+   "tag": "Wiskuli, Belarus",
+   "cues": {
+    "ru": "w:Russland",
+    "ua": "w:Ukraine",
+    "by": "w:Belarus"
+   }
+  },
+  {
+   "id": "abkommen",
+   "type": "quote",
+   "at": "w:die#2",
+   "paper": true,
+   "ru": [
+    "Союз ССР,",
+    "как субъект международного права",
+    "и геополитическая реальность,",
+    "прекращает свое существование."
+   ],
+   "mark": 3,
+   "de": [
+    "DIE UNION",
+    "IST BEENDET"
+   ],
+   "note": "Abkommen vom 8. Dezember 1991, Auszug",
+   "cues": {
+    "mark": "w:beendet"
+   }
+  },
+  {
+   "id": "almaata",
+   "type": "photo",
+   "at": "w:In",
+   "img": "alma_egemen",
+   "cam": [
+    [
+     0.36,
+     0.46,
+     1.12
+    ],
+    [
+     0.6,
+     0.46,
+     1.2
+    ]
+   ],
+   "shade": "unten",
+   "text": {
+    "lines": [
+     "ALMA-ATA"
+    ],
+    "size": 400,
+    "x": 90,
+    "y": 640,
+    "color": "rot"
+   },
+   "tag": "21. Dezember 1991"
+  },
+  {
+   "id": "acht",
+   "type": "photo",
+   "at": "w:acht",
+   "img": "alma_heads",
+   "behind": {
+    "lines": [
+     "+8"
+    ],
+    "size": 900,
+    "x": 960,
+    "y": 10,
+    "align": "center",
+    "color": "schwarz"
+   },
+   "solo": true,
+   "redbg": "schraffur",
+   "place": {
+    "x": -20,
+    "y": 300,
+    "w": 1960,
+    "grow": 0.05
+   },
+   "tag": "Acht weitere Republiken"
+  },
+  {
+   "id": "abend",
+   "type": "card",
+   "at": "w:Fünfundzwanzigster",
+   "dark": true,
+   "bg": [
+    "stern"
+   ],
+   "text": {
+    "lines": [
+     "25."
+    ],
+    "size": 880,
+    "align": "center"
+   },
+   "sub": "Dezember 1991",
+   "cues": {
+    "sub": "w:Dezember"
+   }
+  },
+  {
+   "id": "gorbatschow",
+   "type": "portrait",
+   "at": "w:Gorbatschow",
+   "img": "gorbi91",
+   "text": {
+    "lines": [
+     "MICHAIL",
+     "GORBATSCHOW"
+    ],
+    "size": 176,
+    "x": 90,
+    "y": 410
+   },
+   "sub": "Präsident der Sowjetunion",
+   "flipText": {
+    "lines": [
+     "TRITT",
+     "ZURÜCK"
+    ],
+    "size": 318,
+    "x": 90,
+    "y": 230,
+    "style": {
+     "lineHeight": 0.98
+    }
+   },
+   "cues": {
+    "flip": "w:zurück"
+   }
+  },
+  {
+   "id": "flagge",
+   "type": "flag",
+   "at": "w:Die#2",
+   "cues": {
+    "sinkt": "w:rote",
+    "unten": "w:Russlands",
+    "steigt": "w:Trikolore",
+    "oben": "b:111"
+   }
+  },
+  {
+   "id": "rat",
+   "type": "photo",
+   "shade": "oben",
+   "at": "w:Am",
+   "img": "rat_sitzung",
+   "glitch": true,
+   "cam": [
+    [
+     0.62,
+     0.66,
+     1.26
+    ],
+    [
+     0.45,
+     0.6,
+     1.04
+    ]
+   ],
+   "text": {
+    "lines": [
+     "26. DEZEMBER"
+    ],
+    "size": 330,
+    "x": 90,
+    "y": 70,
+    "color": "rot"
+   },
+   "tag": "Rat der Republiken",
+   "cues": {
+    "rat": "w:Rat"
+   },
+   "tagY": 352,
+   "tagFrom": "rat"
+  },
+  {
+   "id": "erklaerung",
+   "type": "quote",
+   "at": "w:Die",
+   "ru": [
+    "Союз ССР",
+    "как государство",
+    "и субъект международного права",
+    "прекращает свое существование."
+   ],
+   "mark": 3,
+   "de": [
+    "EXISTIERT",
+    "NICHT MEHR"
+   ],
+   "note": "Erklärung Nr. 142-Н, Rat der Republiken, 26. Dezember 1991",
+   "cues": {
+    "mark": "w:existiert"
+   }
+  },
+  {
+   "id": "zwei",
+   "type": "split",
+   "at": "w:Am",
+   "left": "gorbi91",
+   "right": "wappen",
+   "cues": {
+    "weg": "w:Präsident"
+   }
+  },
+  {
+   "id": "staat",
+   "type": "montage",
+   "at": "w:Am",
+   "shots": [
+    [
+     "wappen",
+     "s:0",
+     [
+      0.5,
+      0.48,
+      1.05
+     ],
+     [
+      0.5,
+      0.48,
+      1.12
+     ]
+    ],
+    [
+     "lenin_wache",
+     "b:134",
+     [
+      0.5,
+      0.55,
+      1.25
+     ],
+     [
+      0.5,
+      0.55,
+      1.3
+     ]
+    ],
+    [
+     "panzer_blume",
+     "b:135",
+     [
+      0.4,
+      0.42,
+      1.2
+     ],
+     [
+      0.4,
+      0.42,
+      1.25
+     ]
+    ],
+    [
+     "gum92",
+     "b:136",
+     [
+      0.45,
+      0.45,
+      1.12
+     ],
+     [
+      0.47,
+      0.45,
+      1.17
+     ]
+    ],
+    [
+     "banner92",
+     "b:137",
+     [
+      0.7,
+      0.42,
+      1.35
+     ],
+     [
+      0.68,
+      0.44,
+      1.2
+     ]
+    ]
+   ],
+   "text": {
+    "lines": [
+     "26."
+    ],
+    "size": 560,
+    "x": 90,
+    "y": 470
+   },
+   "sub": "Der Staat"
+  },
+  {
+   "id": "ende",
+   "type": "end",
+   "at": "b:139",
+   "big": "СССР",
+   "small": "1922–1991",
+   "note": "Musik: drenchrome, Matryoshka II"
+  }
+ ],
+ "media": {
+  "senat91": {
+   "motiv": "Kreml, Senatspalast mit Flagge der UdSSR",
+   "datum": "Sommer 1991",
+   "urheber": "fdecomite",
+   "lizenz": "CC BY 2.0",
+   "h": 1466,
+   "w": 2200
+  },
+  "akte": {
+   "motiv": "Akte über das Einholen der Flagge der UdSSR",
+   "datum": "25.12.1991",
+   "urheber": "Kommandantur des Moskauer Kremls (amtliches Dokument)",
+   "lizenz": "Public domain",
+   "h": 2994,
+   "w": 2000
+  },
+  "lenin22": {
+   "motiv": "Lenin und Rykow",
+   "datum": "1922",
+   "urheber": "unbekannt",
+   "lizenz": "Public domain",
+   "h": 2034,
+   "w": 1500
+  },
+  "kongress89": {
+   "motiv": "Gorbatschow, 1. Kongress der Volksdeputierten",
+   "datum": "1989",
+   "urheber": "Sergey Subbotin / RIA Novosti",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1460,
+   "w": 2200
+  },
+  "balt_molet": {
+   "motiv": "Baltischer Weg, Region Molėtai, Litauen",
+   "datum": "23.08.1989",
+   "urheber": "Saulius Gruodis / Litauisches Zentrales Staatsarchiv",
+   "lizenz": "CC BY 4.0",
+   "h": 1785,
+   "w": 2700
+  },
+  "panzer_wh": {
+   "motiv": "Panzer am Weißen Haus, Moskau",
+   "datum": "20.08.1991",
+   "urheber": "Ole Husby",
+   "lizenz": "CC BY-SA 2.0",
+   "h": 1495,
+   "w": 2200
+  },
+  "panzer104": {
+   "motiv": "Panzer in Moskau",
+   "datum": "19.08.1991",
+   "urheber": "Ivan Simochkin",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1475,
+   "w": 2200
+  },
+  "jelzin_fahne": {
+   "motiv": "Jelzin nach dem Putsch, Moskau",
+   "datum": "22.08.1991",
+   "urheber": "ITAR-TASS",
+   "lizenz": "CC BY 4.0",
+   "h": 1238,
+   "w": 2200
+  },
+  "viskuli_sign": {
+   "motiv": "Unterzeichnung in Wiskuli, Belarus",
+   "datum": "08.12.1991",
+   "urheber": "U. Ivanov / RIA Novosti",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1906,
+   "w": 2900
+  },
+  "alma_egemen": {
+   "motiv": "Alma-Ata",
+   "datum": "21.12.1991",
+   "urheber": "EgemenMedia",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 1421,
+   "w": 2400
+  },
+  "alma_heads": {
+   "motiv": "Krawtschuk, Nasarbajew, Jelzin, Schuschkewitsch in Alma-Ata",
+   "datum": "21.12.1991",
+   "urheber": "Dmitryi Donskoy / RIA Novosti",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1342,
+   "w": 2200
+  },
+  "gorbi91": {
+   "motiv": "Michail Gorbatschow",
+   "datum": "24.10.1991",
+   "urheber": "Leo Medvedev",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 2170,
+   "w": 1500
+  },
+  "rat_sitzung": {
+   "motiv": "Oberster Sowjet der UdSSR, letzte Sitzungstage",
+   "datum": "24.12.1991",
+   "urheber": "Alexander Makarov / RIA Novosti",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1502,
+   "w": 2200
+  },
+  "wappen": {
+   "motiv": "Staatswappen der UdSSR, Moskau",
+   "datum": "1991",
+   "urheber": "fdecomite",
+   "lizenz": "CC BY 2.0",
+   "h": 2114,
+   "w": 1900
+  },
+  "lenin_wache": {
+   "motiv": "Lenin-Mausoleum, Moskau",
+   "datum": "1991",
+   "urheber": "fdecomite",
+   "lizenz": "CC BY 2.0",
+   "h": 1468,
+   "w": 2200
+  },
+  "panzer_blume": {
+   "motiv": "Soldaten in Moskau",
+   "datum": "20.08.1991",
+   "urheber": "Ole Husby",
+   "lizenz": "CC BY-SA 2.0",
+   "h": 1504,
+   "w": 2200
+  },
+  "gum92": {
+   "motiv": "Kantine im GUM, Moskau",
+   "datum": "1992",
+   "urheber": "Much Ramblings",
+   "lizenz": "CC BY 2.0",
+   "h": 1439,
+   "w": 2200
+  },
+  "banner92": {
+   "motiv": "Straßenhandel, Arbat, Moskau",
+   "datum": "Dezember 1992",
+   "urheber": "Much Ramblings",
+   "lizenz": "CC BY 2.0",
+   "h": 1478,
+   "w": 2200
+  },
+  "vilnius_soldaten": {
+   "motiv": "Pressehaus Vilnius",
+   "datum": "Januar 1991",
+   "urheber": "Paulius Lileikis / Litauisches Zentrales Staatsarchiv",
+   "lizenz": "CC BY 4.0",
+   "h": 1432,
+   "w": 2200
+  }
+ }
+}

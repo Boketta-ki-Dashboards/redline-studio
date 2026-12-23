@@ -1,0 +1,25 @@
+{
+ "zweck": "Einheitliche Erzählerstimme für Dokumentation und Erklärvideos von Redline Studio. Nicht für andere Projekte.",
+ "anbieter": "ElevenLabs, öffentliche Voice Library",
+ "name": "Thomas Schendel - Authoritative and Calm",
+ "voice_id": "Fghah4fztZORbiKfIGAs",
+ "model_id": "eleven_v4",
+ "sprache": "de",
+ "voice_settings": {"stability": 0.5},
+ "seed": 2512,
+ "tempo": "Standard des Modells, keine nachträgliche Beschleunigung, kein Pitch",
+ "output_format": "mp3_44100_128",
+ "ausgeschlossen": ["Adam"],
+ "vergleich": {
+  "methode": "Messung von Median-Grundfrequenz, Tonumfang, Silbenrate und Langzeitspektrum, dazu automatische Spracherkennung mit und ohne Musik. Kein Gehörurteil.",
+  "referenz": {"f0_hz": 121, "umfang_halbtoene": 12.5, "silbenrate": 4.1},
+  "kandidaten": [
+   {"name": "Thomas Schendel", "modell": "eleven_v4", "f0_hz": 123, "umfang": 13.5, "silbenrate": 4.9, "klangabstand": 1.9, "ergebnis": "gewählt"},
+   {"name": "Dominic", "modell": "eleven_v4", "f0_hz": 132, "umfang": 14.8, "silbenrate": 4.8, "klangabstand": 2.4, "ergebnis": "zweite Wahl"},
+   {"name": "Helmut Stieglbauer", "modell": "eleven_v4", "f0_hz": 114, "umfang": 14.5, "silbenrate": 4.2, "klangabstand": 2.4, "ergebnis": "tiefer, Kreml undeutlich erkannt"},
+   {"name": "Hendryk", "modell": "eleven_v4", "f0_hz": 132, "umfang": 15.6, "silbenrate": 4.7, "klangabstand": 2.7, "ergebnis": "Namen undeutlich erkannt"},
+   {"name": "Leon Stern", "modell": "eleven_multilingual_v2", "f0_hz": 143, "umfang": 13.4, "silbenrate": 5.8, "klangabstand": 6.0, "ergebnis": "zu schnell, anderer Klang"},
+   {"name": "Torben", "modell": "eleven_multilingual_v2", "f0_hz": 114, "umfang": 7.9, "silbenrate": 5.7, "klangabstand": 3.0, "ergebnis": "zu gleichförmig"}
+  ]
+ }
+}
