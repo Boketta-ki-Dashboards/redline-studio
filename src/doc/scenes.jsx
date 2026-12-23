@@ -87,22 +87,23 @@ export function Portrait({s,ep}){
  {f>=41&&[[900,50,1,1],[1790,50,-1,1],[900,1010,1,-1],[1790,1010,-1,-1]].map(([x,y,a,b],i)=><svg key={i} style={{position:'absolute',left:0,top:0}} width="1920" height="1080"><path d={`M${x} ${y+b*84}V${y}H${x+a*84}`} stroke={C.weiss} strokeWidth="6" fill="none" opacity=".85"/></svg>)}</>}
  <Credit m={m} dark={flip}/></div>;
 }
-function Cloth({f,x,y,W=780,H=390,sowjet}){
+// open = 0 eingerollt am Mast, 1 ganz entfaltet
+function Cloth({f,x,y,W=780,H=390,sowjet,open=1}){
  const n=130,w=W/n;
- return <g transform={`translate(${x} ${y})`}><defs><g id={sowjet?'su':'ru'}>{sowjet?<><rect width={W} height={H} fill="#f3201b"/><g transform="translate(70 178) scale(1.5)" fill="#ffc65a"><path d={emblem.d}/></g><polygon transform="translate(132 38)" fill="none" stroke="#ffc65a" strokeWidth="5" points={Array.from({length:10},(_,i)=>{const a=Math.PI*(i/5-.5),q=i%2?10:26;return Math.cos(a)*q+','+Math.sin(a)*q;}).join(' ')}/></>:<><rect width={W} height={H/3+1} fill="#f0e8dc"/><rect y={H/3} width={W} height={H/3+1} fill="#2d5aa8"/><rect y={2*H/3} width={W} height={H/3} fill="#e2231c"/></>}</g>
+ return <g transform={`translate(${x} ${y}) scale(${Math.max(.015,open)} 1)`} opacity={open<=0?0:1}><defs><g id={sowjet?'su':'ru'}>{sowjet?<><rect width={W} height={H} fill="#f3201b"/><g transform="translate(70 178) scale(1.5)" fill="#ffc65a"><path d={emblem.d}/></g><polygon transform="translate(132 38)" fill="none" stroke="#ffc65a" strokeWidth="5" points={Array.from({length:10},(_,i)=>{const a=Math.PI*(i/5-.5),q=i%2?10:26;return Math.cos(a)*q+','+Math.sin(a)*q;}).join(' ')}/></>:<><rect width={W} height={H/3+1} fill="#f0e8dc"/><rect y={H/3} width={W} height={H/3+1} fill="#2d5aa8"/><rect y={2*H/3} width={W} height={H/3} fill="#e2231c"/></>}</g>
  {Array.from({length:n},(_,i)=><clipPath key={i} id={(sowjet?'s':'r')+i}><rect x={i*w-.6} width={w+1.2} height={H}/></clipPath>)}</defs>
  {Array.from({length:n},(_,i)=>{const q=i/n,ph=q*8.2-f*.105,dy=Math.sin(ph)*24*Math.pow(q,.75)+q*14,sh=Math.cos(ph)*.3*Math.min(1,q*3);return <g key={i} transform={`translate(0 ${dy})`}><g clipPath={`url(#${(sowjet?'s':'r')+i})`}><use href={sowjet?'#su':'#ru'}/><rect x={i*w-.6} width={w+1.2} height={H} fill={sh>0?'#000':'#fff'} opacity={Math.abs(sh)*(sh>0?1:.55)}/></g></g>;})}</g>;
 }
 export function Flag({s}){
- const f=useCurrentFrame(),{sinkt,unten,steigt,oben}=s.cues,top=96,low=1046,X=1000;
- const down=ease(lin(f,sinkt,unten-4,0,1)),up=ease(lin(f,steigt-14,oben,0,1)),ru=f>=unten,neu=f>=steigt-6,z=1.03+.05*f/s.frames;
+ const f=useCurrentFrame(),{sinkt,unten,steigt,oben}=s.cues,top=96,low=424,X=1000;
+ const down=ease(lin(f,sinkt,unten-26,0,1)),zu=1-ease(lin(f,unten-30,unten-6,0,1)),auf=ease(lin(f,steigt-10,steigt+12,0,1)),up=ease(lin(f,steigt+4,oben,0,1)),ru=f>=unten,neu=f>=steigt-6,z=1.03+.05*f/s.frames;
  return <div style={{...fill,background:'radial-gradient(ellipse 80% 90% at 62% 42%,#4a0a0d,#1d0608 60%,#090304)'}}>
  <svg width="1920" height="1080" style={{...fill,transform:`scale(${z})`,transformOrigin:'55% 60%'}}>
  {Array.from({length:90},(_,i)=>{const d=.5+random('d'+i),x=(random('x'+i)*2100+f*(.5+d)*1.1)%2100-90,y=(random('y'+i)*1200+f*d*2.4)%1200-60;return <circle key={i} cx={x} cy={y} r={1.4+d*2.1} fill={C.weiss} opacity={.12+d*.22}/>;})}
  <rect x={X-13} y="40" width="13" height="800" fill="#c9a78f"/><circle cx={X-6.5} cy="36" r="17" fill="#e9c9a5"/>
- {!ru&&<Cloth f={f} x={X} y={top+(low-top)*down} sowjet/>}{ru&&<Cloth f={f} x={X} y={low+(top-low)*up}/>}
  <g fill="#0b0405" stroke="#7d1013" strokeWidth="3"><path d={`M${X-70} 838h127v-46h-127z M${X-52} 792q45 -34 91 0z`}/><path d={`M${X-440} 1000C${X-420} 890 ${X-250} 836 ${X-6} 836S${X+408} 890 ${X+428} 1000z`}/><rect x="-60" y="998" width="2060" height="160"/></g>
- {Array.from({length:41},(_,i)=><rect key={i} x={-40+i*50} y="1018" width="22" height="90" fill="#3d0a0c"/>)}</svg>
+ {Array.from({length:41},(_,i)=><rect key={i} x={-40+i*50} y="1018" width="22" height="90" fill="#3d0a0c"/>)}
+ {!ru&&<Cloth f={f} x={X} y={top+(low-top)*down} open={zu} sowjet/>}{ru&&<Cloth f={f} x={X} y={low+(top-low)*up} open={auf}/>}</svg>
  <Big lines={[neu?'19:45':'19:35']} size={430} x={84} y={270} color={neu?'weiss':'rot'} frames={s.frames}/><Sub t={neu?'Russische Flagge gehisst':'Flagge der UdSSR eingeholt'} y={645} size={92}/>
  <div style={{position:'absolute',left:92,bottom:34,fontFamily:MONO,fontWeight:500,fontSize:21,color:C.weiss,opacity:.75}}>Grafik. Uhrzeiten laut Akte der Kremlkommandantur, 25.12.1991</div></div>;
 }
