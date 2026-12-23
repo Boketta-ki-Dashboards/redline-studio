@@ -27,5 +27,11 @@ for(const d of readdirSync('episodes')){
  const last=ep.words.at(-1);assert.ok(!last||last.e<S.at(-1).from/b.fps,'Sprache muss vor dem Schlussbild enden');
  console.log(d,S.length,'Szenen,',ep.words.length,'Woerter geprueft');
 }
+// Reihe: lueckenlose Folgennummern, jede Folge mit Titelbild und Nachweis
+readdirSync('episodes').sort().forEach((d,i)=>{
+ assert.equal(Number(/^(\d{3})-/.exec(d)?.[1]),i+1,'Folgennummer '+d);
+ const c=JSON.parse(readFileSync(`episodes/${d}/cover.json`)),m=JSON.parse(readFileSync(`episodes/${d}/media.json`));
+ assert.ok(c.titel.length&&m[c.bild]?.urheber,'cover.json '+d);assert.ok(existsSync(`episodes/${d}/cover.png`),'Titelbild fehlt: '+d);
+});
 assert.throws(()=>cue('w:Nirgends',{words:[]}));
 assert.ok(!JSON.parse(readFileSync('voices/erzaehler-doku.json')).name.includes('Adam'));

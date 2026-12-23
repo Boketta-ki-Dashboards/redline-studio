@@ -2,7 +2,9 @@
 
 **Termin:** 25. Dezember 2026
 
-**Titel:** Der letzte Tag der Sowjetunion
+**Titel:** Der letzte Tag der Sowjetunion (Folge 1)
+
+**Titelbild:** cover.png, 1080 x 1920
 
 **Beschreibung für TikTok:**
 

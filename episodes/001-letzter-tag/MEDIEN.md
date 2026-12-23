@@ -35,6 +35,8 @@ Alle Fotos wurden zugeschnitten, rot eingefärbt und teils freigestellt. Der Nac
 
 Eigene Grafiken: Karten (Grenzen nach [Natural Earth](https://www.naturalearthdata.com), gemeinfrei), Flaggenszene, Schriftkarten, Texturen. Das Emblem auf der Flagge stammt aus der freien Schrift DejaVu Sans.
 
+Titelbild: Porträt gorbi91 (Leo Medvedev, CC BY-SA 4.0, bearbeitet, Nachweis im Bild). Logo: Redline Studio.
+
 Schriften: Sofia Sans Extra Condensed und IBM Plex Mono, beide SIL Open Font License.
 
 ## Offene Rechtefragen

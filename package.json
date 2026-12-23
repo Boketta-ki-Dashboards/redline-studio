@@ -9,7 +9,8 @@
     "postinstall": "node scripts/restore-audio.mjs",
     "audio": "node scripts/restore-audio.mjs",
     "folge": "python3 scripts/narration.py episodes/001-letzter-tag && node scripts/build-episode.mjs episodes/001-letzter-tag && remotion render src/index.jsx Doku out/001-letzter-tag.mp4 --concurrency=4 --crf=17 --color-space=bt709 --audio-bitrate=320k",
-    "bilder": "node scripts/stills.mjs src/index.jsx out/bilder"
+    "bilder": "node scripts/stills.mjs src/index.jsx out/bilder",
+    "cover": "node scripts/cover.mjs"
   },
   "keywords": [],
   "author": "",

@@ -4,11 +4,11 @@ import {readFileSync,writeFileSync,cpSync,mkdirSync,existsSync} from 'node:fs';
 import {basename} from 'node:path';
 import {resolve} from '../src/doc/timeline.mjs';
 // Bildmasse aus dem JPEG-Kopf
-function size(p){const b=readFileSync(p);let i=2;while(i<b.length){const m=b[i+1],l=b.readUInt16BE(i+2);if(m>=0xc0&&m<=0xc3) return {h:b.readUInt16BE(i+5),w:b.readUInt16BE(i+7)};i+=2+l;}throw Error('Kein JPEG: '+p);}
+export function jpegSize(p){const b=readFileSync(p);let i=2;while(i<b.length){const m=b[i+1],l=b.readUInt16BE(i+2);if(m>=0xc0&&m<=0xc3) return {h:b.readUInt16BE(i+5),w:b.readUInt16BE(i+7)};i+=2+l;}throw Error('Kein JPEG: '+p);}
 export function load(dir){
  const j=n=>JSON.parse(readFileSync(`${dir}/${n}.json`,'utf8'));
  const w=existsSync(`${dir}/words.json`)?j('words'):{words:[],sentences:[]};
- return {name:basename(dir),beatmap:j('beatmap'),words:w.words,sentences:w.sentences,scenes:j('scenes'),media:Object.fromEntries(Object.entries(j('media')).map(([k,m])=>[k,{motiv:m.motiv,datum:m.datum,urheber:m.urheber,lizenz:m.lizenz,...size(`${dir}/media/${k}.jpg`)}]))};
+ return {name:basename(dir),beatmap:j('beatmap'),words:w.words,sentences:w.sentences,scenes:j('scenes'),media:Object.fromEntries(Object.entries(j('media')).map(([k,m])=>[k,{motiv:m.motiv,datum:m.datum,urheber:m.urheber,lizenz:m.lizenz,...jpegSize(`${dir}/media/${k}.jpg`)}]))};
 }
 if(process.argv[1]?.endsWith('build-episode.mjs')&&process.argv[2]){
  const dir=process.argv[2].replace(/\/$/,''),ep=load(dir),s=resolve(ep);

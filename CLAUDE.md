@@ -21,3 +21,10 @@ Beide TikTok-Referenzen sind auf den 16:9-Bildbereich zugeschnitten. Die eingebl
 - Ablauf: npm run folge (Ton, Szenen, Render). Einzelbilder mit npm run bilder. Tests mit npm test.
 - Schnittregeln stehen in docs/ANALYSE.md. Der Puls auf jedem Beat, der Ruck alle zwei Beats, schnelle Schnitte und riesige Schrift sind vom Auftraggeber ausdrücklich gewünscht und dürfen nicht abgeschwächt werden. Stärke in src/doc/look.jsx (PULS), "ruhig": true schaltet in einer Szene nur den Ruck ab.
 - texts sind Schlagzeilen: size, w und h sind Obergrenzen, die Schrift füllt den Platz selbst. pos o, m oder u. von und bis verweisen auf cues, hinten legt sie hinter die freigestellte Person. cuts schneidet innerhalb einer Szene auf anderen Ausschnitt oder anderes Bild.
+
+## Folgennummer und Titelbild
+
+- Jedes neue Thema ist automatisch die nächste Folge. Der Ordner heißt episodes/<dreistellige Nummer>-<kurzname>, die Nummer ist immer die höchste vorhandene plus eins. Nicht nachfragen. Änderungen an einer bestehenden Folge bekommen keine neue Nummer.
+- Zu jeder Folge gehört ohne Aufforderung ein Titelbild, 1080 x 1920 hochkant. cover.json im Folgenordner anlegen (titel als drei kurze Zeilen, bild aus media.json, figur mit x, y, w und band), dann npm run cover. Das Ergebnis ist episodes/<folge>/cover.png.
+- Die Vorlage src/doc/Cover.jsx bleibt für die ganze Reihe gleich: freigestelltes Porträt, schräges rotes Band mit „FOLGE n“ aus dem Ordnernamen, Titel über die volle Breite, Logo oben rechts. Gesicht und Mund bleiben frei. Alles Wichtige liegt zwischen y 240 und 1680, damit es im 3:4-Raster des Profils nicht abgeschnitten wird.
+- assets/brand/redline-logo.png ist das Logo von Redline Studio. Es gehört auf jedes Titelbild, nicht als Intro in den Film.
