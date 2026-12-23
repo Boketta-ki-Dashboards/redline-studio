@@ -27,6 +27,9 @@ def build(folder):
     speech=next((p for p in files if p.stem.lower() in ('rede','speech')),None)
     visuals=[p for p in files if p.suffix.lower() in ['.mp4','.mov','.jpg','.jpeg','.png','.webp','.m4v']]
     track=next((p for p in files if p.stem.lower()=='matryoshka'),None)
+    if not track and c.get("useOriginalTrack",False):
+        sp.run(["node","scripts/restore-audio.mjs"],check=True)
+        track=P("assets/audio/matryoshka-ii.wav")
     d={k:c[k] for k in ['label','source','focus','beats','hold','step','lines'] if k in c}
     for key in ['beats','hold','step']:
         if type(d.get(key,1))!=int or not 1<=d.get(key,1)<=1024: raise ValueError(key)

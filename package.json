@@ -5,7 +5,9 @@
   "scripts": {
     "test": "node test.mjs",
     "render": "remotion render src/index.jsx Redline out/redline.mp4 --concurrency=3",
-    "studio": "remotion studio src/index.jsx"
+    "studio": "remotion studio src/index.jsx",
+    "postinstall": "node scripts/restore-audio.mjs",
+    "audio": "node scripts/restore-audio.mjs"
   },
   "keywords": [],
   "author": "",

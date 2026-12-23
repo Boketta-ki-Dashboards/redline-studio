@@ -1,6 +1,6 @@
 # Redline Studio
 
-Eigenständiges Remotion-Projekt für 1920 × 1080 bei 60 fps. 145 BPM, erster Schlag auf Frame 0. Die Vorlage enthält keine Musik oder Nutzermedien.
+Eigenständiges Remotion-Projekt für 1920 × 1080 bei 60 fps. 145 BPM, erster Schlag auf Frame 0. Die Medien liegen in assets. Hinweise zur Nutzung stehen in CLAUDE.md.
 
 ## Mac
 
@@ -9,7 +9,7 @@ Node 22+, Python 3.10+, FFmpeg und Git installieren. Im Projektordner einmal npm
 
 ## Folge erstellen
 
-1. Ordner input erstellen, dort nur die aktuelle Folge ablegen. Optional matryoshka.wav oder matryoshka.mp3 mit passendem Nutzungsrecht dazugeben. offset in Sekunden markiert den ersten verwendeten Beat. Ohne Musikdatei bleibt nur der O-Ton oder Stille.
+1. Ordner input erstellen, dort nur die aktuelle Folge ablegen. Optional matryoshka.wav oder matryoshka.mp3 mit passendem Nutzungsrecht dazugeben. offset in Sekunden markiert den ersten verwendeten Beat. Für die hinterlegte WAV in job.json "useOriginalTrack" auf true setzen. Ohne Auswahl bleibt nur der O-Ton oder Stille.
 2. python3 prepare.py ausführen. Danach optional npm run studio für die Vorschau.
 3. npm run render ausführen. Den nächsten Schnitt wieder bei Schritt 1 beginnen.
 
@@ -37,4 +37,4 @@ step gibt die Anzahl Beats pro Motiv vor, hold die Anzahl pro Text. Bei 72 Beats
 
 ## Actions
 
-Nur zur Veröffentlichung bestimmte Dateien im Ordner episode committen. Actions → Redline → Run workflow. Optional bei einer Rede captions aktivieren. Das MP4 steht nach erfolgreichem Lauf als Artefakt redline bereit. Ein leeres episode rendert die stumme Demo. Für öffentliche Repos alle Eingaben, Logs und Ergebnisse als öffentlich behandeln. Die Tonspur kann separat beim Upload ergänzt werden. Niemals lokale Schnittdaten, Zugangsdaten oder fremde Musik in das öffentliche Repo übernehmen.
+Nur zur Veröffentlichung bestimmte Dateien im Ordner episode committen. Actions → Redline → Run workflow. Optional bei einer Rede captions aktivieren. Das MP4 steht nach erfolgreichem Lauf als Artefakt redline bereit. Ein leeres episode rendert die stumme Demo. Für öffentliche Repos alle Eingaben, Logs und Ergebnisse als öffentlich behandeln. Die Tonspur kann separat beim Upload ergänzt werden. Keine weiteren privaten Medien oder Zugangsdaten ins Repo übernehmen.
