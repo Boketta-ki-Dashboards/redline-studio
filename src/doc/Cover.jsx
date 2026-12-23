@@ -2,7 +2,7 @@ import React from 'react';
 import {Img,staticFile} from 'remotion';
 import {C,HEAD,MONO,fill,satz} from './look.jsx';
 // Titelbild der Reihe, 1080 x 1920. Alles Wichtige liegt zwischen y 260 und 1660, damit es auch im 3:4-Raster des Profils ganz zu sehen ist.
-// Das schraege Band uebernimmt Winkel und Perforation aus dem Logo und traegt die Folgennummer.
+// Das schraege Band mit Filmperforation ist das Erkennungszeichen der Reihe und traegt die Folgennummer.
 const ROT='#f60f12',WINKEL=-13.3;
 const stern=(r,x,y)=>Array.from({length:10},(_,i)=>{const a=Math.PI*(i/5-.5),q=i%2?r*.42:r;return (x+Math.cos(a)*q).toFixed(1)+','+(y+Math.sin(a)*q).toFixed(1);}).join(' ');
 export function Cover({nr,titel,bild,figur,nachweis}){
@@ -17,7 +17,7 @@ export function Cover({nr,titel,bild,figur,nachweis}){
   <div style={{position:'absolute',left:610,top:0,height:124,fontFamily:HEAD,fontWeight:900,fontSize:150,lineHeight:'124px',letterSpacing:0,color:C.schwarz,whiteSpace:'pre'}}>FOLGE {nr}</div>
  </div>
  {z.map((l,i)=>{const top=y+l.base[0]-l.q*.8;y+=l.H+luecke;return <div key={i} style={{position:'absolute',left:64,top,fontFamily:HEAD,fontWeight:900,fontSize:l.q,lineHeight:1,letterSpacing:-l.q*.012,whiteSpace:'pre',color:i===z.length-1?C.hell:C.weiss}}>{l.t}</div>;})}
- <div style={{position:'absolute',right:56,top:284,width:212,height:212,background:'#000'}}><Img src={staticFile('redline-logo.png')} style={{position:'absolute',left:23,top:36,width:166}}/></div>
+ <div style={{position:'absolute',right:56,top:284,width:212,height:212,background:'#000'}}><Img src={staticFile('redline-logo.png')} style={{position:'absolute',left:19,top:26,width:174}}/></div>
  <div style={{position:'absolute',left:66,bottom:36,fontFamily:MONO,fontWeight:500,fontSize:20,color:C.weiss,opacity:.7}}>{nachweis}</div>
  <div style={{...fill,backgroundImage:`url(${staticFile('grain.png')})`,opacity:.16,mixBlendMode:'overlay'}}/>
  </div>;
