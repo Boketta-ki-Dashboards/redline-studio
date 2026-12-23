@@ -28,3 +28,7 @@ Beide TikTok-Referenzen sind auf den 16:9-Bildbereich zugeschnitten. Die eingebl
 - Zu jeder Folge gehört ohne Aufforderung ein Titelbild, 1080 x 1920 hochkant. cover.json im Folgenordner anlegen (titel als drei kurze Zeilen, bild aus media.json, figur mit x, y, w und band), dann npm run cover. Das Ergebnis ist episodes/<folge>/cover.png.
 - Die Vorlage src/doc/Cover.jsx bleibt für die ganze Reihe gleich: freigestelltes Porträt, schräges rotes Band mit „FOLGE n“ aus dem Ordnernamen, Titel über die volle Breite, Logo oben rechts. Gesicht und Mund bleiben frei. Alles Wichtige liegt zwischen y 240 und 1680, damit es im 3:4-Raster des Profils nicht abgeschnitten wird.
 - assets/brand/redline-logo.png ist das Logo von Redline Studio. Es gehört auf jedes Titelbild, nicht als Intro in den Film.
+
+## TikTok-Beschreibung
+
+- Gehört zu jeder Folge, in VEROEFFENTLICHUNG.md. Höchstens 4000 Zeichen, genau 5 Hashtags, viele Emojis (mindestens eines pro Punkt), kurze Absätze zum angenehmen Lesen. Erklärt den Inhalt des Videos, endet mit einer Frage und dem Hinweis auf die nächste Folge. KI-Stimme, Musik und Fotoquellen nennen.
