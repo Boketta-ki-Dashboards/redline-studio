@@ -1,0 +1,37 @@
+name: Redline
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/render.yml"]
+  workflow_dispatch:
+    inputs:
+      captions:
+        description: Rede automatisch transkribieren
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: npm ci && npm test
+      - run: python3 prepare.py episode
+      - if: inputs.captions
+        run: pip install faster-whisper && python3 captions.py
+      - run: npm run render
+      - uses: actions/upload-artifact@v6
+        with:
+          name: redline
+          path: out/redline.mp4
+          retention-days: 3
+          if-no-files-found: error
