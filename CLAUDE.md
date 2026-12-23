@@ -19,4 +19,5 @@ Beide TikTok-Referenzen sind auf den 16:9-Bildbereich zugeschnitten. Die eingebl
 - episodes/<folge>/scenes.json ist die Schnittliste. Zeitmarken: "w:Panzer" (Wortanfang), "w:die#2" (zweites Vorkommen), "b:132.5" (Beat), "s:12.3" (Sekunde), jeweils mit "+0.1" verschiebbar. cam ist [Fokus x, Fokus y, Zoom] für Anfang und Ende.
 - narration/narration.json legt Satzpausen und Beat-Raster fest. media.json enthält Rechte und Grading. Kein Bild ohne vollständigen Nachweis einsetzen.
 - Ablauf: npm run folge (Ton, Szenen, Render). Einzelbilder mit npm run bilder. Tests mit npm test.
-- Schnittregeln stehen in docs/ANALYSE.md. Beim Umbau nichts einführen, was auf dem Beat zurückspringt.
+- Schnittregeln stehen in docs/ANALYSE.md. Der Puls auf jedem Beat, der Ruck alle zwei Beats, schnelle Schnitte und riesige Schrift sind vom Auftraggeber ausdrücklich gewünscht und dürfen nicht abgeschwächt werden. Stärke in src/doc/look.jsx (PULS), "ruhig": true schaltet in einer Szene nur den Ruck ab.
+- texts sind Schlagzeilen: size, w und h sind Obergrenzen, die Schrift füllt den Platz selbst. pos o, m oder u. von und bis verweisen auf cues, hinten legt sie hinter die freigestellte Person. cuts schneidet innerhalb einer Szene auf anderen Ausschnitt oder anderes Bild.

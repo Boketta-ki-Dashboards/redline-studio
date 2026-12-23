@@ -18,7 +18,11 @@ for(const d of readdirSync('episodes')){
  assert.equal(S[0].from,0);assert.equal(S.at(-1).to,b.durationInFrames);
  S.forEach((s,i)=>{if(i) assert.equal(S[i-1].to,s.from);
   for(const k of [s.img,s.left,s.right,...(s.shots||[]).map(q=>q[0])].filter(Boolean)){assert.ok(ep.media[k],s.id+': '+k+' ohne Nachweis');assert.ok(existsSync(`${dir}/media/${k}.jpg`),k);}});
- S.slice(1).forEach((s,i)=>assert.ok(!(s.type==='card'&&S[i].type==='card'),'Zwei Schriftkarten hintereinander: '+s.id));
+ S.slice(1).forEach((s,i)=>assert.ok(!(s.type==='card'&&S[i].type==='card'&&!!s.dark===!!S[i].dark),'Zwei gleiche Schriftkarten hintereinander: '+s.id));
+ for(const s of S) for(const c of s.cuts) if(c.img) assert.ok(ep.media[c.img],s.id+': '+c.img+' ohne Nachweis');
+ // Tempo: hoechstens 1,5 s ohne Schnitt, neues Wort oder Hintergrundwechsel (Karten wechseln alle zwei Beats selbst)
+ for(const s of S.slice(0,-1)) if(!['card','map','list','flag'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
+  e.slice(1).forEach((x,i)=>assert.ok(x-e[i]<=1.5*b.fps,s.id+': '+((x-e[i])/b.fps).toFixed(2)+' s ohne Wechsel'));}
  for(const m of Object.values(ep.media)) assert.ok(m.urheber&&m.lizenz&&m.datum,'Nachweis unvollstaendig');
  const last=ep.words.at(-1);assert.ok(!last||last.e<S.at(-1).from/b.fps,'Sprache muss vor dem Schlussbild enden');
  console.log(d,S.length,'Szenen,',ep.words.length,'Woerter geprueft');

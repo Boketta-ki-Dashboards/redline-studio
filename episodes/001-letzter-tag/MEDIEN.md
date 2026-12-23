@@ -23,6 +23,15 @@ Alle Fotos wurden zugeschnitten, rot eingefärbt und teils freigestellt. Der Nac
 | gum92 | Kantine im GUM, Moskau | 1992 | Much Ramblings | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AQueuing_for_Lunch_in_GUM.jpg) |
 | banner92 | Straßenhandel, Arbat, Moskau | Dezember 1992 | Much Ramblings | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ASelling_Old_Communist_Banners.jpg) |
 | vilnius_soldaten | Pressehaus Vilnius | Januar 1991 | Paulius Lileikis / Litauisches Zentrales Staatsarchiv | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AUnarmed_civilians_defend_the_Lithuanian_Press_House_from_Soviet_army_paratroopers%2C_January_1991%2C_Vilnius%2C_Lithuania.jpg) |
+| senat91b | Kreml, Senatspalast mit Flagge der UdSSR | Sommer 1991 | fdecomite | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ACCCP_1991_%284377705247%29.jpg) |
+| mcdonalds | Warteschlange vor McDonald's, Moskau | 1991 | fdecomite | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ACCCP_1991_%284377719733%29.jpg) |
+| btr | Soldaten am Roten Platz, Moskau | 20.08.1991 | Tove Knutsen | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ARed_army_tanks_%288000380028%29.jpg) |
+| jelzins_panzer | Panzer vor dem Weißen Haus, Moskau | 20.08.1991 | Ole Husby | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AYeltsin%27s_tanks_%288000380340%29.jpg) |
+| barrikade | Barrikade am Weißen Haus, Moskau | 22.08.1991 | Ivan Petrovich Vtorov | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A1991-Barrikad-BelyDom.jpg) |
+| viskuli_drei | Krawtschuk, Schuschkewitsch und Jelzin in Wiskuli | 08.12.1991 | Yuriy Ivanov / RIA Novosti | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ARIAN_archive_52076_Leonid_Kravchuk%2C_Stanislav_Shushkevich_and_Boris_Yeltsin.jpg) |
+| balt_autobahn | Baltischer Weg bei Vilnius | 23.08.1989 | Vladas Ščiavinskas / Litauisches Zentrales Staatsarchiv | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ASegment_of_the_Baltic_Way_on_the_motorway_in_Vilnius%2C_Lithuania.jpg) |
+| dep91 | Abgeordnete des Obersten Sowjets der UdSSR | 12.12.1991 | Yuryi Abramochkin / RIA Novosti | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ARIAN_archive_469369_USSR_Supreme_Soviet_deputies.jpg) |
+| alma_table | Unterzeichnung in Alma-Ata | Dezember 1991 | Yuriy Kuydin / RIA Novosti | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ARIAN_archive_140800_Signing_of_Protocol_on_Establishing_Commonwealth_of_Independent_States.jpg) |
 
 Eigene Grafiken: Karten (Grenzen nach [Natural Earth](https://www.naturalearthdata.com), gemeinfrei), Flaggenszene, Schriftkarten, Texturen. Das Emblem auf der Flagge stammt aus der freien Schrift DejaVu Sans.
 
@@ -31,7 +40,7 @@ Schriften: Sofia Sans Extra Condensed und IBM Plex Mono, beide SIL Open Font Lic
 ## Offene Rechtefragen
 
 - **Musik:** Matryoshka II von drenchrome. Eine Veröffentlichungslizenz liegt nicht vor. Vor dem Upload klären oder den Track über die TikTok-Bibliothek zuordnen.
-- **CC BY-SA:** Diese Fotos verlangen, dass Bearbeitungen unter derselben Lizenz weitergegeben werden. Ob das für den ganzen Film gilt, ist rechtlich nicht eindeutig. Wer das ausschließen will, muss die betroffenen Motive ersetzen: kongress89, panzer_wh, panzer104, viskuli_sign, alma_egemen, alma_heads, gorbi91, rat_sitzung, panzer_blume.
+- **CC BY-SA:** Diese Fotos verlangen, dass Bearbeitungen unter derselben Lizenz weitergegeben werden. Ob das für den ganzen Film gilt, ist rechtlich nicht eindeutig. Wer das ausschließen will, muss die betroffenen Motive ersetzen: kongress89, panzer_wh, panzer104, viskuli_sign, alma_egemen, alma_heads, gorbi91, rat_sitzung, panzer_blume, btr, jelzins_panzer, barrikade, viskuli_drei, dep91, alma_table.
 - **Stimme:** ElevenLabs erlaubt die kommerzielle Nutzung nur in bezahlten Tarifen. Der hinterlegte Schlüssel darf den Tarif nicht auslesen, deshalb bitte im Konto prüfen.
 - **jelzin_fahne:** Urheber ist ITAR-TASS, freigegeben über das Archiv des Kremls. Die Lizenzangabe stammt von Wikimedia Commons.
 - **alma_egemen:** hochgeladen vom Konto EgemenMedia als eigenes Werk.

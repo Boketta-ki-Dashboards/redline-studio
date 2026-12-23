@@ -1,4 +1,5 @@
-import React from 'react';
+import React,{createContext,useContext} from 'react';
+import font from './advance.json';
 import {continueRender,delayRender,interpolate,random,staticFile,useCurrentFrame} from 'remotion';
 import '@fontsource/sofia-sans-extra-condensed/900.css';
 import '@fontsource/sofia-sans-extra-condensed/700.css';
@@ -11,6 +12,18 @@ if(typeof document!=='undefined'){
  const h=delayRender('Schriften');
  Promise.all([['900 90px '+HEAD,'AÄßЖ'],['700 90px '+HEAD,'AÄßЖ'],['500 20px '+MONO,'AÄЖ']].map(([f,t])=>document.fonts.load(f,t))).then(()=>continueRender(h));
 }
+// Der Beat im Bild. Kurve an der Hauptreferenz gemessen: Sprung zwei Frames vor dem Schlag, danach in rund 150 ms
+// zurueck auf die laufende Kamerafahrt. Die Eins jedes Taktes schlaegt staerker. PULS = Hub in Anteilen der Groesse.
+export const PULS={karte:.055,titel:.036,foto:.014};
+const VOR=2,TAU=4.2;
+export const Takt=createContext({from:0,frames:[0],masse:1});
+export function usePuls(){
+ const c=useContext(Takt),a=c.from+useCurrentFrame();let k=0;
+ while(k+1<c.frames.length&&c.frames[k+1]-VOR<=a) k++;
+ return {k,e:Math.exp(-(a-c.frames[k]+VOR)/TAU)*(k%4===0?1.35:1)*c.masse};
+}
+// Anzahl der Zweierschlaege seit Szenenbeginn, fuer Hintergrundwechsel auf dem Beat
+export function useWechsel(){const c=useContext(Takt),{k}=usePuls();let a=0;while(a+1<c.frames.length&&c.frames[a+1]-VOR<=c.from+8) a++;return Math.floor(k/2)-Math.floor(a/2);}
 export const lin=(f,a,b,x,y)=>interpolate(f,[a,Math.max(a+1,b)],[x,y],{extrapolateLeft:'clamp',extrapolateRight:'clamp'});
 export const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
 // Kamera: Punkt (cx,cy) des Bildes in Bildmitte, z = Vergroesserung ueber "cover". Raender bleiben immer gedeckt.
@@ -19,14 +32,21 @@ export function place(w,h,[cx,cy,z]){
  return {width:W,height:H,transform:`translate3d(${k(960-cx*W,1920-W)}px,${k(540-cy*H,1080-H)}px,0)`,position:'absolute',left:0,top:0,maxWidth:'none',transformOrigin:'0 0'};
 }
 export const mixCam=(a,b,p)=>a.map((v,i)=>i===2?v*Math.pow(b[2]/v,p):v+(b[i]-v)*p);
-export function Big({lines,size,x=90,y=90,align='left',color='rot',frames,style}){
- const f=useCurrentFrame(),g=1+.028*f/Math.max(60,frames||120),c=align==='center';
- return <div style={{position:'absolute',left:c?0:x,width:c?1920:undefined,top:y,textAlign:align,fontFamily:HEAD,fontWeight:900,fontSize:size,lineHeight:.83,letterSpacing:-size*.012,color:C[color]||color,whiteSpace:'pre',transform:`scale(${g})`,transformOrigin:c?'50% 50%':'0% 50%',...style}}>{lines.map((l,i)=><div key={i}>{l}</div>)}</div>;
+const breite=t=>[...t].reduce((n,c)=>n+(font.adv[c]??.45)-.012,0),UML=/[ÄÖÜ]/;
+export function satz({lines,size=9999,w=1640,h=880}){
+ const pitch=lines.map((l,i)=>i?(UML.test(l)?.91:.8):font.cap+(UML.test(l)?.14:0)),H=pitch.reduce((a,b)=>a+b,0),q=Math.min(size,w/Math.max(...lines.map(breite)),h/H);
+ return {q,H:H*q,base:pitch.map((_,i)=>pitch.slice(0,i+1).reduce((a,b)=>a+b,0)*q)};
+}
+// Schlagzeile. pos: o = oben, m = Mitte, u = unten. Groesse passt sich an w und h an, size ist nur die Obergrenze.
+export function Big({lines,size,w,h,x=80,y,pos='o',align='left',color='rot',puls='titel',ab=0,style}){
+ const f=useCurrentFrame(),{e}=usePuls(),{q,H,base}=satz({lines,size,w,h}),c=align==='center',top=y??(pos==='u'?1080-92-H:pos==='m'?(1080-H)/2:74);
+ const g=(1+.03*(f-ab)/60)*(1+PULS[puls]*e)*(1+.07*Math.exp(-(f-ab)/3.2));
+ return <div style={{position:'absolute',left:0,top,width:1920,height:H,transform:`scale(${g})`,transformOrigin:c?'50% 50%':`${x+320}px 50%`,fontFamily:HEAD,fontWeight:900,fontSize:q,lineHeight:1,letterSpacing:-q*.012,color:C[color]||color,whiteSpace:'pre',...style}}>{lines.map((l,i)=><div key={i} style={{position:'absolute',left:c?0:x,width:c?1920:undefined,textAlign:align,top:base[i]-q*.8}}>{l}</div>)}</div>;
 }
 export const Sub=({t,x=96,y,size=66,color='weiss',style})=><div style={{position:'absolute',left:x,top:y,fontFamily:HEAD,fontWeight:700,fontSize:size,letterSpacing:.6,lineHeight:1,color:C[color]||color,whiteSpace:'pre',...style}}>{t}</div>;
 // Bildnachweis direkt im Bild. Erfuellt die Namensnennung der CC-Lizenzen auch ohne Beschreibungstext.
 export const Credit=({m,dark})=>m?<div style={{position:'absolute',left:92,bottom:34,fontFamily:MONO,fontWeight:500,fontSize:21,letterSpacing:.2,color:dark?C.schwarz:C.weiss,opacity:dark?.8:.72,textShadow:dark?'none':'0 0 8px #0009'}}>{m.motiv}, {m.datum}. {m.lizenz==='Public domain'?'Gemeinfrei':`Foto: ${m.urheber}, ${m.lizenz}, bearbeitet`}</div>:null;
-export const Tag=({t,frames})=>t?<div style={{position:'absolute',left:90,bottom:78,background:C.schwarz,color:C.hell,fontFamily:HEAD,fontWeight:700,fontSize:60,lineHeight:1,padding:'9px 20px 12px'}}>{t}</div>:null;
+export const Tag=({t,frames})=>t?<div style={{position:'absolute',left:90,bottom:80,background:C.schwarz,color:C.hell,fontFamily:HEAD,fontWeight:700,fontSize:74,lineHeight:1,padding:'9px 22px 13px'}}>{t}</div>:null;
 export function Bg({kind='linien',ghost='СССР',dark,paper}){
  const f=useCurrentFrame(),ink=paper?'#7a1a14':dark?'#c01513':'#3a0305',o=paper?.13:dark?.26:.4;
  const base=paper?'radial-gradient(ellipse 75% 85% at 50% 46%,#f6ecd9,#e6d3b6 70%,#c9ab8a)':dark?'radial-gradient(ellipse 80% 90% at 50% 48%,#43090c,#1b0507 62%,#0a0304)':'radial-gradient(ellipse 78% 92% at 50% 48%,#ff2019,#e01512 46%,#8e0c0d 88%,#6d090b)';
@@ -46,11 +66,17 @@ export function Finish({paper}){
  return <><div style={{...fill,background:'radial-gradient(ellipse 82% 88% at 50% 50%,transparent 55%,#0a0203'+(paper?'55':'aa')+')'}}/>
  <div style={{...fill,backgroundImage:`url(${staticFile('grain.png')})`,backgroundPosition:`${Math.floor(random('x'+k)*512)}px ${Math.floor(random('y'+k)*512)}px`,opacity:.17,mixBlendMode:'overlay'}}/></>;
 }
-// Kurzer Streifenversatz beim Schnitt, hoechstens 10 Frames (0,17 s).
-export function Glitch({on,id,children}){
- const f=useCurrentFrame();
- if(!on||f>=10) return children;
- const k=Math.floor(f/2),amp=[150,95,60,30,12][k];let y=0,i=0;const s=[];
- while(y<1080){const h=28+random(id+k+'h'+i)*150,d=random(id+k+'d'+i)<.55?(random(id+k+'v'+i)-.5)*2*amp:0;s.push([y,Math.min(1080,y+h),d]);y+=h;i++;}
- return <div style={{...fill,background:C.schwarz}}>{s.map(([a,b,d],i)=><div key={i} style={{...fill,clipPath:`inset(${a}px 0 ${1080-b}px 0)`}}><div style={{...fill,transform:`translateX(${d}px)`}}>{children}</div></div>)}</div>;
+// Streifenversatz: beim Schnitt bis 10 Frames, dazu ein kurzer Ruck (6 Frames) alle zwei Beats auf der Achtel dazwischen,
+// so wie in der Hauptreferenz. Nicht direkt nach einem Schnitt und nicht in ruhigen Szenen.
+export function Glitch({on,ruhig,id,frames,children}){
+ const f=useCurrentFrame(),c=useContext(Takt),a=c.from+f;let amp=0,k=0;
+ if(on&&f<10){k=Math.floor(f/2);amp=[150,95,60,30,12][k];}
+ else if(!ruhig&&f>=16&&f<frames-3){
+  const b=c.frames.findIndex((x,i)=>i%2===0&&i+1<c.frames.length&&a>=Math.round((x+c.frames[i+1])/2)&&a<Math.round((x+c.frames[i+1])/2)+6);
+  if(b>=0){k=100*b+Math.floor((a-Math.round((c.frames[b]+c.frames[b+1])/2))/2);amp=[46,30,14][k%100];}
+ }
+ if(!amp) return children;
+ let y=0,i=0;const s=[];
+ while(y<1080){const h=28+random(id+k+'h'+i)*170,d=random(id+k+'d'+i)<.55?(random(id+k+'v'+i)-.5)*2*amp:0;s.push([y,Math.min(1080,y+h),d]);y+=h;i++;}
+ return <div style={{...fill,background:C.schwarz}}><div style={fill}>{children}</div>{s.map(([a,b,d],i)=><div key={i} style={{...fill,clipPath:`inset(${a}px 0 ${1080-b}px 0)`}}><div style={{...fill,transform:`translateX(${d}px)`}}>{children}</div></div>)}</div>;
 }

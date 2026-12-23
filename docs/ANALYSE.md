@@ -24,13 +24,15 @@ Läuft auf demselben Track, ab Trackanfang.
 
 **Der Schnitt folgt der Stimme, nicht dem Beat.** Ein deutscher Sprecher trägt den Film. Von 39 harten Schnitten liegen 28 höchstens 0,1 s neben einem Wortbeginn (Median 0,05 s, bei zufälligen Schnitten wären es 0,12 s). Zum Beat besteht kein Zusammenhang.
 
-**Der Beat arbeitet innerhalb der Einstellung.** Ab Einstellungsbeginn wechselt etwa alle 0,83 s (2 Beats) der Hintergrund, oder ein kurzer Glitch zündet. Erst im Finale (ab 54,97) wechselt das Bild auf jedem Beat. Das ist die Steigerung.
+**Das Bild springt auf jedem Beat.** (Nachtrag, in der ersten Fassung dieser Analyse übersehen.) Zwei Frames vor dem Schlag wird alles schlagartig größer und federt in etwa 150 ms zurück, auf die laufende Kamerafahrt von ca. 2,5 % pro Sekunde. Schrift auf Karten springt um rund 5 %, Porträts und Fotos um rund 0,9 %. Alle zwei Beats kommt auf der Achtel dazwischen ein kurzer seitlicher Ruck in Streifen dazu (ca. 0,1 s). Das ist der Kern des Gefühls.
 
-- Einstellungslänge 0,6–2,9 s, Median 1,5 s.
+**Der Beat arbeitet auch im Hintergrund.** Ab Einstellungsbeginn wechselt etwa alle 0,83 s (2 Beats) der Hintergrund, oder ein kurzer Glitch zündet. Erst im Finale (ab 54,97) wechselt das Bild auf jedem Beat. Das ist die Steigerung.
+
+- Einstellungslänge 0,6–2,9 s, Median 1,5 s. Irgendein sichtbarer Wechsel alle 0,67 s, bei Merz und Lawrow alle 0,44 s.
 - Zwei Welten: helles Rot mit schwarzer Schrift (`#fe1816` in der Mitte, `#790d0d` am Rand) und fast schwarzes Rot mit roter Schrift (`#430a0a` bis `#2d080a`). Dunkel ist für Porträts reserviert.
 - Bildtypen: Schriftkarte, Porträt freigestellt auf Dunkel, Zähler (0 → 103), Foto mit Schrift, gekipptes Raster-Oval, Silhouette, Symbol (Auge), geteiltes Bild im Finale.
 - Hintergründe der Schriftkarten: laufende Linien, Kreise, Diagonalstreifen, übergroßes Wort als Schatten.
-- Schrift: schmale fette Grotesk (Wirkung wie Bebas Neue), Versalien, ca. 20 % der Bildhöhe bei kurzen Wörtern. Darunter eine sehr kleine normale Zeile mit dem Zusammenhang.
+- Schrift: schmale fette Grotesk (Wirkung wie Bebas Neue), Versalien, 19–30 % der Bildhöhe (Versalhöhe). Darunter eine sehr kleine normale Zeile mit dem Zusammenhang.
 - Glitch: ca. 4–6 Bilder bei 30 fps. Erstes Bild heller oder dunkler, waagerechte Streifen versetzt, leichter Farbversatz, dann sofort ruhig. Überschrift erscheint kurz nach dem Bild, die kleine Zeile danach.
 - Zwischen den Glitches wächst das Bild langsam und ohne Neustart.
 - Musik konstant ca. 4 dB unter Original, kein hörbares Absenken unter der Stimme.
@@ -43,7 +45,7 @@ Derselbe Track, um 0,33 s später eingesetzt. O-Ton in drei Sprachen (Deutsch, E
 - **Hier schneidet der Beat.** Auf praktisch jedem Beat wechselt der Bildausschnitt oder der Hintergrund (Raum ↔ glattes Rot). Der O-Ton läuft darunter durch.
 - Die Schlagzeile steht 2–6 Beats und wechselt mit der Aussage.
 - Die Person ist freigestellt und steht **vor** der Schrift. Dadurch entsteht Tiefe ohne Effekte.
-- Schlagzeile ca. 30 % der Bildhöhe, `#0a0000` auf `#e8001b`, im Raum `#b70019`.
+- Schlagzeile 25–38 % der Bildhöhe, `#0a0000` auf `#e8001b`, im Raum `#b70019`.
 - Das Zitat baut sich Zeile für Zeile auf. Feste Fußleiste mit Name, Ort, Datum und Quelle. Eigenes Feld „FAKT“ zur Einordnung.
 - Musik in den ersten 2 s fast weg, danach ca. 6 dB unter Original, ab 25 s volle Lautstärke für Schlussfrage und Logo.
 
@@ -57,11 +59,11 @@ Derselbe Track, um 0,33 s später eingesetzt. O-Ton in drei Sprachen (Deutsch, E
 ## Regeln für den Pilot
 
 1. Schnitte auf Wortanfänge setzen. Bei O-Ton-Folgen Bildausschnitte auf den Beat.
-2. Akzente alle 2 Beats, gezählt ab Einstellungsbeginn. Jeder Beat nur im Finale.
+2. Mindestens alle 0,7 s ein sichtbarer Wechsel: Schnitt, neuer Ausschnitt, neues Wort oder neuer Hintergrund. Motivwechsel auf jedem Beat nur im Finale.
 3. Nie zweimal hintereinander derselbe Bildtyp mit demselben Hintergrund.
-4. Bewegung läuft über die ganze Einstellung durch, nichts springt auf dem Beat zurück.
-5. Glitch höchstens 0,2 s, nur beim Schnitt und auf Akzenten.
-6. Schrift bleibt groß. Lange Texte umbrechen, nicht verkleinern.
+4. Die Kamerafahrt läuft über die ganze Einstellung durch. Darauf sitzt auf jedem Beat ein kurzer Puls, der auf die Fahrt zurückfedert. Verboten bleibt nur der Neustart wie in v1: feste Positionen, die sich im Kreis wiederholen.
+5. Streifenruck alle zwei Beats, höchstens 0,1 s. Größerer Glitch höchstens 0,2 s und nur an wenigen Schnitten.
+6. Schlagzeilen füllen die Breite, Versalhöhe möglichst 20–40 % des Bildes. Lieber ein Wort als ein Satz. Gesichter und Hauptmotiv nicht verdecken.
 7. Personen freistellen und vor die Schrift setzen.
 8. Dunkle Welt nur für Porträts und Wendepunkte.
 9. Musik ca. 4 dB unter Original, für Schluss oder Pausen hochziehen.

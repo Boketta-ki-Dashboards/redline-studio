@@ -23,6 +23,8 @@ export function resolve(ep){
  s.forEach((x,i)=>{
   x.to=i+1<s.length?s[i+1].from:total;x.frames=x.to-x.from;
   if(x.frames<6) throw Error('Szene '+x.id+' ist kuerzer als 6 Frames');
+  // Schnitte innerhalb einer Szene: anderer Ausschnitt, anderes Bild oder anderer Text
+  let z=x.t-.05;x.cuts=(x.cuts||[]).map(c=>{const t=cue(c.at,ep,c.at[0]==='w'?z:-1);if(c.at[0]==='w')z=t;const f=fr(t)-x.from-(c.at[0]==='w'?1:0);if(f<3||f>=x.frames) throw Error('Schnitt '+c.at+' liegt ausserhalb von '+x.id);return {...c,f};});
   let a=x.t-.05;
   x.cues=Object.fromEntries(Object.entries(x.cues||{}).map(([k,v])=>{const t=cue(v,ep,v[0]==='w'?a:-1);if(v[0]==='w')a=t;const f=fr(t)-x.from;if(f<0||f>=x.frames) throw Error('Marke '+k+' liegt ausserhalb von '+x.id);return [k,f];}));
  });

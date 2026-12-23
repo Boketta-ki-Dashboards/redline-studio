@@ -390,5 +390,178 @@
    "gamma": 0.9,
    "contrast": 1.2
   }
+ },
+ "senat91b": {
+  "motiv": "Kreml, Senatspalast mit Flagge der UdSSR",
+  "datum": "Sommer 1991",
+  "urheber": "fdecomite",
+  "urheberOriginal": "fdecomite",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ACCCP_1991_%284377705247%29.jpg",
+  "datei": "CCCP 1991 (4377705247).jpg",
+  "credit": "CCCP 1991 Uploaded by tm",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 1.35,
+   "contrast": 1.2,
+   "mix": [
+    0.3,
+    0.4,
+    0.3
+   ],
+   "spot": [
+    0.51,
+    0.41,
+    0.56,
+    0.49
+   ]
+  }
+ },
+ "mcdonalds": {
+  "motiv": "Warteschlange vor McDonald's, Moskau",
+  "datum": "1991",
+  "urheber": "fdecomite",
+  "urheberOriginal": "fdecomite",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ACCCP_1991_%284377719733%29.jpg",
+  "datei": "CCCP 1991 (4377719733).jpg",
+  "credit": "CCCP 1991 Uploaded by tm",
+  "file": "cccp_a",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.95,
+   "contrast": 1.2,
+   "mix": [
+    0.6,
+    0.3,
+    0.1
+   ]
+  }
+ },
+ "btr": {
+  "motiv": "Soldaten am Roten Platz, Moskau",
+  "datum": "20.08.1991",
+  "urheber": "Tove Knutsen",
+  "urheberOriginal": "Tove Knutsen",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "nennung": "Tove Knutsen",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARed_army_tanks_%288000380028%29.jpg",
+  "datei": "Red army tanks (8000380028).jpg",
+  "credit": "Red army tanks",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.85,
+   "contrast": 1.2
+  }
+ },
+ "jelzins_panzer": {
+  "motiv": "Panzer vor dem Weißen Haus, Moskau",
+  "datum": "20.08.1991",
+  "urheber": "Ole Husby",
+  "urheberOriginal": "Ole Husby from Melhus, Norway",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3AYeltsin%27s_tanks_%288000380340%29.jpg",
+  "datei": "Yeltsin's tanks (8000380340).jpg",
+  "credit": "Yeltsin's tanks",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 1.05,
+   "contrast": 1.25
+  }
+ },
+ "barrikade": {
+  "motiv": "Barrikade am Weißen Haus, Moskau",
+  "datum": "22.08.1991",
+  "urheber": "Ivan Petrovich Vtorov",
+  "urheberOriginal": "Ivan Petrovich Vtorov",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3A1991-Barrikad-BelyDom.jpg",
+  "datei": "1991-Barrikad-BelyDom.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.95,
+   "contrast": 1.2
+  }
+ },
+ "viskuli_drei": {
+  "motiv": "Krawtschuk, Schuschkewitsch und Jelzin in Wiskuli",
+  "datum": "08.12.1991",
+  "urheber": "Yuriy Ivanov / RIA Novosti",
+  "urheberOriginal": "Yuriy Ivanov / Юрий Иванов",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #52076 / Yuriy Ivanov / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_52076_Leonid_Kravchuk%2C_Stanislav_Shushkevich_and_Boris_Yeltsin.jpg",
+  "datei": "RIAN archive 52076 Leonid Kravchuk, Stanislav Shushkevich and Boris Yeltsin.jpg",
+  "credit": "RIA Novosti archive, image #52076, http://visualrian.ru/ru/site/gallery/#52076 35 mm film / 35 мм негатив",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.8,
+   "contrast": 1.2,
+   "local": 0.3
+  }
+ },
+ "balt_autobahn": {
+  "motiv": "Baltischer Weg bei Vilnius",
+  "datum": "23.08.1989",
+  "urheber": "Vladas Ščiavinskas / Litauisches Zentrales Staatsarchiv",
+  "urheberOriginal": "Photographer Vladas Ščiavinskas. Lithuanian State Central Archives.",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ASegment_of_the_Baltic_Way_on_the_motorway_in_Vilnius%2C_Lithuania.jpg",
+  "datei": "Segment of the Baltic Way on the motorway in Vilnius, Lithuania.jpg",
+  "credit": "https://ltmkm.lt/revoliucija/exhibitions/1989/ (direct link: https://ltmkm.lt/revoliucija/wp-content/uploads/2020/12/15.-0-104448.jpg)",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.9,
+   "contrast": 1.2
+  }
+ },
+ "dep91": {
+  "motiv": "Abgeordnete des Obersten Sowjets der UdSSR",
+  "datum": "12.12.1991",
+  "urheber": "Yuryi Abramochkin / RIA Novosti",
+  "urheberOriginal": "Yuryi Abramochkin / Юрий Абрамочкин",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #469369 / Yuryi Abramochkin / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_469369_USSR_Supreme_Soviet_deputies.jpg",
+  "datei": "RIAN archive 469369 USSR Supreme Soviet deputies.jpg",
+  "credit": "RIA Novosti archive, image #469369, http://visualrian.ru/ru/site/gallery/#469369 35 mm slide / 35 мм слайд",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.75,
+   "contrast": 1.2,
+   "local": 0.3
+  }
+ },
+ "alma_table": {
+  "motiv": "Unterzeichnung in Alma-Ata",
+  "datum": "Dezember 1991",
+  "urheber": "Yuriy Kuydin / RIA Novosti",
+  "urheberOriginal": "Yuriy Kuydin / Юрий Куйдин",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #140800 / Yuriy Kuydin / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_140800_Signing_of_Protocol_on_Establishing_Commonwealth_of_Independent_States.jpg",
+  "datei": "RIAN archive 140800 Signing of Protocol on Establishing Commonwealth of Independent States.jpg",
+  "credit": "RIA Novosti archive, image #140800, http://visualrian.ru/ru/site/gallery/#140800 35 mm film / 35 мм негатив",
+  "grade": {
+   "pal": "rot",
+   "gamma": 0.85,
+   "contrast": 1.2,
+   "local": 0.2
+  }
  }
 }

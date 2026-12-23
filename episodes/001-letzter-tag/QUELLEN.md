@@ -19,4 +19,7 @@ Alle Abrufe am 23. Dezember 2026.
 - **Uhrzeit des Flaggenwechsels:** Zeitungen nennen auch 19:32 Uhr. Der Film nutzt die Zeiten der amtlichen Akte.
 - **Litauen, Lettland, Estland:** Sie betrachteten sich als besetzt, nicht als austretende Unionsrepubliken. Die Kürze der Folge lässt diese Unterscheidung nicht zu.
 - **Foto zum Rat der Republiken:** Aufnahme vom 24. Dezember 1991. RIA Novosti beschriftet sie als „Rat der Nationalitäten“. Das Datum steht im Bild.
+- **Weiteres Foto zum Rat der Republiken:** Abgeordnete des Obersten Sowjets am 12. Dezember 1991, nicht am 26. Das Datum steht im Bild.
+- **Runder Tisch in Alma-Ata:** RIA Novosti datiert das Foto auf den 19. Dezember, unterzeichnet wurde am 21. Im Bild steht deshalb nur „Dezember 1991“.
+- **McDonald's in Moskau:** Aufnahme von 1991, steht als Sinnbild für die Öffnung unter Gorbatschow. Die Marke erscheint nur als Teil des historischen Fotos.
 - **Gorbatschow vor der Kamera:** Gezeigt wird ein Porträt vom 24. Oktober 1991, kein Bild der Fernsehansprache. Das Datum steht im Bild. Von der Ansprache selbst war kein Material mit geklärten Rechten zu finden.
