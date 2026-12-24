@@ -1,0 +1,11 @@
+{
+ "text": "Folgt Redline für mehr!",
+ "profil": "voices/erzaehler-doku.json",
+ "voice_id": "Fghah4fztZORbiKfIGAs",
+ "model_id": "eleven_v4",
+ "seed": 2512,
+ "a": 0.01,
+ "b": 1.653,
+ "start": 0.32,
+ "hinweis": "Festes Sprachasset. Nicht pro Folge neu erzeugen. start ist die Pause nach dem Informationsteil in Sekunden."
+}

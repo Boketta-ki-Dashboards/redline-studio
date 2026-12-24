@@ -1,5 +1,6 @@
 {
  "titel": ["DER LETZTE", "TAG DER", "SOWJETUNION"],
  "bild": "gorbi91",
- "figur": {"x": 90, "y": 140, "w": 760, "band": 782}
+ "veroeffentlicht": true,
+ "figur": {"x": 160, "y": 112, "w": 625}
 }

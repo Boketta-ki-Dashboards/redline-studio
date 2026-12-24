@@ -11,24 +11,48 @@ Beide TikTok-Referenzen sind auf den 16:9-Bildbereich zugeschnitten. Die eingebl
 
 ## Zwei Sprachformate
 
-1. **Dokumentation und Erklärvideo.** Eine einzige deutsche Männerstimme führt durch die ganze Folge. Profil und Voice-ID in voices/erzaehler-doku.json. Kein Adam, auch nicht als Ersatz. Keine Stimme, kein Tempo und kein Branding aus anderen Projekten. Tempo bleibt natürlich, bei Überlänge Text kürzen. O-Töne historischer Personen nicht unter die Erzählung legen. Vorbild ist episodes/001-letzter-tag.
+1. **Dokumentation und Erklärvideo.** Eine einzige deutsche Männerstimme führt durch die ganze Folge. Profil und Voice-ID in voices/erzaehler-doku.json. Kein Adam, auch nicht als Ersatz. Keine Stimme, kein Tempo und kein Branding aus anderen Projekten. Tempo bleibt natürlich, bei Überlänge Text kürzen. O-Töne historischer Personen nicht unter die Erzählung legen. Qualitätsreferenz ist episodes/001-letzter-tag, Vorbild für Aufbau und Ablauf episodes/002-juliane-koepcke.
 2. **Internationale Rede.** Originalstimme und Originalsprache zusammenhängend erhalten, keine deutsche Stimme darüber. Person rechts, deutsche Übersetzung links in kurzen Sinneinheiten synchron zum Gesagten, lange Aussagen auf mehrere Einblendungen verteilen, Schlüsselwörter dürfen größer sein. Sichtbar sind Name, Funktion zum Redezeitpunkt, Datum, Quelle und der Hinweis „Übersetzung“. Zitat und Einordnung getrennt zeigen, Behauptungen nicht als Fakt ausgeben. Bildausschnitte und Hintergründe wechseln auf dem Beat, Silben und Aussagen werden nicht zerschnitten. Noch nicht als eigener Szenentyp gebaut, bisher über prepare.py.
 
 ## Dokumentationsfolge bearbeiten
 
 - episodes/<folge>/scenes.json ist die Schnittliste. Zeitmarken: "w:Panzer" (Wortanfang), "w:die#2" (zweites Vorkommen), "b:132.5" (Beat), "s:12.3" (Sekunde), jeweils mit "+0.1" verschiebbar. cam ist [Fokus x, Fokus y, Zoom] für Anfang und Ende.
 - narration/narration.json legt Satzpausen und Beat-Raster fest. media.json enthält Rechte und Grading. Kein Bild ohne vollständigen Nachweis einsetzen.
-- Ablauf: npm run folge (Ton, Szenen, Render). Einzelbilder mit npm run bilder. Tests mit npm test.
+- Ablauf: npm run folge -- 2 (Ton, Szenen, Film, Titelbild, Beschreibung, Prüfung, Paket). Ohne Nummer wird die höchste Folge genommen, mit --nur=film,pruefung einzelne Schritte. Alle Skripte wählen die Folge über scripts/folgen.mjs, nirgends einen Folgennamen fest eintragen. Einzelbilder mit npm run bilder. Tests mit npm test.
+- Neuer Sprechertext: narration/text.json schreiben (text sichtbar, spoken gesprochen), python3 scripts/saetze.py <ordner> --text, damit die Stimme erzeugen (scripts/voice.py), dann scripts/saetze.py ohne --text für die Satzgrenzen, scripts/beatmap.py --beats n --outro 6. Lange Beats so wählen, dass der Informationsteil rund 60 s hat.
+- Zeitleiste, Sprechertext und Untertitel schreibt node scripts/zeitleiste.mjs <nummer>, Nachweise python3 scripts/nachweise.py <ordner>.
+- Grafikszenen für jedes Thema in src/doc/grafik.jsx: route (Karte aus scripts/map-land.py), fall, bruch, lauf, tage, wochen, punkte, drei. Montagen und Schemata sind im Bild immer als solche beschriftet.
 - Schnittregeln stehen in docs/ANALYSE.md. Der Puls auf jedem Beat, der Ruck alle zwei Beats, schnelle Schnitte und riesige Schrift sind vom Auftraggeber ausdrücklich gewünscht und dürfen nicht abgeschwächt werden. Stärke in src/doc/look.jsx (PULS), "ruhig": true schaltet in einer Szene nur den Ruck ab.
 - texts sind Schlagzeilen: size, w und h sind Obergrenzen, die Schrift füllt den Platz selbst. pos o, m oder u. von und bis verweisen auf cues, hinten legt sie hinter die freigestellte Person. cuts schneidet innerhalb einer Szene auf anderen Ausschnitt oder anderes Bild.
 
+## Watchtime
+
+Jede neue Folge folgt docs/WATCHTIME.md (Curiosity Reloops): sofort Inhalt, starke erste Aussage, früh eine zentrale Frage, etwa alle 7 bis 12 Sekunden ein natürlicher Spannungsimpuls, jede offene Frage wird beantwortet oder ehrlich als ungeklärt benannt. DRAMATURGIE.md vor der Vertonung schreiben.
+
+## Markenoutro
+
+- Nach der letzten Informationsszene folgt automatisch src/doc/BrandOutro.jsx mit dem Original-Block assets/brand/redline-logo.png. Gesprochen wird immer „Folgt Redline für mehr!“ aus assets/brand/outro/folgt-redline.mp3. Dieses Sprachasset ist fertig und wird nie neu erzeugt.
+- Informationsteil und Outro sind getrennte Zeiten: beatmap.json hat durationInFrames (Information, rund 60 s) und totalFrames (mit Outro, 6 Beats, rund 2,5 s). Das Outro darf den Informationsteil nie verkürzen. Keine weiteren Abspänne, keine Vorschau, keine Social-Symbole.
+- Folge 1 ist ohne Outro veröffentlicht und bleibt so.
+
 ## Folgennummer und Titelbild
 
-- Jedes neue Thema ist automatisch die nächste Folge. Der Ordner heißt episodes/<dreistellige Nummer>-<kurzname>, die Nummer ist immer die höchste vorhandene plus eins. Nicht nachfragen. Änderungen an einer bestehenden Folge bekommen keine neue Nummer.
-- Zu jeder Folge gehört ohne Aufforderung ein Titelbild, 1080 x 1920 hochkant. cover.json im Folgenordner anlegen (titel als drei kurze Zeilen, bild aus media.json, figur mit x, y, w und band), dann npm run cover. Das Ergebnis ist episodes/<folge>/cover.png.
-- Die Vorlage src/doc/Cover.jsx bleibt für die ganze Reihe gleich: freigestelltes Porträt, schräges rotes Band mit „FOLGE n“ aus dem Ordnernamen, Titel über die volle Breite, Logo oben rechts. Gesicht und Mund bleiben frei. Alles Wichtige liegt zwischen y 240 und 1680, damit es im 3:4-Raster des Profils nicht abgeschnitten wird.
+- Redaktionsplan: 001 Der letzte Tag der Sowjetunion, 002 Juliane Koepcke und LANSA-Flug 508, 003 Nicolae Ceaușescu und Weihnachten 1989, 004 Der sowjetische Weihnachtsbaum. Nennt ein Auftrag eine Nummer, gilt diese, auch wenn eine Nummer dazwischen noch fehlt.
+
+- Jedes neue Thema ist automatisch die nächste Folge. Der Ordner heißt episodes/<dreistellige Nummer>-<kurzname>. Ohne Vorgabe ist die Nummer die höchste vorhandene plus eins (node scripts/folgen.mjs --naechste). Nicht nachfragen. Änderungen an einer bestehenden Folge bekommen keine neue Nummer.
+- Zu jeder Folge gehört ohne Aufforderung ein Titelbild, 1080 x 1920 hochkant. cover.json im Folgenordner anlegen (titel als drei kurze Zeilen, bild aus media.json, figur mit x, y und w, für Motive ohne Schultern schultern false), dann npm run cover -- <nummer>. Das Ergebnis ist episodes/<folge>/cover.png. Danach immer die Kontrollvorschau out/kontrolle/<folge>/cover-vorschau.png ansehen (3:4-Raster, Aufrufanzeige, kleine Kacheln). Die nachgestellte Oberfläche kommt nie ins Titelbild.
+- Die Vorlage src/doc/Cover.jsx bleibt für die ganze Reihe gleich: freigestelltes Porträt, schräges rotes Band mit „FOLGE n“ aus dem Ordnernamen, Titel über die volle Breite, Logo oben rechts. Gesicht und Mund bleiben frei. Sicherheitszonen in src/doc/cover-layout.mjs: Titel höchstens 880 px breit, 100 px Rand, Unterkante spätestens y 1470, Zeilen höchstens 230 px. Darunter liegt im Profil die Aufrufanzeige, sie hatte beim ersten Titelbild SOWJETUNION verdeckt. Das Band setzt sich automatisch über den Titel.
+- Veröffentlichte Titelbilder nicht überschreiben. "veroeffentlicht": true in cover.json schreibt stattdessen cover-optimiert.png.
 - assets/brand/redline-logo.png ist der Thumbnail-Block, der Schriftzug „RED LINE STUDIO“ in Rot auf schwarzem Quadrat. Vom Auftraggeber dauerhaft für alle Titelbilder festgelegt, nicht austauschen. Das R-Zeichen mit der schrägen Linie ist davon unabhängig (z. B. Profilbild) und kommt nicht aufs Titelbild. Der Block gehört auf jedes Titelbild, nicht als Intro in den Film.
 
 ## TikTok-Beschreibung
 
-- Gehört zu jeder Folge, in VEROEFFENTLICHUNG.md. Höchstens 4000 Zeichen, genau 5 Hashtags, viele Emojis (mindestens eines pro Punkt), kurze Absätze zum angenehmen Lesen. Erklärt den Inhalt des Videos, endet mit einer Frage und dem Hinweis auf die nächste Folge. KI-Stimme, Musik und Fotoquellen nennen.
+- Gehört zu jeder Folge, in VEROEFFENTLICHUNG.md. Daraus erzeugt npm run caption -- <nummer> die gleichlautende caption.txt zum Kopieren.
+- Zielwert rund 1.700 Zeichen, erlaubt sind 1.500 bis 1.900 einschließlich Hashtags. Genau 5 Hashtags. Vorbild ist die Beschreibung von Folge 1.
+- Eigener lesenswerter Kurzbeitrag mit Zusatzwissen, keine Wiederholung des Sprechertexts. Fragender Einstieg, viele passende Emojis (mindestens eines pro Punkt), kurze Absätze, Frage an die Community, dezenter Hinweis auf die nächste Folge. Respektvoll, wenn es um Tote geht.
+- KI-Stimme, Musik, Fotoquellen und Hauptquellen nennen. Im Abschlussbericht immer vollständig kopierbar ausgeben.
+
+## Prüfung und Übergabe
+
+- npm run folge endet mit scripts/pruefung.py. Es misst die fertige MP4: Länge, Bilder, Lautheit, Versatz, schwarze Bilder, Blitze, Stillstand, Schnitte. Bericht und Kontrollbilder liegen in out/kontrolle/<folge>. Die Kontrollbilder immer selbst ansehen, ein grüner Lauf allein genügt nicht.
+- Das Paket out/redline-<folge> enthält MP4, cover.png, caption.txt, VEROEFFENTLICHUNG.md und QUELLEN.md. Der Workflow Redline liefert dasselbe als Artefakt redline-<folge> und die Kontrolle getrennt als kontrolle-<folge>. Das Repository ist öffentlich, Artefakte sind es damit auch.

@@ -3,19 +3,21 @@ import {Img,random,staticFile,useCurrentFrame} from 'remotion';
 import {Bg,Big,C,Credit,HEAD,MONO,PULS,Sub,Tag,ease,fill,lin,mixCam,place,usePuls,useWechsel} from './look.jsx';
 import map from './ussr-map.json';
 import emblem from './emblem.json';
-const src=(ep,k,cut)=>staticFile(`${ep.name}/media/${k}${cut?'.cut.webp':'.jpg'}`);
+export const src=(ep,k,cut)=>staticFile(`${ep.name}/media/${k}${cut?'.cut.webp':'.jpg'}`);
 const beat=ep=>3600/ep.beatmap.bpm;
-const note={position:'absolute',left:84,bottom:34,fontFamily:MONO,fontWeight:500,fontSize:21,color:C.weiss,opacity:.75};
+export const note={position:'absolute',left:84,bottom:34,fontFamily:MONO,fontWeight:500,fontSize:21,color:C.weiss,opacity:.75};
 const SH={unten:'linear-gradient(0deg,#0a0304f0 6%,#0a0304b8 34%,transparent 66%)',oben:'linear-gradient(0deg,#0a0304c0,transparent 14%),linear-gradient(180deg,#0a0304f0 8%,#0a0304b0 40%,transparent 64%)'};
-const Shade=({k})=><div style={{...fill,background:SH[k]||'linear-gradient(0deg,#0a0304b0,transparent 20%)'}}/>;
+export const Shade=({k})=><div style={{...fill,background:SH[k]||'linear-gradient(0deg,#0a0304b0,transparent 20%)'}}/>;
 // aktueller Schnitt innerhalb der Szene, samt Start und Laenge
-function take(s,f){let c=s,a=0,n=s.frames;s.cuts.forEach((q,i)=>{if(f>=q.f){c={...s,...q};a=q.f;}else n=Math.min(n,q.f);});return {...c,a,p:(f-a)/Math.max(1,n-a)};}
-const Texte=({s,f,hinten})=>(s.texts||[]).filter(t=>!!t.hinten===!!hinten).map((t,i)=>{const a=t.von?s.cues[t.von]:0,b=t.bis?s.cues[t.bis]:1e9;return f>=a&&f<b?<Big key={i} {...t} ab={a}/>:null;});
+export function take(s,f){let c=s,a=0,n=s.frames;s.cuts.forEach((q,i)=>{if(f>=q.f){c={...s,...q};a=q.f;}else n=Math.min(n,q.f);});return {...c,a,p:(f-a)/Math.max(1,n-a)};}
+export const Texte=({s,f,hinten})=>(s.texts||[]).filter(t=>!!t.hinten===!!hinten).map((t,i)=>{const a=t.von?s.cues[t.von]:0,b=t.bis?s.cues[t.bis]:1e9;return f>=a&&f<b?<Big key={i} {...t} ab={a}/>:null;});
+// Regen als Grafik ueber einem Foto
+export const Regen=({f,n=150})=><svg width="1920" height="1080" style={fill}>{Array.from({length:n},(_,i)=>{const v=34+random('rv'+i)*26,L=60+random('rl'+i)*90,y=(random('ry'+i)*1300+f*v)%1300-150,x=random('rx'+i)*2100-60-y*.12;return <line key={i} x1={x} y1={y} x2={x-L*.12} y2={y+L} stroke={C.weiss} strokeWidth={1.5+random('rw'+i)*2} opacity={.14+random('ro'+i)*.3}/>;})}</svg>;
 export function Photo({s,ep}){
  const f=useCurrentFrame(),{e}=usePuls(),c=take(s,f),m=ep.media[c.img],z=1+PULS.foto*e;
  if(s.solo){const p=c.place,k=(1+(p.grow||.07)*c.p)*z;return <div style={fill}><Bg kind={s.redbg||'linien'} dark={!s.redbg}/><Texte s={s} f={f} hinten/><Img src={src(ep,c.img,true)} style={{position:'absolute',left:p.x,top:p.y,width:p.w,maxWidth:'none',transform:`scale(${k})`,transformOrigin:'45% 40%',filter:c.schwarz?'brightness(0)':'drop-shadow(0 0 34px #0a0304)'}}/><Shade/><Texte s={s} f={f}/>{s.tag&&<Tag t={s.tag}/>}<Credit m={m}/></div>;}
  const q=mixCam(c.cam[0],c.cam[1],c.p),st=place(m.w,m.h,[q[0],q[1],q[2]*z]),cut=(s.texts||[]).some(t=>t.hinten);
- return <div style={{...fill,background:C.schwarz}}><Img src={src(ep,c.img)} style={st}/><Texte s={s} f={f} hinten/>{cut&&<Img src={src(ep,c.img,true)} style={st}/>}
+ return <div style={{...fill,background:C.schwarz}}><Img src={src(ep,c.img)} style={{...st,...(c.unscharf||c.licht?{filter:`${c.unscharf?`blur(${c.unscharf}px) `:''}brightness(${c.licht||1})`}:{})}}/>{c.regen&&<Regen f={f}/>}<Texte s={s} f={f} hinten/>{cut&&<Img src={src(ep,c.img,true)} style={st}/>}
  <Shade k={s.shade}/><Texte s={s} f={f}/>{s.tag&&<Tag t={s.tag}/>}<Credit m={m}/></div>;
 }
 export function Doc({s,ep}){

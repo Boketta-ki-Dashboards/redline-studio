@@ -1,15 +1,15 @@
 {
- "name": "001-letzter-tag",
+ "name": "002-juliane-koepcke",
  "beatmap": {
   "source": "assets/audio/matryoshka-ii.wav",
   "bpm": 145.02,
   "firstBeat": 0.0576,
   "startBeat": 0,
-  "beats": 144,
+  "beats": 148,
   "fps": 60,
   "musicOffset": 0.0576,
-  "duration": 59.577989,
-  "durationInFrames": 3575,
+  "duration": 61.232933,
+  "durationInFrames": 3674,
   "times": [
    0,
    0.41374,
@@ -155,7 +155,17 @@
    58.33678,
    58.75052,
    59.16425,
-   59.57799
+   59.57799,
+   59.99173,
+   60.40546,
+   60.8192,
+   61.23293,
+   61.64667,
+   62.06041,
+   62.47414,
+   62.88788,
+   63.30161,
+   63.71535
   ],
   "frames": [
    0,
@@ -302,902 +312,1114 @@
    3500,
    3525,
    3550,
-   3575
-  ]
+   3575,
+   3600,
+   3624,
+   3649,
+   3674,
+   3699,
+   3724,
+   3748,
+   3773,
+   3798,
+   3823
+  ],
+  "outroBeats": 6,
+  "totalDuration": 63.71535,
+  "totalFrames": 3823
  },
  "words": [
   {
-   "w": "Fünfundzwanzigster",
-   "t": 0.207,
-   "e": 1.007
+   "w": "An",
+   "t": 0.17,
+   "e": 0.33
   },
   {
-   "w": "Dezember",
-   "t": 1.087,
-   "e": 1.647
+   "w": "Heiligabend",
+   "t": 0.37,
+   "e": 1.13
   },
   {
-   "w": "neunzehnhunderteinundneunzig.",
-   "t": 1.807,
-   "e": 3.412
-  },
-  {
-   "w": "Über",
-   "t": 3.662,
-   "e": 3.772
-  },
-  {
-   "w": "dem",
-   "t": 3.852,
-   "e": 3.932
-  },
-  {
-   "w": "Kreml",
-   "t": 4.012,
-   "e": 4.412
-  },
-  {
-   "w": "wird",
-   "t": 4.492,
-   "e": 4.652
-  },
-  {
-   "w": "die",
-   "t": 4.692,
-   "e": 4.732
-  },
-  {
-   "w": "rote",
-   "t": 4.812,
-   "e": 5.132
-  },
-  {
-   "w": "Flagge",
-   "t": 5.212,
-   "e": 5.452
-  },
-  {
-   "w": "eingeholt.",
-   "t": 5.532,
-   "e": 6.227
-  },
-  {
-   "w": "Doch",
-   "t": 6.527,
-   "e": 6.672
-  },
-  {
-   "w": "formell",
-   "t": 6.752,
-   "e": 7.232
-  },
-  {
-   "w": "endet",
-   "t": 7.392,
-   "e": 7.632
-  },
-  {
-   "w": "die",
-   "t": 7.672,
-   "e": 7.712
-  },
-  {
-   "w": "Sowjetunion",
-   "t": 7.792,
-   "e": 8.512
-  },
-  {
-   "w": "erst",
-   "t": 8.592,
-   "e": 8.832
-  },
-  {
-   "w": "einen",
-   "t": 8.992,
-   "e": 9.232
-  },
-  {
-   "w": "Tag",
-   "t": 9.312,
-   "e": 9.472
-  },
-  {
-   "w": "später.",
-   "t": 9.552,
-   "e": 10.102
-  },
-  {
-   "w": "Warum?",
-   "t": 10.352,
-   "e": 10.832
-  },
-  {
-   "w": "Neunzehnhundertzweiundzwanzig",
-   "t": 11.378,
-   "e": 12.788
-  },
-  {
-   "w": "gründen",
-   "t": 12.948,
-   "e": 13.268
-  },
-  {
-   "w": "vier",
-   "t": 13.428,
-   "e": 13.588
-  },
-  {
-   "w": "Republiken",
-   "t": 13.668,
-   "e": 14.228
-  },
-  {
-   "w": "die",
-   "t": 14.308,
-   "e": 14.388
-  },
-  {
-   "w": "Union.",
-   "t": 14.468,
-   "e": 14.973
-  },
-  {
-   "w": "Später",
-   "t": 15.213,
-   "e": 15.693
-  },
-  {
-   "w": "sind",
-   "t": 15.773,
-   "e": 15.933
-  },
-  {
-   "w": "es",
-   "t": 16.013,
-   "e": 16.093
-  },
-  {
-   "w": "fünfzehn.",
-   "t": 16.173,
-   "e": 16.773
-  },
-  {
-   "w": "Dann",
-   "t": 17.17,
-   "e": 17.445
-  },
-  {
-   "w": "öffnet",
-   "t": 17.525,
-   "e": 17.845
-  },
-  {
-   "w": "Gorbatschow",
-   "t": 17.925,
-   "e": 18.405
-  },
-  {
-   "w": "das",
-   "t": 18.485,
-   "e": 18.565
-  },
-  {
-   "w": "Land.",
-   "t": 18.645,
-   "e": 19.005
-  },
-  {
-   "w": "Viele",
-   "t": 19.225,
-   "e": 19.52
-  },
-  {
-   "w": "wollen",
-   "t": 19.6,
-   "e": 19.84
-  },
-  {
-   "w": "mehr:",
-   "t": 19.88,
-   "e": 20.28
-  },
-  {
-   "w": "Unabhängigkeit.",
-   "t": 20.5,
-   "e": 21.48
-  },
-  {
-   "w": "Im",
-   "t": 21.928,
-   "e": 22.028
-  },
-  {
-   "w": "August",
-   "t": 22.268,
-   "e": 22.508
-  },
-  {
-   "w": "rollen",
-   "t": 22.628,
-   "e": 22.828
-  },
-  {
-   "w": "Panzer",
-   "t": 22.908,
-   "e": 23.228
-  },
-  {
-   "w": "durch",
-   "t": 23.268,
-   "e": 23.388
-  },
-  {
-   "w": "Moskau.",
-   "t": 23.468,
-   "e": 24.038
-  },
-  {
-   "w": "Der",
-   "t": 24.258,
-   "e": 24.353
-  },
-  {
-   "w": "Putsch",
-   "t": 24.433,
-   "e": 24.753
-  },
-  {
-   "w": "scheitert.",
-   "t": 24.913,
-   "e": 25.438
-  },
-  {
-   "w": "Danach",
-   "t": 25.678,
-   "e": 26.083
-  },
-  {
-   "w": "geht",
-   "t": 26.163,
-   "e": 26.323
+   "w": "stürzt",
+   "t": 1.29,
+   "e": 1.61
   },
   {
    "w": "eine",
-   "t": 26.403,
-   "e": 26.643
+   "t": 1.65,
+   "e": 1.85
   },
   {
-   "w": "Republik",
-   "t": 26.723,
-   "e": 27.283
+   "w": "Siebzehnjährige",
+   "t": 1.93,
+   "e": 2.73
   },
   {
-   "w": "nach",
-   "t": 27.363,
-   "e": 27.443
+   "w": "dreitausend",
+   "t": 2.89,
+   "e": 3.61
   },
   {
-   "w": "der",
-   "t": 27.523,
-   "e": 27.603
+   "w": "Meter",
+   "t": 3.77,
+   "e": 3.93
   },
   {
-   "w": "anderen.",
-   "t": 27.683,
-   "e": 28.193
+   "w": "tief",
+   "t": 4.01,
+   "e": 4.25
   },
   {
-   "w": "Am",
-   "t": 28.548,
-   "e": 28.643
+   "w": "in",
+   "t": 4.29,
+   "e": 4.33
   },
   {
-   "w": "achten",
-   "t": 28.723,
-   "e": 28.963
+   "w": "den",
+   "t": 4.41,
+   "e": 4.49
   },
   {
-   "w": "Dezember",
-   "t": 29.043,
-   "e": 29.523
-  },
-  {
-   "w": "erklären",
-   "t": 29.603,
-   "e": 30.083
-  },
-  {
-   "w": "Russland,",
-   "t": 30.163,
-   "e": 30.803
-  },
-  {
-   "w": "die",
-   "t": 30.843,
-   "e": 30.883
-  },
-  {
-   "w": "Ukraine",
-   "t": 30.963,
-   "e": 31.523
-  },
-  {
-   "w": "und",
-   "t": 31.603,
-   "e": 31.763
-  },
-  {
-   "w": "Belarus",
-   "t": 31.843,
-   "e": 32.403
-  },
-  {
-   "w": "die",
-   "t": 32.483,
-   "e": 32.563
-  },
-  {
-   "w": "Union",
-   "t": 32.643,
-   "e": 33.043
-  },
-  {
-   "w": "für",
-   "t": 33.123,
-   "e": 33.203
-  },
-  {
-   "w": "beendet.",
-   "t": 33.283,
-   "e": 33.853
-  },
-  {
-   "w": "In",
-   "t": 34.093,
-   "e": 34.163
-  },
-  {
-   "w": "Alma-Ata",
-   "t": 34.243,
-   "e": 34.883
-  },
-  {
-   "w": "folgen",
-   "t": 35.043,
-   "e": 35.363
-  },
-  {
-   "w": "acht",
-   "t": 35.443,
-   "e": 35.683
-  },
-  {
-   "w": "weitere.",
-   "t": 35.763,
-   "e": 36.278
-  },
-  {
-   "w": "Fünfundzwanzigster",
-   "t": 36.823,
-   "e": 37.638
-  },
-  {
-   "w": "Dezember.",
-   "t": 37.718,
-   "e": 38.293
-  },
-  {
-   "w": "Gorbatschow",
-   "t": 38.573,
-   "e": 39.168
-  },
-  {
-   "w": "tritt",
-   "t": 39.248,
-   "e": 39.408
-  },
-  {
-   "w": "vor",
-   "t": 39.488,
-   "e": 39.568
-  },
-  {
-   "w": "die",
-   "t": 39.648,
-   "e": 39.728
-  },
-  {
-   "w": "Kamera.",
-   "t": 39.808,
-   "e": 40.298
+   "w": "Regenwald.",
+   "t": 4.57,
+   "e": 5.275
   },
   {
    "w": "Und",
-   "t": 40.798,
-   "e": 41.028
+   "t": 5.575,
+   "e": 5.785
   },
   {
-   "w": "tritt",
-   "t": 41.188,
-   "e": 41.348
+   "w": "überlebt.",
+   "t": 5.865,
+   "e": 6.54
   },
   {
-   "w": "zurück.",
-   "t": 41.428,
-   "e": 41.873
+   "w": "Doch",
+   "t": 6.827,
+   "e": 6.937
   },
   {
-   "w": "Die",
-   "t": 42.615,
-   "e": 42.68
+   "w": "der",
+   "t": 7.017,
+   "e": 7.097
   },
   {
-   "w": "rote",
-   "t": 42.76,
-   "e": 43
+   "w": "Absturz",
+   "t": 7.177,
+   "e": 7.817
   },
   {
-   "w": "Flagge",
-   "t": 43.16,
-   "e": 43.4
+   "w": "ist",
+   "t": 7.897,
+   "e": 8.057
   },
   {
-   "w": "sinkt.",
-   "t": 43.56,
-   "e": 44.005
+   "w": "erst",
+   "t": 8.137,
+   "e": 8.297
   },
   {
-   "w": "Russlands",
-   "t": 44.355,
-   "e": 44.825
+   "w": "der",
+   "t": 8.337,
+   "e": 8.377
   },
   {
-   "w": "Trikolore",
-   "t": 44.905,
-   "e": 45.545
+   "w": "Anfang.",
+   "t": 8.457,
+   "e": 8.992
   },
   {
-   "w": "steigt",
-   "t": 45.625,
-   "e": 45.865
+   "w": "Peru,",
+   "t": 9.309,
+   "e": 10.004
   },
   {
-   "w": "auf.",
-   "t": 45.945,
-   "e": 46.295
+   "w": "neunzehnhunderteinundsiebzig.",
+   "t": 10.084,
+   "e": 11.589
+  },
+  {
+   "w": "Juliane",
+   "t": 11.769,
+   "e": 12.179
+  },
+  {
+   "w": "Köpcke",
+   "t": 12.259,
+   "e": 12.659
+  },
+  {
+   "w": "und",
+   "t": 12.739,
+   "e": 12.819
+  },
+  {
+   "w": "ihre",
+   "t": 12.859,
+   "e": 13.059
+  },
+  {
+   "w": "Mutter",
+   "t": 13.139,
+   "e": 13.459
+  },
+  {
+   "w": "fliegen",
+   "t": 13.539,
+   "e": 13.859
+  },
+  {
+   "w": "nach",
+   "t": 13.912,
+   "e": 14.019
+  },
+  {
+   "w": "Pukalpa,",
+   "t": 14.099,
+   "e": 14.979
+  },
+  {
+   "w": "zum",
+   "t": 15.019,
+   "e": 15.139
+  },
+  {
+   "w": "Vater.",
+   "t": 15.219,
+   "e": 15.689
+  },
+  {
+   "w": "Dann",
+   "t": 15.929,
+   "e": 16.219
+  },
+  {
+   "w": "ein",
+   "t": 16.299,
+   "e": 16.459
+  },
+  {
+   "w": "Gewitter.",
+   "t": 16.499,
+   "e": 17.029
+  },
+  {
+   "w": "Das",
+   "t": 17.249,
+   "e": 17.394
+  },
+  {
+   "w": "Flugzeug",
+   "t": 17.434,
+   "e": 17.954
+  },
+  {
+   "w": "zerbricht",
+   "t": 18.034,
+   "e": 18.514
+  },
+  {
+   "w": "in",
+   "t": 18.554,
+   "e": 18.594
+  },
+  {
+   "w": "der",
+   "t": 18.674,
+   "e": 18.754
+  },
+  {
+   "w": "Luft.",
+   "t": 18.834,
+   "e": 19.199
+  },
+  {
+   "w": "Juliane",
+   "t": 19.446,
+   "e": 19.941
+  },
+  {
+   "w": "fällt,",
+   "t": 20.141,
+   "e": 20.581
+  },
+  {
+   "w": "angeschnallt",
+   "t": 20.781,
+   "e": 21.221
+  },
+  {
+   "w": "an",
+   "t": 21.301,
+   "e": 21.381
+  },
+  {
+   "w": "ihre",
+   "t": 21.421,
+   "e": 21.541
+  },
+  {
+   "w": "Sitzreihe.",
+   "t": 21.621,
+   "e": 22.241
+  },
+  {
+   "w": "Warum",
+   "t": 22.491,
+   "e": 22.766
+  },
+  {
+   "w": "sie",
+   "t": 22.846,
+   "e": 22.926
+  },
+  {
+   "w": "überlebt,",
+   "t": 23.006,
+   "e": 23.726
+  },
+  {
+   "w": "weiß",
+   "t": 23.806,
+   "e": 23.966
+  },
+  {
+   "w": "bis",
+   "t": 24.046,
+   "e": 24.206
+  },
+  {
+   "w": "heute",
+   "t": 24.246,
+   "e": 24.526
+  },
+  {
+   "w": "niemand",
+   "t": 24.566,
+   "e": 24.846
+  },
+  {
+   "w": "sicher.",
+   "t": 24.886,
+   "e": 25.296
+  },
+  {
+   "w": "Vielleicht",
+   "t": 25.496,
+   "e": 26.006
+  },
+  {
+   "w": "bremsten",
+   "t": 26.086,
+   "e": 26.486
+  },
+  {
+   "w": "sie",
+   "t": 26.566,
+   "e": 26.646
+  },
+  {
+   "w": "die",
+   "t": 26.686,
+   "e": 26.726
+  },
+  {
+   "w": "Baumkronen.",
+   "t": 26.806,
+   "e": 27.496
+  },
+  {
+   "w": "Sie",
+   "t": 27.927,
+   "e": 28.007
+  },
+  {
+   "w": "erwacht",
+   "t": 28.087,
+   "e": 28.407
+  },
+  {
+   "w": "verletzt,",
+   "t": 28.487,
+   "e": 29.367
+  },
+  {
+   "w": "ohne",
+   "t": 29.447,
+   "e": 29.607
+  },
+  {
+   "w": "Brille,",
+   "t": 29.687,
+   "e": 30.407
+  },
+  {
+   "w": "allein.",
+   "t": 30.487,
+   "e": 30.967
+  },
+  {
+   "w": "Von",
+   "t": 31.247,
+   "e": 31.347
+  },
+  {
+   "w": "ihrer",
+   "t": 31.427,
+   "e": 31.587
+  },
+  {
+   "w": "Mutter",
+   "t": 31.667,
+   "e": 31.987
+  },
+  {
+   "w": "keine",
+   "t": 32.227,
+   "e": 32.467
+  },
+  {
+   "w": "Spur.",
+   "t": 32.547,
+   "e": 32.992
+  },
+  {
+   "w": "Doch",
+   "t": 33.306,
+   "e": 33.416
+  },
+  {
+   "w": "sie",
+   "t": 33.496,
+   "e": 33.576
+  },
+  {
+   "w": "weiß",
+   "t": 33.656,
+   "e": 33.816
+  },
+  {
+   "w": "etwas",
+   "t": 33.896,
+   "e": 34.136
+  },
+  {
+   "w": "Entscheidendes.",
+   "t": 34.216,
+   "e": 35.031
+  },
+  {
+   "w": "Ihre",
+   "t": 35.331,
+   "e": 35.541
+  },
+  {
+   "w": "Eltern",
+   "t": 35.621,
+   "e": 36.021
+  },
+  {
+   "w": "erforschen",
+   "t": 36.101,
+   "e": 36.661
+  },
+  {
+   "w": "den",
+   "t": 36.741,
+   "e": 36.821
+  },
+  {
+   "w": "Regenwald.",
+   "t": 36.901,
+   "e": 37.616
+  },
+  {
+   "w": "Von",
+   "t": 37.816,
+   "e": 37.976
+  },
+  {
+   "w": "ihnen",
+   "t": 38.056,
+   "e": 38.296
+  },
+  {
+   "w": "weiß",
+   "t": 38.376,
+   "e": 38.616
+  },
+  {
+   "w": "sie:",
+   "t": 38.736,
+   "e": 39.056
+  },
+  {
+   "w": "Wasser",
+   "t": 39.256,
+   "e": 39.656
+  },
+  {
+   "w": "führt",
+   "t": 39.816,
+   "e": 40.056
+  },
+  {
+   "w": "zu",
+   "t": 40.136,
+   "e": 40.216
+  },
+  {
+   "w": "Menschen.",
+   "t": 40.296,
+   "e": 40.796
+  },
+  {
+   "w": "Aus",
+   "t": 41.167,
+   "e": 41.267
+  },
+  {
+   "w": "einem",
+   "t": 41.347,
+   "e": 41.507
+  },
+  {
+   "w": "Bach",
+   "t": 41.587,
+   "e": 41.907
+  },
+  {
+   "w": "wird",
+   "t": 42.067,
+   "e": 42.147
+  },
+  {
+   "w": "ein",
+   "t": 42.227,
+   "e": 42.307
+  },
+  {
+   "w": "Fluss.",
+   "t": 42.387,
+   "e": 42.882
   },
   {
    "w": "Am",
-   "t": 46.752,
-   "e": 46.847
+   "t": 43.235,
+   "e": 43.32
   },
   {
-   "w": "Tag",
-   "t": 46.927,
-   "e": 47.087
+   "w": "zehnten",
+   "t": 43.48,
+   "e": 43.8
   },
   {
-   "w": "danach",
-   "t": 47.207,
-   "e": 47.567
+   "w": "Tag:",
+   "t": 43.88,
+   "e": 44.28
   },
   {
-   "w": "stellt",
-   "t": 47.647,
-   "e": 47.807
+   "w": "ein",
+   "t": 44.6,
+   "e": 44.68
   },
   {
-   "w": "der",
-   "t": 47.887,
-   "e": 47.967
+   "w": "Boot.",
+   "t": 44.76,
+   "e": 45.18
   },
   {
-   "w": "Rat",
-   "t": 48.047,
-   "e": 48.207
+   "w": "Eine",
+   "t": 45.42,
+   "e": 45.585
   },
   {
-   "w": "der",
-   "t": 48.247,
-   "e": 48.287
+   "w": "Hütte.",
+   "t": 45.665,
+   "e": 46.02
   },
   {
-   "w": "Republiken",
-   "t": 48.367,
-   "e": 48.927
+   "w": "Aber",
+   "t": 46.26,
+   "e": 46.415
   },
   {
-   "w": "fest:",
-   "t": 49.007,
-   "e": 49.412
+   "w": "niemand",
+   "t": 46.495,
+   "e": 46.815
   },
   {
-   "w": "Die",
-   "t": 49.672,
-   "e": 49.752
-  },
-  {
-   "w": "Sowjetunion",
-   "t": 49.832,
-   "e": 50.632
-  },
-  {
-   "w": "existiert",
-   "t": 50.792,
-   "e": 51.352
-  },
-  {
-   "w": "nicht",
-   "t": 51.432,
-   "e": 51.592
-  },
-  {
-   "w": "mehr.",
-   "t": 51.672,
-   "e": 51.932
+   "w": "da.",
+   "t": 46.975,
+   "e": 47.16
   },
   {
    "w": "Am",
-   "t": 52.338,
-   "e": 52.433
+   "t": 47.58,
+   "e": 47.71
   },
   {
-   "w": "fünfundzwanzigsten",
-   "t": 52.513,
-   "e": 53.393
+   "w": "Morgen",
+   "t": 47.75,
+   "e": 48.11
   },
   {
-   "w": "ging",
-   "t": 53.553,
-   "e": 53.633
+   "w": "will",
+   "t": 48.19,
+   "e": 48.27
   },
   {
-   "w": "der",
-   "t": 53.713,
-   "e": 53.793
+   "w": "sie",
+   "t": 48.35,
+   "e": 48.43
   },
   {
-   "w": "Präsident.",
-   "t": 53.873,
-   "e": 54.558
+   "w": "weiter.",
+   "t": 48.51,
+   "e": 48.93
   },
   {
-   "w": "Am",
-   "t": 54.82,
-   "e": 54.94
+   "w": "Doch",
+   "t": 49.15,
+   "e": 49.26
   },
   {
-   "w": "sechsundzwanzigsten",
-   "t": 55.02,
-   "e": 55.98
+   "w": "es",
+   "t": 49.34,
+   "e": 49.42
   },
   {
-   "w": "ging",
-   "t": 56.3,
-   "e": 56.46
+   "w": "regnet.",
+   "t": 49.54,
+   "e": 49.97
   },
   {
-   "w": "der",
-   "t": 56.54,
-   "e": 56.62
+   "w": "Sie",
+   "t": 50.27,
+   "e": 50.35
   },
   {
-   "w": "Staat.",
-   "t": 56.7,
-   "e": 57.34
+   "w": "bleibt.",
+   "t": 50.43,
+   "e": 50.865
+  },
+  {
+   "w": "Dann",
+   "t": 51.303,
+   "e": 51.528
+  },
+  {
+   "w": "treten",
+   "t": 51.608,
+   "e": 51.928
+  },
+  {
+   "w": "drei",
+   "t": 52.008,
+   "e": 52.168
+  },
+  {
+   "w": "Männer",
+   "t": 52.248,
+   "e": 52.488
+  },
+  {
+   "w": "ein.",
+   "t": 52.568,
+   "e": 52.813
+  },
+  {
+   "w": "Laut",
+   "t": 53.053,
+   "e": 53.193
+  },
+  {
+   "w": "einem",
+   "t": 53.273,
+   "e": 53.433
+  },
+  {
+   "w": "Bericht",
+   "t": 53.513,
+   "e": 53.913
+  },
+  {
+   "w": "kamen",
+   "t": 53.993,
+   "e": 54.233
+  },
+  {
+   "w": "sie",
+   "t": 54.313,
+   "e": 54.393
+  },
+  {
+   "w": "nur",
+   "t": 54.433,
+   "e": 54.553
+  },
+  {
+   "w": "etwa",
+   "t": 54.633,
+   "e": 54.873
+  },
+  {
+   "w": "alle",
+   "t": 54.953,
+   "e": 55.113
+  },
+  {
+   "w": "drei",
+   "t": 55.193,
+   "e": 55.433
+  },
+  {
+   "w": "Wochen",
+   "t": 55.513,
+   "e": 55.753
+  },
+  {
+   "w": "hierher.",
+   "t": 55.833,
+   "e": 56.288
+  },
+  {
+   "w": "Zweiundneunzig",
+   "t": 56.682,
+   "e": 57.447
+  },
+  {
+   "w": "Menschen",
+   "t": 57.607,
+   "e": 57.847
+  },
+  {
+   "w": "waren",
+   "t": 57.927,
+   "e": 58.167
+  },
+  {
+   "w": "an",
+   "t": 58.247,
+   "e": 58.327
+  },
+  {
+   "w": "Bord.",
+   "t": 58.407,
+   "e": 58.742
+  },
+  {
+   "w": "Nur",
+   "t": 59.102,
+   "e": 59.382
+  },
+  {
+   "w": "Juliane",
+   "t": 59.462,
+   "e": 59.942
+  },
+  {
+   "w": "hat",
+   "t": 60.022,
+   "e": 60.182
+  },
+  {
+   "w": "überlebt.",
+   "t": 60.302,
+   "e": 60.797
   }
  ],
  "sentences": [
   {
-   "text": "25. Dezember 1991.",
-   "t": 0.207,
-   "e": 3.412,
-   "beat": 0.5
+   "text": "An Heiligabend stürzt eine 17-Jährige 3.000 Meter tief in den Regenwald.",
+   "t": 0.17,
+   "e": 5.275,
+   "beat": 0.41
   },
   {
-   "text": "Über dem Kreml wird die rote Flagge eingeholt.",
-   "t": 3.662,
-   "e": 6.227,
-   "beat": 8.85
+   "text": "Und überlebt.",
+   "t": 5.575,
+   "e": 6.54,
+   "beat": 13.47
   },
   {
-   "text": "Doch formell endet die Sowjetunion erst einen Tag später.",
-   "t": 6.527,
-   "e": 10.102,
-   "beat": 15.78
+   "text": "Doch der Absturz ist erst der Anfang.",
+   "t": 6.827,
+   "e": 8.992,
+   "beat": 16.5
   },
   {
-   "text": "Warum?",
-   "t": 10.352,
-   "e": 10.832,
-   "beat": 25.02
+   "text": "Peru, 1971.",
+   "t": 9.309,
+   "e": 11.589,
+   "beat": 22.5
   },
   {
-   "text": "1922 gründen vier Republiken die Union.",
-   "t": 11.378,
-   "e": 14.973,
-   "beat": 27.5
+   "text": "Juliane Koepcke und ihre Mutter fliegen nach Pucallpa, zum Vater.",
+   "t": 11.769,
+   "e": 15.689,
+   "beat": 28.45
   },
   {
-   "text": "Später sind es fünfzehn.",
-   "t": 15.213,
-   "e": 16.773,
-   "beat": 36.77
+   "text": "Dann ein Gewitter.",
+   "t": 15.929,
+   "e": 17.029,
+   "beat": 38.5
   },
   {
-   "text": "Dann öffnet Gorbatschow das Land.",
-   "t": 17.17,
-   "e": 19.005,
-   "beat": 41.5
+   "text": "Das Flugzeug zerbricht in der Luft.",
+   "t": 17.249,
+   "e": 19.199,
+   "beat": 41.69
   },
   {
-   "text": "Viele wollen mehr:",
-   "t": 19.225,
-   "e": 20.28,
-   "beat": 46.47
+   "text": "Juliane fällt, angeschnallt an ihre Sitzreihe.",
+   "t": 19.446,
+   "e": 22.241,
+   "beat": 47
   },
   {
-   "text": "Unabhängigkeit.",
-   "t": 20.5,
-   "e": 21.48,
-   "beat": 49.55
+   "text": "Warum sie überlebt, weiß bis heute niemand sicher.",
+   "t": 22.491,
+   "e": 25.296,
+   "beat": 54.36
   },
   {
-   "text": "Im August rollen Panzer durch Moskau.",
-   "t": 21.928,
-   "e": 24.038,
-   "beat": 53
+   "text": "Vielleicht bremsten sie die Baumkronen.",
+   "t": 25.496,
+   "e": 27.496,
+   "beat": 61.62
   },
   {
-   "text": "Der Putsch scheitert.",
-   "t": 24.258,
-   "e": 25.438,
-   "beat": 58.63
+   "text": "Sie erwacht verletzt, ohne Brille, allein.",
+   "t": 27.927,
+   "e": 30.967,
+   "beat": 67.5
   },
   {
-   "text": "Danach geht eine Republik nach der anderen.",
-   "t": 25.678,
-   "e": 28.193,
-   "beat": 62.06
+   "text": "Von ihrer Mutter keine Spur.",
+   "t": 31.247,
+   "e": 32.992,
+   "beat": 75.52
   },
   {
-   "text": "Am 8. Dezember erklären Russland, die Ukraine und Belarus die Union für beendet.",
-   "t": 28.548,
-   "e": 33.853,
-   "beat": 69
+   "text": "Doch sie weiß etwas Entscheidendes.",
+   "t": 33.306,
+   "e": 35.031,
+   "beat": 80.5
   },
   {
-   "text": "In Alma-Ata folgen acht weitere.",
-   "t": 34.093,
-   "e": 36.278,
-   "beat": 82.4
+   "text": "Ihre Eltern erforschen den Regenwald.",
+   "t": 35.331,
+   "e": 37.616,
+   "beat": 85.39
   },
   {
-   "text": "25. Dezember.",
-   "t": 36.823,
-   "e": 38.293,
-   "beat": 89
+   "text": "Von ihnen weiß sie: Wasser führt zu Menschen.",
+   "t": 37.816,
+   "e": 40.796,
+   "beat": 91.4
   },
   {
-   "text": "Gorbatschow tritt vor die Kamera.",
-   "t": 38.573,
-   "e": 40.298,
-   "beat": 93.23
+   "text": "Aus einem Bach wird ein Fluss.",
+   "t": 41.167,
+   "e": 42.882,
+   "beat": 99.5
   },
   {
-   "text": "Und tritt zurück.",
-   "t": 40.798,
-   "e": 41.873,
-   "beat": 98.61
+   "text": "Am zehnten Tag: ein Boot.",
+   "t": 43.235,
+   "e": 45.18,
+   "beat": 104.5
   },
   {
-   "text": "Die rote Flagge sinkt.",
-   "t": 42.615,
-   "e": 44.005,
-   "beat": 103
+   "text": "Eine Hütte.",
+   "t": 45.42,
+   "e": 46.02,
+   "beat": 109.78
   },
   {
-   "text": "Russlands Trikolore steigt auf.",
-   "t": 44.355,
-   "e": 46.295,
-   "beat": 107.21
+   "text": "Aber niemand da.",
+   "t": 46.26,
+   "e": 47.16,
+   "beat": 111.81
   },
   {
-   "text": "Am Tag danach stellt der Rat der Republiken fest:",
-   "t": 46.752,
-   "e": 49.412,
-   "beat": 113
+   "text": "Am Morgen will sie weiter.",
+   "t": 47.58,
+   "e": 48.93,
+   "beat": 115
   },
   {
-   "text": "Die Sowjetunion existiert nicht mehr.",
-   "t": 49.672,
-   "e": 51.932,
-   "beat": 120.06
+   "text": "Doch es regnet.",
+   "t": 49.15,
+   "e": 49.97,
+   "beat": 118.79
   },
   {
-   "text": "Am 25. ging der Präsident.",
-   "t": 52.338,
-   "e": 54.558,
-   "beat": 126.5
+   "text": "Sie bleibt.",
+   "t": 50.27,
+   "e": 50.865,
+   "beat": 121.5
   },
   {
-   "text": "Am 26. ging der Staat.",
-   "t": 54.82,
-   "e": 57.34,
-   "beat": 132.5
+   "text": "Dann treten drei Männer ein.",
+   "t": 51.303,
+   "e": 52.813,
+   "beat": 124
+  },
+  {
+   "text": "Laut einem Bericht kamen sie nur etwa alle drei Wochen hierher.",
+   "t": 53.053,
+   "e": 56.288,
+   "beat": 128.23
+  },
+  {
+   "text": "92 Menschen waren an Bord.",
+   "t": 56.682,
+   "e": 58.742,
+   "beat": 137
+  },
+  {
+   "text": "Nur Juliane hat überlebt.",
+   "t": 59.102,
+   "e": 60.797,
+   "beat": 142.85
   }
  ],
  "scenes": [
   {
-   "id": "kreml",
+   "id": "hook",
    "type": "photo",
    "at": "s:0",
-   "img": "senat91",
-   "cam": [
-    [
-     0.44,
-     0.52,
-     1.08
-    ],
-    [
-     0.42,
-     0.55,
-     1.18
-    ]
-   ],
+   "img": "electra",
+   "solo": true,
+   "redbg": "schraffur",
+   "place": {
+    "x": 170,
+    "y": -130,
+    "w": 1640,
+    "grow": 0.08
+   },
    "texts": [
     {
      "lines": [
-      "25."
+      "3.000 METER"
      ],
-     "size": 740,
-     "pos": "o"
-    }
-   ],
-   "tag": "Moskau, Kreml"
-  },
-  {
-   "id": "dezember",
-   "type": "photo",
-   "at": "w:Dezember",
-   "img": "senat91",
-   "cam": [
-    [
-     0.4,
-     0.6,
-     1.8
-    ],
-    [
-     0.4,
-     0.6,
-     2
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
+     "w": 1720,
+     "h": 350,
+     "y": 48,
+     "x": 90,
+     "hinten": true,
+     "color": "weiss",
+     "bis": "st"
+    },
     {
      "lines": [
-      "DEZEMBER"
+      "3.000 METER"
      ],
-     "pos": "u",
-     "w": 1640
-    }
-   ]
-  },
-  {
-   "id": "jahr",
-   "type": "card",
-   "at": "w:neunzehnhunderteinundneunzig",
-   "bg": [
-    "linien",
-    "schraffur",
-    "stern"
-   ],
-   "texts": [
+     "w": 1720,
+     "h": 350,
+     "y": 48,
+     "x": 90,
+     "color": "weiss",
+     "von": "st"
+    },
     {
      "lines": [
-      "1991"
+      "HEILIGABEND"
      ],
-     "size": 1150
-    }
-   ]
-  },
-  {
-   "id": "kremltag",
-   "type": "photo",
-   "at": "w:Über",
-   "img": "senat91b",
-   "cam": [
-    [
-     0.53,
-     0.56,
-     1.75
-    ],
-    [
-     0.53,
-     0.56,
-     2
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "KREML"
-     ],
-     "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "tuch",
-   "type": "cloth",
-   "at": "w:rote",
-   "texts": [
-    {
-     "lines": [
-      "FLAGGE"
-     ],
-     "w": 1640,
-     "pos": "u",
+     "w": 1300,
+     "h": 230,
+     "x": 90,
+     "y": 770,
      "color": "schwarz",
-     "puls": "karte"
+     "bis": "st"
+    },
+    {
+     "lines": [
+      "STÜRZT"
+     ],
+     "w": 1300,
+     "h": 250,
+     "x": 90,
+     "y": 770,
+     "color": "schwarz",
+     "von": "st"
+    }
+   ],
+   "cuts": [
+    {
+     "at": "w:stürzt",
+     "place": {
+      "x": -60,
+      "y": -335,
+      "w": 2100,
+      "grow": 0.1
+     }
+    }
+   ],
+   "cues": {
+    "st": "w:stürzt"
+   }
+  },
+  {
+   "id": "siebzehn",
+   "type": "card",
+   "at": "w:Siebzehnjährige",
+   "dark": true,
+   "bg": [
+    "stern",
+    "linien"
+   ],
+   "texts": [
+    {
+     "lines": [
+      "17 JAHRE"
+     ],
+     "size": 900
     }
    ]
   },
   {
-   "id": "akte",
-   "type": "doc",
-   "at": "w:eingeholt",
-   "img": "akte",
+   "id": "dreitausend",
+   "type": "fall",
+   "at": "w:dreitausend",
+   "img": "ucayali_luft",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.52,
+     0.82,
+     1.9
+    ]
+   ],
+   "texts": [
+    {
+     "lines": [
+      "3.000",
+      "METER"
+     ],
+     "size": 560,
+     "w": 1500,
+     "x": 84,
+     "y": 110,
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "regenwald",
+   "type": "photo",
+   "at": "w:Regenwald",
+   "img": "dschungel2",
    "glitch": true,
    "cam": [
     [
      0.5,
-     0.235,
-     1.02
+     0.3,
+     1.9
     ],
     [
-     0.47,
-     0.262,
-     1.1
+     0.5,
+     0.55,
+     1.25
     ]
    ],
-   "marks": [
-    {
-     "box": [
-      0.378,
-      0.187,
-      0.655,
-      0.213
-     ],
-     "at": 8
-    },
-    {
-     "box": [
-      0.045,
-      0.229,
-      0.66,
-      0.254
-     ],
-     "at": 20
-    }
-   ],
+   "shade": "unten",
    "texts": [
     {
      "lines": [
-      "19:35 UHR"
+      "REGENWALD"
      ],
-     "size": 560,
+     "w": 1640,
      "pos": "u"
     }
    ]
   },
   {
-   "id": "formell",
+   "id": "ueberlebt",
    "type": "card",
+   "at": "w:Und",
+   "bg": [
+    "schraffur",
+    "linien"
+   ],
+   "cues": {
+    "da": "w:überlebt"
+   },
+   "texts": [
+    {
+     "lines": [
+      "UND"
+     ],
+     "size": 700,
+     "bis": "da"
+    },
+    {
+     "lines": [
+      "ÜBERLEBT"
+     ],
+     "size": 900,
+     "w": 1640,
+     "von": "da"
+    }
+   ]
+  },
+  {
+   "id": "absturz",
+   "type": "photo",
    "at": "w:Doch",
+   "img": "blitz",
+   "cam": [
+    [
+     0.62,
+     0.4,
+     1.05
+    ],
+    [
+     0.64,
+     0.42,
+     1.3
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "DER ABSTURZ"
+     ],
+     "w": 1640,
+     "pos": "u"
+    }
+   ],
+   "cuts": [
+    {
+     "at": "w:Absturz",
+     "cam": [
+      [
+       0.7,
+       0.45,
+       1.8
+      ],
+      [
+       0.7,
+       0.42,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anfang",
+   "type": "card",
+   "at": "w:ist",
    "dark": true,
    "bg": [
     "linien",
@@ -1206,65 +1428,332 @@
    "texts": [
     {
      "lines": [
-      "FORMELLES",
-      "ENDE?"
+      "ERST DER",
+      "ANFANG"
      ],
      "size": 640
     }
    ]
   },
   {
-   "id": "sowjetunion",
+   "id": "peru",
    "type": "photo",
-   "at": "w:Sowjetunion",
-   "img": "wappen",
+   "at": "w:Peru",
+   "img": "lima_platz",
+   "glitch": true,
    "cam": [
     [
+     0.6,
      0.5,
-     0.56,
-     1.12
+     1
     ],
     [
-     0.5,
-     0.57,
-     1.25
+     0.62,
+     0.45,
+     1.12
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "SOWJETUNION"
+      "PERU"
      ],
-     "w": 1640,
-     "pos": "u"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:erst",
-     "cam": [
-      [
-       0.5,
-       0.56,
-       1.75
-      ],
-      [
-       0.5,
-       0.56,
-       1.9
-      ]
-     ]
+     "size": 560,
+     "pos": "u",
+     "w": 1500
     }
    ]
   },
   {
-   "id": "zweidaten",
-   "type": "dates",
-   "at": "w:einen",
+   "id": "datum",
+   "type": "card",
+   "at": "w:neunzehnhunderteinundsiebzig",
+   "bg": [
+    "linien",
+    "schraffur"
+   ],
+   "texts": [
+    {
+     "lines": [
+      "24. DEZEMBER",
+      "1971"
+     ],
+     "size": 720
+    }
+   ]
+  },
+  {
+   "id": "juliane",
+   "type": "photo",
+   "at": "w:Juliane",
+   "img": "juliane19",
+   "solo": true,
+   "place": {
+    "x": 640,
+    "y": -130,
+    "w": 1820
+   },
+   "texts": [
+    {
+     "lines": [
+      "JULIANE"
+     ],
+     "w": 1060,
+     "h": 440,
+     "y": 90,
+     "hinten": true
+    },
+    {
+     "lines": [
+      "KOEPCKE"
+     ],
+     "w": 1060,
+     "h": 330,
+     "x": 80,
+     "y": 560,
+     "color": "weiss"
+    }
+   ],
+   "tag": "Foto von 2019",
+   "cuts": [
+    {
+     "at": "w:Köpcke",
+     "place": {
+      "x": 260,
+      "y": -620,
+      "w": 2900
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutter",
+   "type": "photo",
+   "at": "w:und",
+   "img": "electra",
+   "cam": [
+    [
+     0.33,
+     0.62,
+     2.3
+    ],
+    [
+     0.27,
+     0.62,
+     2.5
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "MIT DER MUTTER"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "route",
+   "type": "route",
+   "at": "w:fliegen",
+   "von": "Lima",
+   "nach": "Pucallpa",
+   "note": "Flugstrecke schematisch",
    "cues": {
-    "rechts": "w:später"
+    "los": "w:nach-0.1",
+    "da": "w:zum-0.3"
+   },
+   "texts": [
+    {
+     "lines": [
+      "LIMA –",
+      "PUCALLPA"
+     ],
+     "size": 330,
+     "w": 760,
+     "x": 80,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "id": "vater",
+   "type": "photo",
+   "at": "w:zum",
+   "img": "panguana71",
+   "glitch": true,
+   "cam": [
+    [
+     0.62,
+     0.55,
+     1.25
+    ],
+    [
+     0.66,
+     0.55,
+     1.5
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "ZUM VATER"
+     ],
+     "w": 1640,
+     "pos": "u"
+    }
+   ]
+  },
+  {
+   "id": "dann",
+   "type": "photo",
+   "at": "w:Dann",
+   "img": "noaa",
+   "cam": [
+    [
+     0.6,
+     0.35,
+     1.15
+    ],
+    [
+     0.62,
+     0.32,
+     1.35
+    ]
+   ],
+   "texts": [
+    {
+     "lines": [
+      "DANN"
+     ],
+     "size": 420,
+     "pos": "u",
+     "w": 1200
+    }
+   ]
+  },
+  {
+   "id": "gewitter",
+   "type": "photo",
+   "at": "w:Gewitter",
+   "img": "gewitter",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "GEWITTER"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "bruch",
+   "type": "bruch",
+   "at": "w:Das",
+   "img": "electra",
+   "hinten": "gewitter",
+   "x": 150,
+   "y": -290,
+   "w": 1660,
+   "neigung": 5,
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "cues": {
+    "bruch": "w:zerbricht"
+   },
+   "texts": [
+    {
+     "lines": [
+      "ZERBRICHT"
+     ],
+     "w": 1440,
+     "pos": "u",
+     "von": "bruch",
+     "x": 210
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "type": "fall",
+   "at": "w:Juliane",
+   "img": "maeander",
+   "zaehlt": true,
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.58,
+     0.62,
+     2.3
+    ]
+   ],
+   "cues": {
+    "los": "w:fällt-0.1"
    }
+  },
+  {
+   "id": "sitz",
+   "type": "fall",
+   "at": "w:angeschnallt",
+   "img": "ucayali_luft",
+   "sitze": true,
+   "cam": [
+    [
+     0.55,
+     0.8,
+     1.5
+    ],
+    [
+     0.5,
+     0.86,
+     2.4
+    ]
+   ],
+   "texts": [
+    {
+     "lines": [
+      "ANGESCHNALLT"
+     ],
+     "w": 1560,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ]
   },
   {
    "id": "warum",
@@ -1274,124 +1763,441 @@
     "geist",
     "schraffur"
    ],
-   "ghost": "ПОЧЕМУ",
+   "ghost": "POR QUÉ",
    "texts": [
     {
      "lines": [
       "WARUM?"
      ],
-     "size": 760
+     "size": 800
     }
    ]
   },
   {
-   "id": "lenin",
+   "id": "tuer",
    "type": "photo",
-   "at": "w:Neunzehnhundertzweiundzwanzig",
-   "img": "lenin22",
-   "solo": true,
-   "place": {
-    "x": 900,
-    "y": -20,
-    "w": 880
-   },
-   "texts": [
-    {
-     "lines": [
-      "1922"
-     ],
-     "w": 1240,
-     "pos": "o",
-     "hinten": true
-    }
-   ],
-   "cuts": [
-    {
-     "at": "b:30",
-     "place": {
-      "x": 900,
-      "y": -760,
-      "w": 1700
-     }
-    }
-   ]
-  },
-  {
-   "id": "vier",
-   "type": "list",
-   "at": "w:vier",
-   "rows": [
-    [
-     "RUSSLAND",
-     "РСФСР"
-    ],
-    [
-     "UKRAINE",
-     "УССР"
-    ],
-    [
-     "BELARUS",
-     "БССР"
-    ],
-    [
-     "TRANSKAUKASIEN",
-     "ЗСФСР"
-    ]
-   ],
-   "step": 0.5,
-   "note": "Gründung am 30. Dezember 1922"
-  },
-  {
-   "id": "karte",
-   "type": "map",
-   "at": "w:Später",
-   "mode": "an",
-   "big": "15",
-   "small": "Republiken",
-   "note": "Grenzen 1991",
-   "cues": {
-    "zahl": "w:fünfzehn"
-   }
-  },
-  {
-   "id": "kongress",
-   "type": "photo",
-   "at": "w:Dann",
-   "img": "kongress89",
+   "at": "w:weiß",
+   "img": "tuer",
+   "glitch": true,
    "cam": [
     [
-     0.5,
      0.42,
-     1.05
+     0.45,
+     1.15
     ],
     [
-     0.5,
-     0.36,
-     1.14
+     0.4,
+     0.48,
+     1.4
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "GORBATSCHOW"
+      "BIS HEUTE"
      ],
      "w": 1640,
-     "pos": "u"
+     "pos": "u",
+     "bis": "u",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "UNGEKLÄRT"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "von": "u"
     }
    ],
+   "cues": {
+    "u": "w:niemand"
+   },
    "cuts": [
     {
-     "at": "w:Gorbatschow",
+     "at": "w:heute",
      "cam": [
       [
+       0.42,
+       0.45,
+       1.6
+      ],
+      [
+       0.4,
+       0.48,
+       1.75
+      ]
+     ]
+    },
+    {
+     "at": "w:niemand",
+     "cam": [
+      [
+       0.35,
+       0.48,
+       2.2
+      ],
+      [
+       0.35,
        0.5,
-       0.27,
+       2.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vielleicht",
+   "type": "photo",
+   "at": "w:Vielleicht",
+   "img": "lupuna",
+   "cam": [
+    [
+     0.64,
+     0.3,
+     1.1
+    ],
+    [
+     0.64,
+     0.28,
+     1.3
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "VIELLEICHT"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "bis": "b",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "BAUMKRONEN?"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "von": "b",
+     "color": "weiss"
+    }
+   ],
+   "cues": {
+    "b": "w:die"
+   },
+   "cuts": [
+    {
+     "at": "w:bremsten",
+     "cam": [
+      [
+       0.64,
+       0.3,
+       1.5
+      ],
+      [
+       0.64,
+       0.28,
+       1.65
+      ]
+     ]
+    },
+    {
+     "at": "w:die",
+     "cam": [
+      [
+       0.63,
+       0.24,
+       2.2
+      ],
+      [
+       0.63,
+       0.22,
+       2.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "erwacht",
+   "type": "photo",
+   "at": "w:Sie#2",
+   "img": "dschungel",
+   "licht": 0.75,
+   "unscharf": 3,
+   "cam": [
+    [
+     0.4,
+     0.5,
+     1.5
+    ],
+    [
+     0.42,
+     0.5,
+     1.35
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "SIE ERWACHT"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "bis": "v"
+    },
+    {
+     "lines": [
+      "VERLETZT"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "von": "v",
+     "color": "weiss"
+    }
+   ],
+   "cues": {
+    "v": "w:verletzt"
+   },
+   "cuts": [
+    {
+     "at": "w:verletzt",
+     "cam": [
+      [
+       0.6,
+       0.35,
+       1.9
+      ],
+      [
+       0.6,
+       0.38,
+       1.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brille",
+   "type": "photo",
+   "at": "w:ohne",
+   "img": "dschungel",
+   "unscharf": 20,
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.25
+    ],
+    [
+     0.5,
+     0.42,
+     1.4
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "OHNE BRILLE"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "type": "card",
+   "at": "w:allein",
+   "dark": true,
+   "bg": [
+    "leer",
+    "linien"
+   ],
+   "texts": [
+    {
+     "lines": [
+      "ALLEIN"
+     ],
+     "size": 520
+    }
+   ]
+  },
+  {
+   "id": "mutterspur",
+   "type": "photo",
+   "at": "w:Von",
+   "img": "nacht",
+   "ruhig": true,
+   "cam": [
+    [
+     0.4,
+     0.5,
+     1.05
+    ],
+    [
+     0.42,
+     0.48,
+     1.2
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "IHRE MUTTER"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "bis": "k",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "KEINE SPUR"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "von": "k"
+    }
+   ],
+   "cues": {
+    "k": "w:keine"
+   },
+   "cuts": [
+    {
+     "at": "w:Mutter",
+     "cam": [
+      [
+       0.35,
+       0.5,
+       1.35
+      ],
+      [
+       0.36,
+       0.48,
+       1.45
+      ]
+     ]
+    },
+    {
+     "at": "w:keine",
+     "cam": [
+      [
+       0.45,
+       0.45,
        1.7
       ],
       [
-       0.5,
-       0.27,
+       0.45,
+       0.45,
+       1.85
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weiss",
+   "type": "card",
+   "at": "w:Doch",
+   "bg": [
+    "linien",
+    "stern"
+   ],
+   "texts": [
+    {
+     "lines": [
+      "DOCH SIE",
+      "WEISS"
+     ],
+     "size": 640,
+     "bis": "w"
+    },
+    {
+     "lines": [
+      "WAS?"
+     ],
+     "size": 1000,
+     "von": "w"
+    }
+   ],
+   "cues": {
+    "w": "w:Entscheidendes"
+   }
+  },
+  {
+   "id": "eltern",
+   "type": "photo",
+   "at": "w:Ihre",
+   "img": "panguana71",
+   "cam": [
+    [
+     0.45,
+     0.5,
+     1.02
+    ],
+    [
+     0.55,
+     0.52,
+     1.15
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "DIE ELTERN"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "bis": "f"
+    },
+    {
+     "lines": [
+      "FORSCHER"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "von": "f"
+    }
+   ],
+   "cues": {
+    "f": "w:erforschen"
+   },
+   "cuts": [
+    {
+     "at": "w:erforschen",
+     "cam": [
+      [
+       0.72,
+       0.58,
+       2
+      ],
+      [
+       0.72,
+       0.58,
+       2.3
+      ]
+     ]
+    },
+    {
+     "at": "w:Regenwald",
+     "cam": [
+      [
+       0.3,
+       0.4,
+       1.7
+      ],
+      [
+       0.35,
+       0.4,
        1.9
       ]
      ]
@@ -1399,370 +2205,250 @@
    ]
   },
   {
-   "id": "offen",
+   "id": "regel",
    "type": "photo",
-   "at": "w:das",
-   "img": "mcdonalds",
-   "cam": [
-    [
-     0.56,
-     0.62,
-     1.12
-    ],
-    [
-     0.6,
-     0.62,
-     1.24
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "GLASNOST"
-     ],
-     "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "viele",
-   "type": "photo",
-   "at": "w:Viele",
-   "img": "vilnius_soldaten",
-   "cam": [
-    [
-     0.62,
-     0.5,
-     1.12
-    ],
-    [
-     0.68,
-     0.5,
-     1.22
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "VIELE"
-     ],
-     "size": 720,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "mehr",
-   "type": "photo",
-   "at": "w:mehr",
-   "img": "balt_autobahn",
-   "cam": [
-    [
-     0.6,
-     0.62,
-     1
-    ],
-    [
-     0.6,
-     0.56,
-     1.08
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "MEHR"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "size": 640
-    }
-   ]
-  },
-  {
-   "id": "kette",
-   "type": "photo",
-   "at": "w:Unabhängigkeit",
-   "img": "balt_molet",
-   "cam": [
-    [
-     0.5,
-     0.52,
-     1.18
-    ],
-    [
-     0.62,
-     0.56,
-     1.24
-    ]
-   ],
-   "texts": [
-    {
-     "lines": [
-      "UNABHÄNGIGKEIT"
-     ],
-     "w": 1700,
-     "y": 84,
-     "color": "weiss"
-    }
-   ],
-   "tag": "Baltischer Weg, 1989"
-  },
-  {
-   "id": "unabhaengig",
-   "type": "card",
-   "at": "b:51.5",
-   "bg": [
-    "schraffur",
-    "linien"
-   ],
-   "texts": [
-    {
-     "lines": [
-      "UNABHÄN-",
-      "GIGKEIT"
-     ],
-     "size": 640
-    }
-   ]
-  },
-  {
-   "id": "august",
-   "type": "photo",
-   "at": "w:Im",
-   "img": "panzer_wh",
+   "at": "w:Von",
+   "img": "bach",
    "glitch": true,
    "cam": [
     [
-     0.46,
+     0.5,
      0.6,
-     1.16
+     1.05
     ],
-    [
-     0.54,
-     0.58,
-     1.26
-    ]
-   ],
-   "texts": [
-    {
-     "lines": [
-      "AUGUST"
-     ],
-     "w": 1660,
-     "y": 60,
-     "color": "tiefrot",
-     "hinten": true
-    }
-   ]
-  },
-  {
-   "id": "panzer",
-   "type": "photo",
-   "at": "w:Panzer",
-   "img": "btr",
-   "cam": [
     [
      0.55,
-     0.45,
-     1.1
-    ],
-    [
-     0.6,
-     0.45,
-     1.18
+     0.55,
+     1.2
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "PANZER"
+      "IHR WISSEN"
      ],
      "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "moskau",
-   "type": "photo",
-   "at": "w:Moskau",
-   "img": "panzer104",
-   "cam": [
-    [
-     0.55,
-     0.42,
-     1.15
-    ],
-    [
-     0.58,
-     0.4,
-     1.22
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "MOSKAU"
-     ],
-     "w": 1640,
-     "pos": "u"
+     "pos": "u",
+     "color": "weiss"
     }
    ],
    "cuts": [
     {
-     "at": "b:57.7",
-     "img": "jelzins_panzer",
+     "at": "w:weiß",
      "cam": [
+      [
+       0.62,
+       0.55,
+       1.8
+      ],
       [
        0.6,
        0.55,
-       1.1
-      ],
-      [
-       0.66,
-       0.55,
-       1.18
+       2
       ]
      ]
     }
    ]
   },
   {
-   "id": "putsch",
+   "id": "wasser",
    "type": "photo",
-   "at": "w:Der",
-   "img": "barrikade",
+   "at": "w:Wasser",
+   "img": "pachitea",
    "cam": [
     [
      0.5,
-     0.45,
-     1.08
-    ],
-    [
-     0.54,
-     0.45,
-     1.18
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "PUTSCH"
-     ],
-     "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "scheitert",
-   "type": "photo",
-   "at": "w:scheitert",
-   "img": "jelzin_fahne",
-   "cam": [
-    [
-     0.44,
      0.5,
-     1.1
-    ],
-    [
-     0.44,
-     0.46,
-     1.2
-    ]
-   ],
-   "texts": [
-    {
-     "lines": [
-      "GESCHEITERT"
-     ],
-     "w": 1660,
-     "y": 84,
-     "color": "schwarz",
-     "hinten": true
-    }
-   ]
-  },
-  {
-   "id": "karteaus",
-   "type": "map",
-   "at": "w:Danach",
-   "mode": "aus",
-   "cues": {
-    "los": "w:geht"
-   },
-   "note": "Unabhängigkeitserklärungen bis Dezember 1991"
-  },
-  {
-   "id": "achter",
-   "type": "photo",
-   "at": "w:Am",
-   "img": "viskuli_sign",
-   "cam": [
-    [
-     0.5,
-     0.42,
      1.05
     ],
     [
      0.5,
-     0.42,
-     1.14
+     0.45,
+     1.25
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "8."
-     ],
-     "size": 760,
-     "pos": "u",
-     "bis": "dez"
-    },
-    {
-     "lines": [
-      "8. DEZEMBER"
+      "WASSER"
      ],
      "w": 1640,
      "pos": "u",
-     "von": "dez"
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "menschen",
+   "type": "photo",
+   "at": "w:führt",
+   "img": "ufer",
+   "cam": [
+    [
+     0.42,
+     0.75,
+     1.4
+    ],
+    [
+     0.36,
+     0.76,
+     2.3
+    ]
+   ],
+   "texts": [
+    {
+     "lines": [
+      "MENSCHEN"
+     ],
+     "w": 1500,
+     "x": 84,
+     "y": 60,
+     "h": 330
+    }
+   ],
+   "cuts": [
+    {
+     "at": "w:Menschen",
+     "cam": [
+      [
+       0.36,
+       0.69,
+       2.6
+      ],
+      [
+       0.37,
+       0.69,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lauf",
+   "type": "lauf",
+   "at": "w:Aus",
+   "img": "fluss_iss",
+   "quelle": [
+    0.67,
+    0.02
+   ],
+   "cam": [
+    [
+     0.66,
+     0.2,
+     2.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "texts": [
+    {
+     "lines": [
+      "BACH"
+     ],
+     "size": 420,
+     "w": 700,
+     "x": 84,
+     "y": 90,
+     "bis": "f",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "FLUSS"
+     ],
+     "size": 620,
+     "w": 1100,
+     "x": 84,
+     "pos": "u",
+     "von": "f",
+     "color": "weiss"
     }
    ],
    "cues": {
-    "dez": "w:Dezember"
+    "f": "w:Fluss"
    }
   },
   {
-   "id": "drei",
-   "type": "photo",
-   "at": "w:erklären",
-   "img": "viskuli_drei",
+   "id": "tag10",
+   "type": "tage",
+   "at": "w:Am",
+   "img": "dschungel2",
+   "bis": 10,
    "cam": [
     [
      0.5,
-     0.3,
+     0.4,
      1.1
     ],
     [
      0.5,
-     0.28,
-     1.18
+     0.5,
+     1.5
+    ]
+   ],
+   "cues": {
+    "ziel": "w:Tag"
+   }
+  },
+  {
+   "id": "boot",
+   "type": "photo",
+   "at": "w:ein",
+   "img": "boot80",
+   "glitch": true,
+   "cam": [
+    [
+     0.58,
+     0.7,
+     1.2
+    ],
+    [
+     0.6,
+     0.72,
+     1.5
+    ]
+   ],
+   "texts": [
+    {
+     "lines": [
+      "EIN BOOT"
+     ],
+     "w": 1500,
+     "x": 84,
+     "y": 60,
+     "color": "schwarz"
+    }
+   ]
+  },
+  {
+   "id": "huette",
+   "type": "photo",
+   "at": "w:Eine",
+   "img": "huette80",
+   "cam": [
+    [
+     0.55,
+     0.5,
+     1.05
+    ],
+    [
+     0.56,
+     0.42,
+     1.4
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "DREI STAATEN"
+      "EINE HÜTTE"
      ],
      "w": 1640,
      "pos": "u"
@@ -1770,75 +2456,20 @@
    ]
   },
   {
-   "id": "russland",
+   "id": "niemand",
    "type": "photo",
-   "at": "w:Russland",
-   "img": "viskuli_sign",
+   "at": "w:Aber",
+   "img": "huette80",
+   "licht": 0.7,
    "cam": [
     [
-     0.7,
-     0.48,
+     0.56,
+     0.4,
      1.9
     ],
     [
-     0.7,
-     0.48,
-     2.05
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "RUSSLAND"
-     ],
-     "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "ukraine",
-   "type": "photo",
-   "at": "w:Ukraine",
-   "img": "viskuli_sign",
-   "cam": [
-    [
-     0.265,
-     0.49,
-     1.9
-    ],
-    [
-     0.265,
-     0.49,
-     2.05
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "UKRAINE"
-     ],
-     "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "belarus",
-   "type": "photo",
-   "at": "w:Belarus",
-   "img": "viskuli_sign",
-   "cam": [
-    [
-     0.4,
-     0.49,
-     1.95
-    ],
-    [
-     0.4,
-     0.49,
+     0.56,
+     0.42,
      2.1
     ]
    ],
@@ -1846,747 +2477,529 @@
    "texts": [
     {
      "lines": [
-      "BELARUS"
+      "NIEMAND DA"
      ],
      "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "abkommen",
-   "type": "quote",
-   "at": "w:die",
-   "paper": true,
-   "ru": [
-    "Союз ССР,",
-    "как субъект международного права",
-    "и геополитическая реальность,",
-    "прекращает свое существование."
-   ],
-   "mark": 3,
-   "de": [
-    "DIE UNION",
-    "IST BEENDET"
-   ],
-   "note": "Abkommen vom 8. Dezember 1991, Auszug",
-   "cues": {
-    "mark": "w:für"
-   }
-  },
-  {
-   "id": "almaata",
-   "type": "photo",
-   "at": "w:In",
-   "img": "alma_egemen",
-   "cam": [
-    [
-     0.36,
-     0.46,
-     1.12
-    ],
-    [
-     0.5,
-     0.46,
-     1.22
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "ALMA-ATA"
-     ],
-     "w": 1640,
-     "pos": "u"
+     "pos": "u",
+     "color": "weiss"
     }
    ],
    "cuts": [
     {
-     "at": "w:folgen",
-     "img": "alma_table",
+     "at": "w:niemand",
      "cam": [
       [
-       0.5,
-       0.55,
-       1.25
+       0.6,
+       0.6,
+       2.5
       ],
       [
-       0.5,
-       0.55,
-       1.35
+       0.6,
+       0.62,
+       2.8
       ]
      ]
     }
    ]
   },
   {
-   "id": "acht",
-   "type": "photo",
-   "at": "w:acht",
-   "img": "alma_heads",
-   "solo": true,
-   "redbg": "schraffur",
-   "place": {
-    "x": -20,
-    "y": 330,
-    "w": 1960,
-    "grow": 0.05
-   },
-   "texts": [
-    {
-     "lines": [
-      "+8"
-     ],
-     "size": 1080,
-     "w": 1300,
-     "pos": "o",
-     "align": "center",
-     "color": "schwarz",
-     "puls": "karte",
-     "hinten": true
-    }
-   ],
-   "tag": "Acht weitere Republiken"
-  },
-  {
-   "id": "abend",
-   "type": "card",
-   "at": "w:Fünfundzwanzigster",
-   "dark": true,
-   "bg": [
-    "stern",
-    "linien"
-   ],
-   "texts": [
-    {
-     "lines": [
-      "25."
-     ],
-     "size": 1150
-    }
-   ]
-  },
-  {
-   "id": "abend2",
-   "type": "card",
-   "at": "w:Dezember",
-   "bg": [
-    "schraffur",
-    "stern"
-   ],
-   "texts": [
-    {
-     "lines": [
-      "DEZEMBER"
-     ],
-     "w": 1640
-    }
-   ]
-  },
-  {
-   "id": "gorbatschow",
-   "type": "portrait",
-   "at": "w:Gorbatschow",
-   "img": "gorbi91",
-   "ruhig": true,
-   "view": [
-    860,
-    -40,
-    960
-   ],
-   "texts": [
-    {
-     "lines": [
-      "DER",
-      "LETZTE",
-      "PRÄSIDENT"
-     ],
-     "size": 330,
-     "w": 900,
-     "pos": "m",
-     "bis": "kamera"
-    },
-    {
-     "lines": [
-      "TRITT"
-     ],
-     "size": 620,
-     "w": 900,
-     "pos": "u",
-     "von": "und",
-     "bis": "weg"
-    },
-    {
-     "lines": [
-      "ZURÜCK"
-     ],
-     "w": 1660,
-     "pos": "u",
-     "color": "weiss",
-     "von": "weg",
-     "puls": "karte"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:Kamera",
-     "view": [
-      -70,
-      -560,
-      2100
-     ],
-     "rahmen": true
-    },
-    {
-     "at": "w:Und",
-     "view": [
-      640,
-      -160,
-      1240
-     ],
-     "shade": "unten"
-    },
-    {
-     "at": "w:zurück",
-     "view": [
-      640,
-      -160,
-      1240
-     ],
-     "flip": true
-    }
-   ],
-   "cues": {
-    "kamera": "w:Kamera",
-    "und": "w:Und",
-    "weg": "w:zurück"
-   }
-  },
-  {
-   "id": "flagge",
-   "type": "flag",
-   "at": "w:Die#2",
-   "ruhig": true,
-   "cues": {
-    "sinkt": "w:rote",
-    "unten": "w:Russlands",
-    "steigt": "w:Trikolore",
-    "oben": "b:111"
-   }
-  },
-  {
-   "id": "rat",
+   "id": "morgen",
    "type": "photo",
    "at": "w:Am",
-   "img": "rat_sitzung",
+   "img": "steg80",
    "glitch": true,
    "cam": [
     [
+     0.4,
      0.6,
-     0.64,
-     1.3
+     1.02
     ],
     [
-     0.52,
-     0.62,
-     1.16
+     0.46,
+     0.6,
+     1.1
     ]
    ],
    "shade": "oben",
    "texts": [
     {
      "lines": [
-      "26."
+      "AM MORGEN"
      ],
-     "size": 760,
-     "pos": "o"
+     "w": 1640,
+     "y": 70,
+     "bis": "w",
+     "color": "weiss",
+     "h": 380
+    },
+    {
+     "lines": [
+      "WEITER"
+     ],
+     "w": 1640,
+     "y": 70,
+     "h": 440,
+     "von": "w"
     }
    ],
+   "cues": {
+    "w": "w:weiter"
+   },
    "cuts": [
     {
-     "at": "b:115",
+     "at": "w:will",
      "cam": [
       [
-       0.8,
-       0.62,
-       2
+       0.2,
+       0.75,
+       1.7
       ],
       [
-       0.76,
-       0.62,
-       2.2
+       0.18,
+       0.75,
+       1.9
       ]
      ]
     }
    ]
   },
   {
-   "id": "republiken",
+   "id": "regen",
    "type": "photo",
-   "at": "w:Rat",
-   "img": "dep91",
+   "at": "w:Doch",
+   "img": "pachitea",
+   "regen": true,
+   "licht": 0.6,
    "cam": [
     [
-     0.45,
+     0.7,
      0.5,
-     1.1
+     1.3
     ],
     [
-     0.5,
-     0.5,
-     1.2
+     0.68,
+     0.48,
+     1.5
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "RAT DER",
-      "REPUBLIKEN"
+      "REGEN"
      ],
-     "size": 470,
+     "size": 560,
+     "pos": "u",
+     "w": 1640,
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "bleibt",
+   "type": "photo",
+   "at": "w:Sie",
+   "img": "huette80",
+   "regen": true,
+   "licht": 0.75,
+   "cam": [
+    [
+     0.56,
+     0.45,
+     1.5
+    ],
+    [
+     0.56,
+     0.42,
+     1.9
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "SIE BLEIBT"
+     ],
+     "w": 1640,
      "pos": "u"
     }
    ]
   },
   {
-   "id": "stelltfest",
-   "type": "quote",
-   "at": "w:fest",
-   "ru": [
-    "Союз ССР",
-    "как государство",
-    "и субъект международного права",
-    "прекращает свое существование."
-   ],
-   "mark": 3,
-   "de": [
-    "SOWJETUNION"
-   ],
-   "note": "Erklärung Nr. 142-Н, Rat der Republiken, 26. Dezember 1991",
+   "id": "maenner",
+   "type": "drei",
+   "at": "w:Dann",
    "cues": {
-    "mark": "w:Sowjetunion"
-   }
-  },
-  {
-   "id": "existiert",
-   "type": "photo",
-   "at": "w:existiert",
-   "img": "wappen",
-   "solo": true,
-   "redbg": "stern",
-   "place": {
-    "x": 520,
-    "y": -330,
-    "w": 1500
+    "zwei": "w:treten",
+    "drei": "w:drei"
    },
    "texts": [
     {
      "lines": [
-      "EXISTIERT"
+      "DANN"
      ],
-     "w": 1640,
-     "pos": "u",
-     "color": "weiss",
-     "bis": "nicht"
+     "size": 360,
+     "w": 900,
+     "x": 84,
+     "y": 120,
+     "bis": "drei",
+     "color": "weiss"
     },
     {
      "lines": [
-      "NICHT MEHR"
+      "DREI",
+      "MÄNNER"
+     ],
+     "size": 520,
+     "w": 900,
+     "x": 84,
+     "y": 120,
+     "von": "drei",
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "bericht",
+   "type": "photo",
+   "at": "w:Laut",
+   "img": "steg80",
+   "licht": 0.6,
+   "cam": [
+    [
+     0.62,
+     0.55,
+     1.3
+    ],
+    [
+     0.6,
+     0.55,
+     1.5
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "BERICHT VON 1973"
      ],
      "w": 1640,
      "pos": "u",
-     "color": "weiss",
-     "von": "nicht",
-     "puls": "karte"
+     "color": "weiss"
     }
    ],
    "cuts": [
     {
-     "at": "w:nicht",
-     "place": {
-      "x": 520,
-      "y": -330,
-      "w": 1500
-     },
-     "schwarz": true
+     "at": "w:kamen",
+     "img": "boot80",
+     "licht": 0.8,
+     "cam": [
+      [
+       0.55,
+       0.7,
+       1.9
+      ],
+      [
+       0.58,
+       0.72,
+       2.1
+      ]
+     ]
     }
-   ],
-   "cues": {
-    "nicht": "w:nicht"
-   }
+   ]
   },
   {
-   "id": "zwei",
-   "type": "split",
-   "at": "w:Am",
-   "left": "gorbi91",
-   "right": "wappen",
+   "id": "wochen",
+   "type": "wochen",
+   "at": "w:nur",
    "cues": {
-    "weg": "w:ging"
-   }
-  },
-  {
-   "id": "staat",
-   "type": "montage",
-   "at": "w:Am",
-   "ruhig": true,
-   "shots": [
-    [
-     "wappen",
-     "s:0",
-     [
-      0.5,
-      0.48,
-      1.05
-     ],
-     [
-      0.5,
-      0.48,
-      1.12
-     ]
-    ],
-    [
-     "senat91b",
-     "b:133.5",
-     [
-      0.53,
-      0.5,
-      1.7
-     ],
-     [
-      0.53,
-      0.5,
-      1.8
-     ]
-    ],
-    [
-     "lenin_wache",
-     "b:134",
-     [
-      0.5,
-      0.55,
-      1.25
-     ],
-     [
-      0.5,
-      0.55,
-      1.3
-     ]
-    ],
-    [
-     "panzer_blume",
-     "b:135",
-     [
-      0.4,
-      0.42,
-      1.2
-     ],
-     [
-      0.4,
-      0.42,
-      1.25
-     ]
-    ],
-    [
-     "gum92",
-     "b:136",
-     [
-      0.45,
-      0.45,
-      1.12
-     ],
-     [
-      0.47,
-      0.45,
-      1.17
-     ]
-    ],
-    [
-     "mcdonalds",
-     "b:137",
-     [
-      0.55,
-      0.55,
-      1.3
-     ],
-     [
-      0.55,
-      0.55,
-      1.36
-     ]
-    ],
-    [
-     "banner92",
-     "b:138",
-     [
-      0.7,
-      0.42,
-      1.35
-     ],
-     [
-      0.68,
-      0.44,
-      1.27
-     ]
-    ]
-   ],
+    "voll": "w:Wochen"
+   },
+   "note": "Reader's Digest, Februar 1973: etwa alle drei Wochen",
    "texts": [
     {
      "lines": [
-      "26."
+      "NUR ALLE",
+      "DREI",
+      "WOCHEN"
      ],
-     "size": 800,
-     "pos": "u",
-     "bis": "staat"
-    },
-    {
-     "lines": [
-      "STAAT"
-     ],
-     "size": 640,
-     "pos": "u",
-     "von": "staat"
+     "size": 400,
+     "w": 740,
+     "x": 80,
+     "y": 110
     }
-   ],
-   "cues": {
-    "staat": "b:136"
-   }
+   ]
   },
   {
-   "id": "ende",
-   "type": "end",
-   "at": "b:139",
-   "big": "СССР",
-   "small": "1922–1991",
-   "note": "Musik: drenchrome, Matryoshka II"
+   "id": "alle92",
+   "type": "punkte",
+   "at": "w:Zweiundneunzig",
+   "ruhig": true,
+   "n": 92,
+   "cues": {
+    "voll": "w:Menschen"
+   },
+   "note": "LANSA-Flug 508, 24. Dezember 1971",
+   "texts": [
+    {
+     "lines": [
+      "92 MENSCHEN"
+     ],
+     "w": 1580,
+     "h": 400,
+     "x": 90,
+     "y": 90,
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "eine",
+   "type": "punkte",
+   "at": "w:Nur",
+   "ruhig": true,
+   "n": 92,
+   "cues": {
+    "nur": "w:Nur"
+   },
+   "note": "LANSA-Flug 508, 24. Dezember 1971",
+   "texts": [
+    {
+     "lines": [
+      "1 ÜBERLEBENDE"
+     ],
+     "w": 1580,
+     "h": 400,
+     "x": 90,
+     "y": 100
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "type": "photo",
+   "at": "w:hat",
+   "img": "juliane19",
+   "solo": true,
+   "ruhig": true,
+   "redbg": "stern",
+   "place": {
+    "x": 130,
+    "y": -225,
+    "w": 2000,
+    "grow": 0.05
+   },
+   "texts": [
+    {
+     "lines": [
+      "ÜBERLEBT"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ]
   }
  ],
+ "karte": {
+  "land": "M634.9 953.1L625.5 961.5L618.3 961.7L616.6 963.5L620.2 979.9L615.8 989.1L610.2 995.1L600.0 999.3L587.4 1000.0L561.4 981.9L559.5 977.9L550.2 973.5L538.5 964.3L534.3 963.9L535.6 960.2L533.4 947.1L527.3 940.6L511.5 935.4L501.0 927.0L494.9 925.7L494.5 923.4L485.5 917.9L484.8 914.8L477.6 908.6L459.3 903.9L438.1 891.8L431.6 890.8L430.0 887.1L425.0 885.0L415.4 882.1L409.9 882.3L408.1 879.3L393.6 870.7L391.4 866.4L379.6 860.2L372.5 859.0L369.9 857.1L369.0 853.4L337.6 838.6L330.0 833.5L332.0 831.5L326.1 826.9L327.7 826.6L327.6 824.9L320.0 820.4L313.2 810.9L313.0 808.4L290.2 793.5L287.5 783.0L279.4 777.4L278.8 775.7L280.8 774.4L278.5 769.9L274.9 766.4L273.1 765.7L271.9 768.6L270.9 766.8L272.1 760.3L270.8 752.0L265.4 752.4L267.1 746.5L270.6 746.1L270.2 748.3L272.9 749.3L276.8 732.1L274.6 722.0L260.6 704.3L258.8 695.1L252.7 688.6L249.9 681.3L243.6 675.3L244.1 668.2L240.7 663.9L230.8 658.5L229.9 653.6L223.4 651.3L225.0 643.6L221.5 627.9L213.5 617.8L198.1 608.5L198.0 604.7L200.7 603.9L200.9 601.6L196.8 588.6L180.8 564.9L173.5 548.9L169.4 544.0L169.6 540.3L166.5 535.1L166.8 526.7L159.3 517.0L157.4 509.5L158.5 508.1L156.2 506.4L156.9 503.2L150.9 498.2L152.9 496.2L152.5 493.8L149.2 493.5L149.5 496.8L146.3 493.1L148.5 492.7L149.1 490.5L147.4 487.7L145.2 487.5L144.0 479.9L138.1 471.3L139.4 467.9L138.4 462.3L128.7 452.9L130.7 449.7L126.2 441.0L118.8 432.8L109.4 425.9L100.5 413.9L102.1 411.6L94.2 400.2L94.7 396.0L92.6 389.5L88.1 384.7L87.5 380.9L75.5 368.8L71.6 361.1L55.8 350.5L29.4 337.3L11.1 323.0L10.1 314.8L14.1 309.6L21.3 313.0L25.4 307.3L25.8 302.2L21.8 292.2L14.2 284.4L11.1 283.4L7.5 278.4L9.2 276.0L9.4 271.1L13.7 271.4L14.7 268.4L0.0 249.8L1.7 248.0L0.5 239.0L3.1 234.7L2.3 230.4L3.9 226.9L25.2 206.5L28.4 199.3L38.9 192.6L43.0 186.7L51.2 185.3L53.5 180.7L56.8 181.9L60.2 193.5L59.9 200.9L62.9 207.4L54.3 214.1L48.9 212.3L45.4 214.1L44.2 217.8L46.6 224.8L53.3 224.0L45.6 234.6L45.8 236.7L51.2 239.0L58.1 234.1L60.8 229.4L64.3 228.6L72.8 234.2L76.9 234.8L80.8 239.1L90.2 236.9L98.2 241.9L97.1 246.6L101.3 256.9L109.2 265.1L119.9 266.1L122.0 267.8L125.0 265.0L126.5 260.4L130.8 258.7L129.3 253.6L130.9 250.7L143.0 243.0L144.9 236.7L143.0 234.9L142.5 230.9L148.2 218.7L149.0 212.2L152.4 210.6L153.3 205.2L156.6 202.1L156.3 196.6L157.6 196.1L160.3 180.5L165.3 181.6L167.0 186.8L170.4 185.2L170.7 182.6L168.6 179.1L186.2 159.0L252.9 134.7L281.6 112.7L309.4 81.0L318.0 48.0L321.5 50.8L328.0 50.1L324.2 38.5L326.2 27.6L318.4 22.2L314.2 11.7L306.9 8.1L306.0 4.4L315.7 7.1L321.7 6.4L329.1 0.0L333.7 1.3L343.8 9.7L347.0 10.4L349.6 7.6L353.3 13.4L351.4 15.2L357.0 17.4L359.4 16.7L363.7 22.0L371.4 27.6L374.3 34.7L373.2 37.2L377.6 40.6L378.3 43.3L375.4 44.5L379.5 50.6L387.4 53.2L389.7 51.6L391.9 56.4L394.8 55.7L394.9 57.9L398.2 58.2L401.5 63.4L404.5 64.1L407.0 62.0L413.4 65.8L417.3 72.1L416.7 74.5L420.8 77.8L421.5 82.9L419.0 88.3L423.9 92.9L428.7 94.6L433.2 93.6L433.7 92.0L437.2 94.5L438.5 103.6L441.6 109.8L436.9 117.3L439.0 121.6L443.0 124.4L444.5 121.9L448.2 124.0L451.0 128.7L458.0 126.1L460.3 127.4L461.8 125.6L463.0 128.5L466.6 123.8L480.9 130.0L486.0 129.1L487.7 127.1L491.7 127.9L497.9 123.0L504.0 123.2L510.0 115.5L514.8 112.9L515.6 116.0L518.5 114.9L526.0 117.8L528.1 122.7L530.4 119.5L532.8 123.4L532.3 126.0L538.0 123.8L543.7 124.0L548.4 119.4L553.8 119.7L553.2 117.1L555.3 116.4L560.0 117.2L566.3 122.3L570.6 123.4L573.8 130.0L576.4 129.8L577.5 127.6L584.7 132.6L589.4 132.0L589.0 135.8L593.9 135.2L595.9 139.4L598.7 139.1L600.5 141.8L602.9 139.4L605.9 144.2L569.2 201.6L582.2 206.8L588.3 203.6L591.9 204.1L596.9 209.3L598.5 214.9L609.0 223.1L610.6 227.5L609.1 230.3L605.8 231.5L603.4 227.6L601.1 227.3L597.5 231.8L591.6 226.6L590.8 221.0L589.2 222.4L585.5 220.5L580.9 223.1L579.1 220.9L577.1 223.8L574.6 222.3L573.8 219.5L571.3 222.6L567.0 221.7L563.9 223.0L563.3 226.1L556.6 234.1L554.6 232.0L553.3 234.1L550.5 232.9L548.0 234.9L545.8 232.8L543.4 235.4L540.7 233.5L535.4 238.0L534.1 236.7L529.3 237.0L526.7 239.4L519.2 240.6L512.8 239.2L506.2 241.2L499.3 246.3L497.4 245.9L495.4 249.1L487.7 254.2L480.5 256.1L479.0 260.5L468.2 267.7L466.6 270.4L461.1 270.1L451.9 274.3L453.1 281.8L449.0 292.3L448.8 302.3L440.0 314.5L434.9 325.3L440.7 342.2L439.6 346.8L435.0 351.5L427.6 352.6L406.8 369.0L403.9 380.7L409.3 391.6L399.1 395.3L394.8 394.4L396.8 399.4L395.4 403.5L392.9 404.5L402.5 414.1L409.3 417.8L409.2 422.0L404.9 422.4L405.4 426.0L411.7 430.0L415.3 436.6L415.2 440.7L418.5 448.7L428.4 455.3L428.7 461.7L432.0 465.6L438.2 468.4L448.8 482.7L449.0 490.8L436.0 505.8L457.6 505.9L479.2 510.0L484.4 512.5L487.2 519.8L487.0 525.0L490.8 527.4L492.5 531.3L490.7 538.3L538.8 537.6L544.3 534.7L547.1 530.5L555.0 527.2L561.6 519.5L576.0 507.9L580.4 507.0L577.6 512.3L578.3 514.3L575.0 514.3L579.5 522.1L574.3 529.9L574.1 593.1L579.9 589.2L585.1 594.6L593.0 596.1L610.9 588.1L618.9 588.6L623.6 590.6L631.2 589.9L679.2 674.9L673.3 681.4L676.0 683.9L674.8 686.4L668.9 688.8L663.3 695.0L663.8 730.0L661.0 737.3L656.8 739.1L661.4 743.9L663.2 756.0L667.3 759.7L669.5 768.1L661.7 771.1L662.8 778.5L653.4 785.4L653.1 789.5L649.6 789.3L647.9 799.1L642.4 801.9L641.6 811.9L654.3 825.9L646.6 832.5L646.9 835.5L643.8 837.5L639.2 847.8L652.3 879.5L655.8 881.6L663.2 880.4L671.2 887.0L660.7 894.0L660.1 901.2L661.8 904.1L660.3 906.1L652.5 909.4L650.2 914.4L640.0 925.9L639.3 929.5L628.8 935.1L626.5 940.8L630.2 941.5L634.2 945.4Z",
+  "nachbarn": {
+   "Chile": "M635.1 957.5L644.3 970.0L646.0 979.6L648.2 978.9L657.9 983.2L653.9 988.8L656.9 994.2L658.1 1003.5L660.4 1008.0L660.4 1017.6L664.8 1030.0L662.8 1034.5L667.2 1041.4L672.2 1044.0L680.3 1053.1L691.9 1062.2L688.5 1064.3L678.2 1078.2L685.8 1085.6L686.8 1089.9L684.3 1097.6L673.4 1100.6L676.9 1103.1L676.8 1107.5L679.5 1113.3L675.2 1115.3L674.8 1118.6L679.1 1124.0L690.1 1130.2L685.2 1137.0L686.1 1146.8L693.6 1149.5L704.8 1168.1L705.3 1184.7L710.1 1197.3L710.8 1206.8L718.0 1215.4L717.2 1218.7L719.4 1224.1L718.5 1228.8L723.5 1241.2L722.0 1257.0L728.2 1261.1L736.5 1261.6L759.2 1257.2L768.8 1267.6L750.1 1327.9L709.4 1346.0L579.3 1346.0L581.4 1335.9L580.3 1325.9L581.8 1313.5L586.0 1307.6L587.6 1301.3L586.4 1297.4L581.9 1295.0L579.6 1298.7L574.7 1297.8L577.2 1292.3L576.1 1288.4L576.4 1281.8L578.4 1277.8L577.4 1273.9L581.2 1268.2L583.4 1273.2L587.2 1271.7L592.9 1261.9L591.8 1255.4L593.5 1242.3L595.7 1237.7L595.2 1228.5L599.4 1205.5L598.3 1202.8L600.5 1201.5L600.5 1189.4L603.4 1185.8L605.4 1176.7L603.6 1172.8L604.3 1165.2L599.4 1152.6L601.7 1148.1L600.3 1143.5L597.1 1140.9L598.3 1139.8L597.5 1124.7L599.6 1120.1L598.3 1115.4L600.7 1113.4L601.5 1109.7L599.7 1106.4L601.9 1098.6L601.2 1085.8L599.0 1073.9L595.5 1071.5L597.1 1071.4L597.9 1067.9L593.1 1054.6L594.3 1047.7L589.4 1024.7L590.9 1007.6L592.3 1006.1L587.4 1000.0L600.0 999.3L610.2 995.1L615.8 989.1L620.2 979.9L616.6 963.5L618.3 961.7L625.5 961.5L634.9 953.1Z",
+   "Bolivia": "M635.6 959.6L634.2 945.4L630.2 941.5L626.5 940.8L628.8 935.1L639.3 929.5L640.0 925.9L650.2 914.4L652.5 909.4L660.3 906.1L661.8 904.1L660.1 901.2L660.7 894.0L671.2 887.0L663.2 880.4L655.8 881.6L652.3 879.5L639.2 847.8L643.8 837.5L646.9 835.5L646.6 832.5L654.3 825.9L641.6 811.9L642.4 801.9L647.9 799.1L649.6 789.3L653.1 789.5L653.4 785.4L662.8 778.5L661.7 771.1L669.5 768.1L667.3 759.7L663.2 756.0L661.4 743.9L656.8 739.1L661.0 737.3L663.8 730.0L663.3 695.0L668.9 688.8L674.8 686.4L676.0 683.9L673.3 681.4L679.2 674.9L631.2 589.9L641.0 589.0L668.5 593.4L672.7 592.3L675.3 593.2L673.5 597.2L674.3 600.2L682.9 598.7L700.2 591.4L709.9 576.9L713.6 574.3L723.3 573.9L730.9 576.4L732.8 571.3L738.2 565.3L744.5 562.6L747.1 558.8L751.2 558.3L752.2 555.3L759.7 555.8L766.1 552.0L774.8 543.0L787.8 535.0L788.8 532.9L800.0 531.7L818.6 526.2L821.7 527.5L832.2 524.8L833.7 526.2L834.6 523.4L835.5 525.4L838.8 524.7L838.7 526.7L845.6 529.1L849.5 523.5L854.6 520.5L860.9 529.3L858.9 536.2L861.7 549.2L854.9 562.5L852.8 563.5L853.6 572.1L856.5 576.0L855.2 581.6L859.4 584.4L860.9 590.9L858.6 594.3L858.6 598.4L855.8 600.9L857.6 604.5L856.2 607.7L859.4 610.5L857.9 613.5L859.8 618.6L865.0 620.9L865.2 624.5L868.0 626.2L866.6 627.2L866.4 633.2L868.8 634.9L870.9 630.4L873.4 633.8L875.1 640.7L877.1 642.3L876.4 646.5L888.1 649.1L890.9 655.3L893.6 653.1L894.9 657.3L904.4 660.5L905.5 662.3L904.3 667.8L909.4 672.4L914.6 672.9L915.2 674.6L919.1 673.3L922.9 675.9L924.2 674.2L929.4 676.9L934.9 677.2L938.0 673.1L941.3 672.3L949.0 673.4L958.2 677.9L961.1 682.3L967.2 685.9L971.6 685.7L977.0 682.1L980.3 683.2L984.9 693.7L988.1 693.8L995.6 702.3L1001.1 700.4L1003.5 704.0L1012.6 706.1L1015.2 709.3L1028.6 710.1L1028.7 708.8L1031.8 710.6L1032.1 716.0L1044.8 727.5L1046.8 732.1L1059.6 730.2L1064.6 732.5L1073.0 729.5L1083.7 731.0L1089.1 727.9L1090.5 731.8L1097.2 732.8L1114.5 744.5L1120.0 746.3L1124.6 756.6L1122.8 761.8L1119.9 764.0L1120.4 772.9L1124.3 777.3L1127.2 787.0L1125.5 787.6L1129.7 792.4L1130.9 817.6L1114.1 818.4L1132.1 839.6L1136.7 883.4L1227.7 887.2L1233.9 884.3L1234.3 895.1L1226.9 906.9L1231.3 938.0L1252.1 952.6L1263.4 954.6L1264.2 962.7L1267.5 966.1L1269.0 971.1L1267.2 972.2L1276.8 991.3L1280.9 992.7L1281.3 994.4L1275.9 995.4L1264.4 1032.4L1267.1 1033.1L1267.9 1040.1L1264.0 1040.9L1246.0 1079.1L1260.2 1093.3L1244.2 1103.9L1245.1 1094.5L1243.3 1084.3L1194.2 1053.8L1145.0 1054.5L1051.2 1074.3L1041.0 1100.4L1023.6 1126.1L1023.2 1155.6L1003.1 1223.0L995.9 1217.0L994.0 1209.5L950.0 1209.3L944.6 1212.4L940.7 1209.6L934.2 1209.6L922.0 1234.9L917.2 1240.8L913.2 1260.1L911.5 1253.1L906.3 1246.8L907.6 1240.9L902.1 1234.1L902.5 1231.8L899.9 1229.4L901.5 1225.4L898.6 1221.4L875.9 1215.1L845.8 1214.5L837.0 1216.1L826.9 1206.3L820.8 1204.7L818.2 1199.8L811.3 1197.1L806.8 1213.9L803.0 1216.8L783.8 1222.5L781.1 1234.3L767.8 1239.9L768.2 1246.6L759.2 1257.2L740.2 1261.3L728.2 1261.1L722.0 1257.0L723.5 1241.2L718.5 1228.8L719.4 1224.1L717.2 1218.7L718.0 1215.4L710.8 1206.8L710.1 1197.3L705.3 1184.7L704.8 1168.1L693.6 1149.5L686.1 1146.8L685.2 1137.0L690.1 1130.2L679.1 1124.0L674.8 1118.6L675.2 1115.3L679.5 1113.3L676.8 1107.5L676.9 1103.1L673.4 1100.6L684.3 1097.6L686.8 1089.9L685.8 1085.6L678.2 1078.2L688.5 1064.3L691.9 1062.2L680.3 1053.1L672.2 1044.0L667.2 1041.4L662.8 1034.5L664.8 1030.0L660.4 1017.6L660.4 1008.0L658.1 1003.5L656.9 994.2L653.9 988.8L657.9 983.2L648.2 978.9L646.0 979.6L644.3 970.0Z",
+   "Argentina": "M759.2 1257.2L768.2 1246.6L767.8 1239.9L781.1 1234.3L783.1 1223.7L785.0 1221.4L789.1 1221.7L806.8 1213.9L811.3 1197.1L818.2 1199.8L820.8 1204.7L826.9 1206.3L837.0 1216.1L845.8 1214.5L875.9 1215.1L898.6 1221.4L901.5 1225.4L899.9 1229.4L902.5 1231.8L902.1 1234.1L907.6 1240.9L906.3 1246.8L911.5 1253.1L913.2 1260.1L917.2 1240.8L922.0 1234.9L933.4 1209.9L940.7 1209.6L944.6 1212.4L950.0 1209.3L994.0 1209.5L995.9 1217.0L1004.4 1223.8L1004.4 1227.1L1018.2 1236.4L1022.6 1237.5L1025.0 1240.7L1024.4 1244.5L1027.6 1245.9L1027.9 1250.6L1036.1 1260.9L1040.3 1269.6L1050.4 1277.2L1052.3 1281.8L1064.0 1287.7L1064.8 1291.4L1075.7 1295.7L1077.0 1298.2L1085.8 1303.0L1085.3 1306.5L1091.3 1314.7L1100.4 1318.6L1111.4 1319.8L1114.3 1322.8L1127.2 1327.1L1143.5 1326.5L1172.1 1346.0L709.4 1346.0L747.5 1329.4L751.4 1326.1L768.8 1267.6Z",
+   "Suriname": "M1387.7 -132.4L1374.8 -130.3L1362.9 -137.3L1360.6 -136.9L1359.3 -130.4L1357.3 -127.6L1354.5 -127.7L1352.2 -122.7L1356.1 -121.9L1364.4 -111.6L1364.2 -102.8L1362.5 -101.1L1359.0 -100.0L1341.4 -105.0L1337.0 -104.8L1328.9 -109.8L1322.2 -110.5L1310.1 -130.1L1309.0 -136.6L1306.3 -136.6L1305.3 -143.1L1303.4 -143.4L1300.8 -148.7L1301.5 -150.5L1299.0 -150.4L1299.6 -153.3L1295.5 -154.4L1294.6 -157.7L1296.5 -159.7L1293.8 -161.1L1295.3 -164.2L1293.0 -168.7L1293.8 -170.3L1291.0 -170.3L1291.3 -180.4L1289.8 -183.9L1286.7 -182.3L1283.5 -183.5L1280.8 -180.9L1271.5 -183.4L1271.8 -190.4L1267.4 -195.3L1261.8 -198.3L1259.4 -206.3L1251.0 -215.8L1249.1 -225.7L1255.2 -232.5L1255.2 -238.5L1261.4 -251.5L1256.7 -259.3L1257.1 -261.1L1261.1 -266.5L1264.8 -266.3L1269.5 -270.6L1280.0 -269.8L1291.3 -271.7L1289.1 -274.1L1290.9 -279.5L1293.1 -279.6L1293.8 -277.9L1296.4 -280.2L1293.6 -284.8L1291.3 -282.4L1290.9 -286.9L1288.3 -287.4L1292.1 -292.0L1293.1 -296.4L1297.6 -300.3L1299.6 -314.4L1303.3 -321.8L1325.8 -322.6L1363.5 -313.7L1365.5 -311.4L1365.9 -306.8L1365.4 -315.7L1362.7 -317.8L1366.2 -322.2L1387.7 -322.6Z",
+   "Guyana": "M1334.2 -105.8L1329.2 -103.9L1325.7 -105.5L1316.8 -102.1L1305.8 -104.6L1300.8 -110.1L1293.6 -106.2L1289.2 -107.7L1283.3 -103.6L1276.2 -93.3L1265.6 -93.5L1256.9 -89.7L1253.5 -90.6L1251.2 -83.0L1244.7 -83.1L1242.6 -85.7L1238.7 -85.3L1235.5 -87.5L1231.7 -83.7L1231.9 -81.6L1225.1 -78.8L1226.9 -73.2L1224.8 -69.6L1215.2 -70.3L1208.9 -65.3L1204.5 -66.9L1200.8 -71.9L1185.1 -76.0L1180.8 -83.4L1176.6 -85.1L1170.5 -93.0L1162.5 -95.9L1164.3 -100.3L1158.3 -101.5L1159.2 -123.1L1150.5 -128.3L1150.3 -133.6L1145.5 -145.2L1147.0 -165.0L1154.9 -181.8L1154.9 -188.7L1152.7 -193.9L1162.2 -199.8L1163.0 -203.3L1166.9 -205.8L1167.8 -211.0L1170.7 -213.2L1167.0 -214.9L1163.4 -220.7L1164.3 -223.7L1159.4 -227.4L1159.4 -231.9L1162.1 -237.0L1155.6 -241.5L1136.7 -244.9L1136.7 -246.9L1140.6 -249.1L1143.6 -255.5L1146.2 -274.9L1141.3 -277.9L1138.3 -283.4L1135.9 -282.5L1133.9 -284.7L1127.5 -280.7L1122.8 -281.5L1121.2 -279.7L1105.6 -281.2L1070.4 -321.3L1072.3 -322.6L1298.4 -322.6L1299.0 -317.9L1296.5 -309.7L1297.7 -304.7L1292.1 -292.0L1288.3 -287.4L1290.9 -286.9L1291.3 -282.4L1293.6 -284.8L1296.2 -279.4L1293.8 -277.9L1293.1 -279.6L1290.9 -279.5L1289.1 -274.1L1290.8 -271.4L1280.0 -269.8L1269.5 -270.6L1264.8 -266.3L1260.7 -266.1L1256.7 -259.3L1261.4 -251.5L1255.2 -238.5L1255.2 -232.5L1249.1 -224.6L1251.0 -215.8L1259.4 -206.3L1261.8 -198.3L1267.4 -195.3L1271.8 -190.4L1271.2 -183.6L1280.8 -180.9L1283.5 -183.5L1286.7 -182.3L1289.8 -183.9L1291.3 -180.4L1291.0 -170.3L1293.8 -170.3L1293.0 -168.7L1295.3 -164.2L1293.8 -161.1L1296.5 -159.7L1294.6 -157.7L1295.5 -154.4L1299.6 -153.3L1299.0 -150.4L1301.5 -150.5L1300.8 -148.7L1303.4 -143.4L1305.3 -143.1L1306.3 -136.6L1309.0 -136.6L1310.1 -130.1L1322.2 -110.5L1330.9 -108.8Z",
+   "Brazil": "M1387.7 1305.9L1384.6 1294.8L1386.1 1289.7L1383.5 1285.5L1385.0 1280.9L1379.5 1267.6L1378.5 1259.2L1380.2 1246.5L1374.9 1242.5L1372.9 1232.2L1367.5 1226.2L1366.8 1227.9L1360.1 1225.5L1348.5 1225.4L1341.4 1219.9L1338.2 1213.9L1332.6 1214.8L1324.9 1223.2L1325.2 1224.7L1321.6 1221.9L1314.1 1226.5L1311.5 1223.2L1310.9 1224.7L1308.3 1223.1L1301.8 1223.3L1294.9 1220.4L1285.7 1221.8L1281.5 1219.9L1273.4 1219.7L1270.7 1215.3L1261.1 1217.8L1253.4 1213.8L1256.7 1204.0L1255.1 1200.9L1256.0 1195.3L1258.3 1191.4L1256.2 1188.7L1257.4 1184.3L1255.4 1181.0L1260.4 1170.8L1257.8 1167.6L1261.6 1161.8L1260.6 1153.9L1262.5 1149.1L1257.3 1146.3L1260.2 1142.1L1255.9 1139.9L1260.2 1136.3L1257.1 1132.8L1255.0 1135.1L1253.7 1134.1L1252.2 1123.1L1253.3 1119.2L1248.2 1116.0L1247.6 1110.0L1244.3 1109.4L1244.4 1107.4L1246.3 1106.7L1244.2 1103.9L1260.2 1093.3L1246.0 1079.1L1264.0 1040.9L1267.9 1040.1L1267.1 1033.1L1264.4 1032.4L1275.9 995.4L1281.4 993.2L1276.8 991.3L1267.2 972.2L1269.0 971.1L1267.5 966.1L1264.2 962.7L1263.4 954.6L1252.1 952.6L1231.3 938.0L1226.9 906.9L1234.3 895.1L1233.9 884.3L1227.7 887.2L1136.7 883.4L1132.1 839.6L1114.1 818.4L1130.9 817.6L1129.7 792.4L1125.5 787.6L1127.2 787.0L1124.3 777.3L1120.4 772.9L1119.9 764.0L1122.8 761.8L1124.6 756.6L1120.0 746.3L1114.5 744.5L1097.2 732.8L1090.5 731.8L1089.1 727.9L1083.7 731.0L1073.0 729.5L1064.6 732.5L1059.6 730.2L1046.8 732.1L1044.8 727.5L1032.1 716.0L1031.8 710.6L1028.7 708.8L1028.6 710.1L1015.2 709.3L1012.6 706.1L1003.5 704.0L1001.1 700.4L995.6 702.3L988.1 693.8L984.9 693.7L980.3 683.2L977.0 682.1L971.6 685.7L967.2 685.9L961.1 682.3L958.2 677.9L949.0 673.4L941.3 672.3L938.0 673.1L934.9 677.2L929.4 676.9L924.2 674.2L922.9 675.9L919.1 673.3L915.2 674.6L914.6 672.9L909.4 672.4L904.3 667.8L905.5 662.3L904.4 660.5L894.9 657.3L893.6 653.1L890.9 655.3L888.1 649.1L877.1 647.1L877.1 642.3L875.1 640.7L873.4 633.8L870.9 630.4L868.8 634.9L866.4 633.2L866.6 627.2L868.0 626.2L865.2 624.5L865.0 620.9L859.8 618.6L857.9 613.5L859.4 610.5L856.2 607.7L857.6 604.5L855.8 600.9L858.6 598.4L858.6 594.3L860.9 590.9L859.4 584.4L855.2 581.6L856.5 576.0L853.6 572.1L852.8 563.5L854.9 562.5L861.7 549.2L858.9 536.2L860.9 529.3L854.6 520.5L849.5 523.5L845.6 529.1L838.7 526.7L838.8 524.7L835.5 525.4L834.6 523.4L833.7 526.2L832.2 524.8L821.7 527.5L818.6 526.2L800.0 531.7L788.8 532.9L787.8 535.0L774.8 543.0L766.1 552.0L759.7 555.8L752.2 555.3L751.2 558.3L747.1 558.8L744.5 562.6L738.2 565.3L732.8 571.3L730.9 576.4L723.3 573.9L713.6 574.3L709.9 576.9L700.2 591.4L682.9 598.7L674.3 600.2L673.5 597.2L675.3 593.2L672.7 592.3L668.5 593.4L641.0 589.0L623.6 590.6L618.9 588.6L610.9 588.1L593.0 596.1L585.1 594.6L579.9 589.2L574.1 593.1L574.3 529.9L579.5 522.1L575.0 514.3L578.3 514.3L577.6 512.3L580.4 507.0L576.0 507.9L561.6 519.5L555.0 527.2L547.1 530.5L544.3 534.7L538.8 537.6L490.7 538.3L492.5 531.3L490.8 527.4L487.0 525.0L487.2 519.8L484.4 512.5L479.2 510.0L457.6 505.9L436.0 505.8L449.0 490.8L448.8 482.7L438.2 468.4L432.0 465.6L428.7 461.7L428.4 455.3L418.5 448.7L415.2 440.7L415.3 436.6L411.7 430.0L405.4 426.0L404.9 422.4L409.2 422.0L409.3 417.8L402.5 414.1L392.9 404.5L395.4 403.5L396.8 399.4L394.8 394.4L399.1 395.3L409.3 391.6L403.9 380.7L406.8 369.0L427.6 352.6L435.0 351.5L439.6 346.8L440.7 342.2L434.9 325.3L440.0 314.5L448.8 302.3L449.0 292.3L453.1 281.8L451.9 274.3L461.1 270.1L466.6 270.4L468.2 267.7L479.0 260.5L480.5 256.1L487.7 254.2L495.4 249.1L497.4 245.9L499.3 246.3L506.2 241.2L512.8 239.2L519.2 240.6L526.7 239.4L529.3 237.0L534.1 236.7L535.4 238.0L540.7 233.5L543.4 235.4L545.8 232.8L548.0 234.9L550.5 232.9L553.3 234.1L554.6 232.0L556.6 234.1L563.3 226.1L563.9 223.0L567.0 221.7L571.3 222.6L573.8 219.5L574.6 222.3L577.1 223.8L579.1 220.9L580.9 223.1L585.5 220.5L589.2 222.4L590.8 221.0L591.6 226.6L597.5 231.8L601.1 227.3L603.4 227.6L606.6 231.7L610.1 229.0L640.8 61.9L638.2 57.1L638.5 52.6L633.7 48.6L628.5 37.8L630.9 33.0L629.0 26.6L612.1 15.3L604.9 7.0L605.7 -33.1L619.0 -34.1L625.0 -37.5L629.0 -36.5L630.4 -38.6L636.6 -40.9L642.8 -36.0L646.0 -36.8L646.3 -34.7L654.9 -36.5L651.9 -40.7L654.1 -48.1L651.0 -50.3L651.3 -52.2L646.7 -57.3L643.2 -58.8L639.8 -56.8L636.6 -58.5L623.8 -58.4L621.3 -60.1L616.5 -58.4L616.3 -93.2L633.2 -96.7L643.3 -93.9L707.2 -94.0L700.9 -99.8L705.6 -109.7L706.4 -107.5L710.0 -105.8L714.2 -97.0L719.7 -95.0L725.5 -97.3L737.8 -111.9L746.8 -116.4L751.3 -113.8L763.3 -93.4L765.6 -84.3L765.0 -64.7L776.3 -67.2L801.4 -44.6L808.0 -41.6L812.1 -42.5L816.1 -40.8L824.7 -44.9L829.1 -49.6L836.9 -53.9L845.0 -54.4L848.2 -51.4L849.2 -47.9L845.5 -38.7L847.8 -36.4L850.2 -36.9L854.7 -41.4L855.5 -45.4L859.4 -50.4L866.1 -51.2L869.6 -62.1L875.7 -62.8L885.6 -69.8L891.4 -68.5L898.2 -73.0L901.0 -77.8L908.7 -82.5L911.1 -81.9L909.4 -76.3L911.7 -74.9L914.4 -79.2L925.6 -88.7L928.7 -105.0L932.9 -107.4L942.3 -107.6L951.2 -114.4L962.2 -117.0L964.3 -123.3L964.9 -130.4L963.6 -131.5L939.7 -132.0L928.1 -134.3L930.8 -147.3L918.7 -169.3L917.4 -185.2L920.0 -190.4L919.7 -194.6L896.1 -215.0L891.6 -224.0L887.0 -227.8L888.1 -231.8L893.1 -230.7L899.0 -222.8L911.0 -224.6L922.8 -222.4L928.6 -210.1L937.3 -213.7L948.3 -213.6L956.9 -208.6L959.1 -209.3L961.5 -214.7L965.4 -214.2L970.8 -210.3L984.5 -194.9L990.2 -192.8L995.8 -195.2L997.7 -198.2L998.2 -202.6L995.6 -211.0L996.9 -217.6L1007.9 -218.5L1009.2 -223.2L1015.0 -226.3L1029.7 -221.3L1036.1 -225.0L1045.1 -224.9L1052.1 -230.0L1062.0 -230.2L1064.7 -238.1L1075.1 -239.8L1074.7 -244.5L1082.6 -242.8L1092.9 -245.2L1097.2 -254.6L1108.8 -260.5L1112.5 -264.9L1113.2 -270.1L1109.7 -279.5L1105.6 -281.2L1121.2 -279.7L1122.8 -281.5L1127.5 -280.7L1133.9 -284.7L1135.9 -282.5L1138.3 -283.4L1140.4 -278.8L1146.3 -273.4L1143.6 -255.5L1140.6 -249.1L1136.7 -246.9L1136.7 -244.9L1155.6 -241.5L1162.1 -237.0L1159.4 -231.9L1159.4 -227.4L1164.3 -223.7L1163.4 -220.7L1167.0 -214.9L1170.7 -213.2L1167.8 -211.0L1166.9 -205.8L1163.0 -203.3L1162.2 -199.8L1152.7 -193.9L1154.9 -188.7L1154.9 -181.8L1147.0 -165.0L1145.7 -155.0L1145.3 -146.2L1150.3 -133.6L1150.0 -129.3L1159.2 -123.1L1158.3 -101.5L1164.3 -100.3L1162.5 -95.9L1170.5 -93.0L1176.6 -85.1L1180.8 -83.4L1185.1 -76.0L1200.8 -71.9L1207.0 -65.4L1211.3 -66.0L1215.2 -70.3L1224.8 -69.6L1226.9 -73.2L1225.1 -78.8L1231.9 -81.6L1231.7 -83.7L1235.5 -87.5L1249.0 -82.6L1252.1 -84.0L1253.5 -90.6L1256.9 -89.7L1265.6 -93.5L1276.2 -93.3L1283.3 -103.6L1289.2 -107.7L1293.6 -106.2L1300.8 -110.1L1305.8 -104.6L1316.8 -102.1L1325.7 -105.5L1329.2 -103.9L1334.2 -105.8L1359.0 -100.0L1362.5 -101.1L1364.2 -102.8L1364.4 -111.6L1356.1 -121.9L1352.2 -122.7L1354.5 -127.7L1357.3 -127.6L1359.3 -130.4L1360.6 -136.9L1362.9 -137.3L1374.8 -130.3L1387.7 -132.4Z",
+   "Ecuador": "M134.7 -78.6L143.5 -69.6L146.8 -69.4L148.6 -65.8L153.1 -65.6L160.4 -58.2L172.7 -51.0L183.5 -48.5L184.3 -46.2L187.3 -45.0L195.1 -46.8L198.2 -40.0L203.7 -36.8L207.7 -36.5L209.5 -24.8L211.5 -22.4L221.7 -19.5L228.4 -20.3L239.1 -14.5L247.1 -14.1L247.6 -16.5L256.2 -13.2L264.6 -15.2L264.2 -23.1L270.4 -26.3L274.5 -23.4L279.2 -22.9L280.1 -20.4L283.6 -21.1L289.1 -12.5L296.3 -6.9L306.5 -5.8L315.2 0.6L325.0 4.2L317.1 7.2L311.2 4.9L306.7 4.2L305.7 5.4L306.9 8.1L314.2 11.7L318.4 22.2L326.2 27.6L324.2 38.5L328.0 50.5L321.5 50.8L318.4 47.6L309.4 81.0L281.6 112.7L249.8 136.6L186.2 159.0L168.6 179.1L170.7 182.6L170.4 185.2L167.0 186.8L165.3 181.6L160.3 180.5L157.6 196.1L156.3 196.6L156.6 202.1L153.3 205.2L152.4 210.6L149.0 212.2L148.2 218.7L142.5 230.9L143.0 234.9L144.9 236.7L143.0 243.0L130.9 250.7L129.3 253.6L130.8 258.7L126.5 260.4L125.0 265.0L122.0 267.8L119.9 266.1L109.2 265.1L101.3 256.9L97.1 246.6L98.2 241.9L90.2 236.9L80.8 239.1L76.9 234.8L72.8 234.2L64.3 228.6L60.8 229.4L58.1 234.1L51.2 239.0L45.4 235.5L53.3 224.0L46.6 224.8L44.2 217.8L45.4 214.1L48.9 212.3L54.3 214.1L62.9 207.4L59.6 199.8L60.2 193.5L58.4 190.6L57.5 182.5L53.5 179.4L55.3 176.8L54.9 179.8L56.4 176.8L57.9 178.3L64.5 177.2L68.6 170.5L69.8 170.7L69.7 174.6L74.3 170.2L80.7 149.2L86.5 137.7L85.5 132.1L83.1 131.7L80.4 126.1L80.4 117.1L78.8 114.5L79.2 111.6L84.4 106.1L77.6 112.0L77.1 115.7L79.1 121.8L77.4 135.0L71.9 138.5L68.4 136.8L71.7 131.6L74.8 132.6L75.6 131.8L73.0 130.3L70.0 131.3L71.3 125.1L74.5 122.3L71.1 123.3L62.4 137.3L59.4 139.6L56.8 138.7L58.1 145.0L46.7 139.0L36.5 128.1L22.8 122.9L17.4 114.8L21.8 117.5L25.1 116.7L31.8 111.3L32.2 108.2L31.0 94.9L25.9 83.7L28.0 81.8L27.8 79.0L30.4 77.8L31.8 70.6L24.4 59.9L23.0 54.5L28.0 49.2L38.7 49.0L41.2 47.4L47.7 31.0L49.1 30.6L51.5 33.8L55.7 34.0L50.8 32.0L45.1 18.9L48.6 16.6L54.4 7.7L55.4 8.6L59.4 5.9L69.0 -6.4L69.2 -18.6L69.8 -20.7L71.5 -19.0L72.3 -21.2L69.5 -26.2L70.9 -31.6L69.8 -35.1L66.0 -38.9L67.7 -45.4L79.2 -48.6L90.3 -55.4L89.5 -51.0L92.5 -46.9L90.7 -50.3L91.5 -54.5L94.8 -54.4L102.1 -59.4L116.6 -60.6L122.4 -66.9L124.8 -65.6L125.9 -61.7L129.3 -68.3L130.8 -67.9L132.4 -70.8L135.5 -70.1L131.8 -72.4ZM71.0 141.5L77.0 144.4L76.6 145.5L73.0 147.5L64.8 160.7L57.5 160.5L57.7 151.0L60.5 144.8ZM-433.5 36.7L-425.1 35.0L-426.0 39.2L-431.0 43.0L-433.8 47.8L-440.5 49.8L-445.1 48.1ZM-474.7 27.9L-475.6 35.0L-483.1 40.1L-488.0 39.4L-494.2 35.0L-493.3 29.0L-489.7 26.0L-479.1 24.4L-477.9 26.8ZM-540.7 23.0L-545.9 24.8L-551.2 22.9L-554.5 13.7L-543.1 12.3L-540.1 15.0ZM-494.6 14.2L-497.4 18.3L-508.9 16.7L-511.9 13.0L-509.4 7.2L-506.7 6.4L-498.9 9.2ZM-508.0 37.9L-511.1 47.6L-514.8 50.5L-518.3 50.2L-527.2 53.7L-542.0 52.0L-542.6 49.0L-545.6 46.5L-543.7 41.8L-535.3 35.1L-527.1 34.9L-523.3 29.7L-529.9 24.5L-531.5 18.6L-538.8 13.6L-541.4 -0.0L-544.2 -1.0L-548.9 1.2L-551.0 -0.8L-545.7 -5.1L-545.3 -7.3L-536.0 -9.0L-533.9 -3.3L-529.9 -1.0L-528.0 10.7L-525.3 14.5L-516.3 21.1L-515.9 26.4L-518.1 29.5L-516.9 28.7L-516.3 31.0L-512.9 32.0Z",
+   "Colombia": "M143.5 -69.6L133.3 -81.6L132.9 -85.2L130.9 -84.5L124.3 -89.5L133.7 -99.4L138.4 -99.8L148.5 -97.2L149.9 -104.4L147.4 -103.4L146.5 -110.4L143.4 -108.0L141.4 -119.1L148.3 -132.2L149.1 -133.1L149.1 -129.4L151.0 -135.6L160.6 -143.7L165.5 -138.0L164.7 -143.0L165.9 -144.6L168.0 -137.8L172.0 -135.4L174.6 -136.7L174.0 -143.9L181.8 -145.2L185.2 -143.0L184.3 -140.1L192.0 -140.7L189.2 -150.0L193.5 -151.2L190.6 -151.6L191.8 -152.8L195.9 -151.5L194.0 -154.1L197.0 -155.5L198.4 -154.4L198.7 -155.7L197.5 -156.0L194.8 -155.2L194.7 -158.3L198.3 -157.2L199.6 -159.0L198.8 -162.4L194.1 -161.7L203.9 -173.2L207.1 -174.9L203.7 -175.9L207.9 -178.9L208.3 -181.8L212.4 -183.5L215.7 -179.9L213.1 -184.3L213.9 -185.8L214.9 -184.8L214.9 -190.2L218.6 -188.0L216.8 -190.2L218.1 -191.3L215.6 -192.1L217.9 -192.0L217.5 -193.9L221.6 -193.9L222.7 -198.3L226.5 -199.1L223.7 -199.1L226.0 -201.2L222.9 -200.5L222.0 -202.6L226.1 -202.1L223.4 -203.4L226.0 -204.5L224.8 -206.4L226.4 -205.6L226.7 -208.5L231.1 -211.9L226.0 -212.7L226.2 -210.3L219.2 -207.9L216.1 -211.5L216.7 -214.8L221.6 -215.2L219.7 -215.2L222.7 -220.1L218.6 -222.3L218.6 -220.1L215.7 -219.3L214.2 -212.7L209.5 -218.0L210.9 -218.9L209.9 -226.2L214.1 -228.5L216.8 -227.4L220.1 -230.7L214.8 -230.9L212.0 -235.1L216.0 -241.8L214.9 -241.8L215.7 -253.2L216.8 -251.7L217.2 -253.2L215.3 -257.0L219.0 -254.3L214.1 -262.4L212.8 -278.3L214.2 -283.5L212.4 -290.5L210.9 -291.1L212.4 -292.0L208.0 -297.3L202.8 -297.4L206.5 -302.4L211.1 -304.2L214.9 -303.5L219.2 -308.6L219.6 -312.7L215.0 -322.6L746.4 -322.6L736.0 -312.6L734.8 -305.7L736.6 -300.1L734.9 -296.3L724.8 -288.6L725.2 -276.8L727.0 -273.7L722.6 -245.1L727.0 -239.5L727.4 -225.8L730.9 -220.5L735.7 -203.6L742.8 -201.3L747.9 -189.8L753.2 -185.6L753.0 -183.3L748.4 -177.0L724.6 -156.5L723.7 -151.4L729.3 -154.2L732.5 -152.3L736.0 -152.6L738.7 -146.1L742.7 -145.2L752.1 -134.4L759.4 -130.1L760.3 -127.0L757.9 -123.2L760.1 -117.2L763.4 -114.5L762.5 -108.4L770.6 -91.0L773.2 -78.0L775.8 -74.0L774.9 -70.8L776.3 -67.2L765.0 -64.7L765.6 -84.3L763.3 -93.4L751.3 -113.8L746.8 -116.4L737.8 -111.9L725.5 -97.3L719.7 -95.0L714.2 -97.0L710.0 -105.8L706.4 -107.5L705.6 -109.7L700.9 -99.8L707.2 -94.0L643.3 -93.9L633.2 -96.7L616.3 -93.2L616.5 -58.4L621.3 -60.1L623.8 -58.4L636.6 -58.5L639.8 -56.8L643.2 -58.8L646.7 -57.3L651.3 -52.2L651.0 -50.3L654.1 -48.1L651.9 -40.7L654.9 -36.5L646.3 -34.7L646.0 -36.8L642.8 -36.0L636.6 -40.9L630.4 -38.6L629.0 -36.5L625.0 -37.5L619.0 -34.1L605.7 -33.1L604.9 7.0L612.1 15.3L629.0 26.6L630.9 33.0L628.5 37.8L633.7 48.6L638.5 52.6L638.2 57.1L640.8 61.9L610.4 226.0L606.9 220.4L598.5 214.9L596.9 209.3L591.9 204.1L588.3 203.6L582.2 206.8L569.2 201.6L605.8 144.2L602.9 139.4L600.5 141.8L598.7 139.1L595.9 139.4L593.9 135.2L589.0 135.8L589.4 132.0L584.7 132.6L577.5 127.6L576.4 129.8L573.8 130.0L570.6 123.4L566.3 122.3L560.0 117.2L553.7 116.4L553.3 120.0L548.4 119.4L543.7 124.0L538.0 123.8L532.3 126.0L532.8 123.4L530.4 119.5L528.1 122.7L526.0 117.8L518.5 114.9L515.6 116.0L514.8 112.9L510.0 115.5L504.0 123.2L497.9 123.0L491.7 127.9L487.7 127.1L486.0 129.1L480.9 130.0L466.6 123.8L463.0 128.5L461.8 125.6L460.3 127.4L458.0 126.1L451.0 128.7L448.2 124.0L444.5 121.9L443.0 124.4L439.0 121.6L436.9 117.3L441.6 109.8L438.5 103.6L437.2 94.5L433.7 92.0L433.2 93.6L428.7 94.6L423.9 92.9L419.0 88.3L421.5 82.9L420.8 77.8L416.7 74.5L417.3 72.1L413.4 65.8L407.0 62.0L404.5 64.1L401.5 63.4L398.2 58.2L394.9 57.9L394.8 55.7L391.9 56.4L389.7 51.6L387.4 53.2L379.5 50.6L375.4 44.5L378.3 43.3L377.6 40.6L373.2 37.2L374.3 34.7L371.4 27.6L363.7 22.0L359.4 16.7L357.0 17.4L351.4 15.2L353.3 13.4L349.6 7.6L347.0 10.4L343.8 9.7L332.6 0.8L328.3 0.2L325.0 4.2L315.2 0.6L306.5 -5.8L297.8 -6.1L289.1 -12.5L283.6 -21.1L280.1 -20.4L279.2 -22.9L274.5 -23.4L270.4 -26.3L264.2 -23.1L264.6 -15.2L256.2 -13.2L247.6 -16.5L247.1 -14.1L239.1 -14.5L228.4 -20.3L221.7 -19.5L211.5 -22.4L209.5 -24.8L207.7 -36.5L203.7 -36.8L198.2 -40.0L195.1 -46.8L187.3 -45.0L184.3 -46.2L183.5 -48.5L172.7 -51.0L160.4 -58.2L153.1 -65.6L148.6 -65.8L146.8 -69.4Z",
+   "Paraguay": "M1003.1 1223.0L1023.2 1155.6L1023.6 1126.1L1041.0 1100.4L1051.2 1074.3L1145.0 1054.5L1195.3 1054.1L1243.9 1084.9L1244.2 1104.8L1246.3 1106.7L1244.0 1108.4L1247.6 1110.0L1248.2 1116.0L1253.3 1119.2L1252.2 1123.1L1253.7 1134.1L1255.0 1135.1L1257.1 1132.8L1260.3 1136.8L1255.9 1139.9L1260.2 1142.1L1257.3 1146.3L1262.5 1149.1L1260.6 1153.9L1261.6 1161.8L1257.8 1167.6L1260.4 1170.8L1255.4 1181.0L1257.4 1184.3L1256.2 1188.7L1258.3 1191.4L1256.0 1195.3L1255.1 1200.9L1256.7 1204.0L1253.3 1212.3L1255.9 1216.3L1261.1 1217.8L1270.7 1215.3L1273.4 1219.7L1287.5 1222.0L1294.9 1220.4L1301.8 1223.3L1308.3 1223.1L1310.9 1224.7L1311.5 1223.2L1314.1 1226.5L1321.6 1221.9L1325.2 1224.7L1324.9 1223.2L1332.6 1214.8L1338.2 1213.9L1341.4 1219.9L1348.5 1225.4L1360.1 1225.5L1366.8 1227.9L1367.5 1226.2L1372.9 1232.2L1374.9 1242.5L1380.2 1246.5L1380.5 1251.6L1378.3 1257.0L1379.5 1267.6L1383.8 1276.6L1385.0 1281.9L1383.5 1285.5L1386.1 1289.7L1384.6 1294.8L1385.2 1302.8L1387.7 1305.9L1387.7 1346.0L1172.1 1346.0L1143.5 1326.5L1127.2 1327.1L1114.3 1322.8L1111.4 1319.8L1100.4 1318.6L1091.3 1314.7L1085.3 1306.5L1085.8 1303.0L1077.0 1298.2L1075.7 1295.7L1064.8 1291.4L1064.0 1287.7L1052.3 1281.8L1050.4 1277.2L1040.3 1269.6L1036.1 1260.9L1027.9 1250.6L1027.6 1245.9L1024.4 1244.5L1025.0 1240.7L1022.6 1237.5L1018.2 1236.4L1004.4 1227.1L1004.7 1224.2Z",
+   "Venezuela": "M1070.9 -321.9L1071.3 -319.1L1101.5 -285.7L1109.7 -279.5L1113.2 -270.1L1112.5 -264.9L1106.8 -258.7L1097.2 -254.6L1092.9 -245.2L1082.6 -242.8L1074.7 -244.5L1075.9 -240.6L1064.7 -238.1L1063.4 -231.8L1061.2 -229.8L1052.1 -230.0L1045.1 -224.9L1036.1 -225.0L1029.7 -221.3L1015.0 -226.3L1009.2 -223.2L1007.9 -218.5L998.0 -218.3L995.6 -211.0L998.3 -200.3L995.2 -194.8L990.2 -192.8L985.6 -194.0L965.4 -214.2L961.5 -214.7L959.1 -209.3L956.9 -208.6L948.3 -213.6L937.3 -213.7L928.6 -210.1L922.8 -222.4L911.0 -224.6L899.0 -222.8L893.1 -230.7L890.6 -231.9L887.4 -231.1L887.6 -226.6L891.6 -224.0L896.1 -215.0L919.7 -194.6L920.0 -190.4L917.4 -185.2L918.7 -169.3L930.8 -147.3L928.1 -134.3L939.7 -132.0L964.7 -131.1L962.2 -117.0L951.2 -114.4L942.3 -107.6L930.9 -106.7L927.7 -103.2L925.6 -88.7L914.4 -79.2L911.7 -74.9L909.4 -76.3L911.1 -81.9L908.7 -82.5L901.0 -77.8L898.2 -73.0L891.4 -68.5L885.6 -69.8L875.7 -62.8L869.6 -62.1L866.1 -51.2L859.4 -50.4L852.7 -38.6L849.1 -36.5L845.5 -38.7L849.2 -47.9L848.2 -51.4L845.0 -54.4L836.9 -53.9L829.1 -49.6L824.7 -44.9L816.1 -40.8L812.1 -42.5L808.0 -41.6L801.4 -44.6L776.3 -67.2L774.9 -70.8L775.8 -74.0L773.2 -78.0L770.6 -91.0L762.5 -108.4L763.4 -114.5L760.1 -117.2L757.9 -123.2L760.3 -127.0L759.4 -130.1L752.1 -134.4L742.7 -145.2L738.7 -146.1L736.0 -152.6L732.5 -152.3L729.3 -154.2L723.7 -151.4L724.6 -156.5L748.4 -177.0L753.0 -183.3L753.2 -185.6L747.9 -189.8L742.8 -201.3L735.7 -203.6L730.9 -220.5L727.4 -225.8L727.0 -239.5L722.6 -245.1L727.0 -273.7L725.2 -276.8L724.8 -288.6L734.9 -296.3L736.6 -300.1L734.8 -305.7L735.2 -310.4L743.6 -321.2L746.4 -322.6L1072.3 -322.6Z"
+  },
+  "breite": 679,
+  "hoehe": 1000,
+  "orte": {
+   "Lima": [
+    230.7,
+    650.1
+   ],
+   "Pucallpa": [
+    364.3,
+    449.9
+   ],
+   "Panguana": [
+    343.4,
+    516.7
+   ]
+  }
+ },
  "media": {
-  "senat91": {
-   "motiv": "Kreml, Senatspalast mit Flagge der UdSSR",
-   "datum": "Sommer 1991",
-   "urheber": "fdecomite",
-   "lizenz": "CC BY 2.0",
-   "h": 1466,
+  "electra": {
+   "motiv": "Lockheed Electra, baugleicher Typ (Ecuatoriana)",
+   "datum": "07.02.1971",
+   "urheber": "RuthAS",
+   "lizenz": "CC BY 3.0",
+   "h": 1290,
+   "w": 1920
+  },
+  "juliane19": {
+   "motiv": "Juliane Diller, geb. Koepcke",
+   "datum": "03.04.2019",
+   "urheber": "Cancillería del Perú",
+   "lizenz": "CC BY-SA 2.0",
+   "h": 1467,
    "w": 2200
   },
-  "akte": {
-   "motiv": "Akte über das Einholen der Flagge der UdSSR",
-   "datum": "25.12.1991",
-   "urheber": "Kommandantur des Moskauer Kremls (amtliches Dokument)",
-   "lizenz": "Public domain",
-   "h": 2994,
-   "w": 2000
+  "panguana71": {
+   "motiv": "Forschungsstation Panguana, Peru",
+   "datum": "1971",
+   "urheber": "Maria oder Hans-Wilhelm Koepcke",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1165,
+   "w": 1700
   },
-  "lenin22": {
-   "motiv": "Lenin und Rykow",
-   "datum": "1922",
+  "tuer": {
+   "motiv": "Tür von Flug 508, später in einer Hütte verbaut",
+   "datum": "2004",
+   "urheber": "Klaus Schönitzer",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1437,
+   "w": 1920
+  },
+  "gewitter": {
+   "motiv": "Gewitter (Symbolbild)",
+   "datum": "2015",
+   "urheber": "Thalia Traianou",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 1024,
+   "w": 1920
+  },
+  "blitz": {
+   "motiv": "Blitze (Symbolbild)",
+   "datum": "2015",
+   "urheber": "Duncan Maloney",
+   "lizenz": "CC0",
+   "h": 1075,
+   "w": 1920
+  },
+  "noaa": {
+   "motiv": "Gewitterwolke (Symbolbild)",
+   "datum": "o. J.",
+   "urheber": "NOAA",
+   "lizenz": "Public domain",
+   "h": 1021,
+   "w": 1600
+  },
+  "fluss_iss": {
+   "motiv": "Flusslauf in Peru, von der ISS",
+   "datum": "11.04.2015",
+   "urheber": "NASA",
+   "lizenz": "Public domain",
+   "h": 1278,
+   "w": 1920
+  },
+  "maeander": {
+   "motiv": "Río Ucayali, Peru, von der ISS",
+   "datum": "09.10.2015",
+   "urheber": "NASA, Kjell Lindgren",
+   "lizenz": "Public domain",
+   "h": 1198,
+   "w": 1800
+  },
+  "ucayali_luft": {
+   "motiv": "Flussschleifen in Ucayali, Peru",
+   "datum": "28.11.2023",
+   "urheber": "Ovruni",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 1440,
+   "w": 1920
+  },
+  "dschungel": {
+   "motiv": "Regenwald bei Panguana",
+   "datum": "2004",
+   "urheber": "Klaus Schönitzer",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1437,
+   "w": 1920
+  },
+  "dschungel2": {
+   "motiv": "Regenwald bei Panguana",
+   "datum": "2004",
+   "urheber": "Klaus Schönitzer",
+   "lizenz": "CC BY-SA 3.0",
+   "h": 1539,
+   "w": 1920
+  },
+  "lima_platz": {
+   "motiv": "Lima, Plaza de Armas",
+   "datum": "1971",
    "urheber": "unbekannt",
    "lizenz": "Public domain",
-   "h": 2034,
-   "w": 1500
+   "h": 916,
+   "w": 1700
   },
-  "kongress89": {
-   "motiv": "Gorbatschow, 1. Kongress der Volksdeputierten",
-   "datum": "1989",
-   "urheber": "Sergey Subbotin / RIA Novosti",
-   "lizenz": "CC BY-SA 3.0",
-   "h": 1460,
-   "w": 2200
-  },
-  "balt_molet": {
-   "motiv": "Baltischer Weg, Region Molėtai, Litauen",
-   "datum": "23.08.1989",
-   "urheber": "Saulius Gruodis / Litauisches Zentrales Staatsarchiv",
-   "lizenz": "CC BY 4.0",
-   "h": 1785,
-   "w": 2700
-  },
-  "panzer_wh": {
-   "motiv": "Panzer am Weißen Haus, Moskau",
-   "datum": "20.08.1991",
-   "urheber": "Ole Husby",
-   "lizenz": "CC BY-SA 2.0",
-   "h": 1495,
-   "w": 2200
-  },
-  "panzer104": {
-   "motiv": "Panzer in Moskau",
-   "datum": "19.08.1991",
-   "urheber": "Ivan Simochkin",
-   "lizenz": "CC BY-SA 3.0",
-   "h": 1475,
-   "w": 2200
-  },
-  "jelzin_fahne": {
-   "motiv": "Jelzin nach dem Putsch, Moskau",
-   "datum": "22.08.1991",
-   "urheber": "ITAR-TASS",
-   "lizenz": "CC BY 4.0",
-   "h": 1238,
-   "w": 2200
-  },
-  "viskuli_sign": {
-   "motiv": "Unterzeichnung in Wiskuli, Belarus",
-   "datum": "08.12.1991",
-   "urheber": "U. Ivanov / RIA Novosti",
-   "lizenz": "CC BY-SA 3.0",
-   "h": 1906,
-   "w": 2900
-  },
-  "alma_egemen": {
-   "motiv": "Alma-Ata",
-   "datum": "21.12.1991",
-   "urheber": "EgemenMedia",
+  "boot80": {
+   "motiv": "Motorboot am Amazonas, Peru",
+   "datum": "Dezember 1980",
+   "urheber": "LBM1948",
    "lizenz": "CC BY-SA 4.0",
-   "h": 1421,
-   "w": 2400
+   "h": 1063,
+   "w": 1600
   },
-  "alma_heads": {
-   "motiv": "Krawtschuk, Nasarbajew, Jelzin, Schuschkewitsch in Alma-Ata",
-   "datum": "21.12.1991",
-   "urheber": "Dmitryi Donskoy / RIA Novosti",
-   "lizenz": "CC BY-SA 3.0",
-   "h": 1342,
-   "w": 2200
-  },
-  "gorbi91": {
-   "motiv": "Michail Gorbatschow",
-   "datum": "24.10.1991",
-   "urheber": "Leo Medvedev",
+  "huette80": {
+   "motiv": "Hütte im peruanischen Amazonasgebiet (Symbolbild)",
+   "datum": "Dezember 1980",
+   "urheber": "LBM1948",
    "lizenz": "CC BY-SA 4.0",
-   "h": 2170,
-   "w": 1500
-  },
-  "rat_sitzung": {
-   "motiv": "Oberster Sowjet der UdSSR, letzte Sitzungstage",
-   "datum": "24.12.1991",
-   "urheber": "Alexander Makarov / RIA Novosti",
-   "lizenz": "CC BY-SA 3.0",
-   "h": 1502,
+   "h": 940,
    "w": 2200
   },
-  "wappen": {
-   "motiv": "Staatswappen der UdSSR, Moskau",
-   "datum": "1991",
-   "urheber": "fdecomite",
-   "lizenz": "CC BY 2.0",
-   "h": 2114,
-   "w": 1900
-  },
-  "lenin_wache": {
-   "motiv": "Lenin-Mausoleum, Moskau",
-   "datum": "1991",
-   "urheber": "fdecomite",
-   "lizenz": "CC BY 2.0",
-   "h": 1468,
-   "w": 2200
-  },
-  "panzer_blume": {
-   "motiv": "Soldaten in Moskau",
-   "datum": "20.08.1991",
-   "urheber": "Ole Husby",
-   "lizenz": "CC BY-SA 2.0",
-   "h": 1504,
-   "w": 2200
-  },
-  "gum92": {
-   "motiv": "Kantine im GUM, Moskau",
-   "datum": "1992",
-   "urheber": "Much Ramblings",
-   "lizenz": "CC BY 2.0",
-   "h": 1439,
-   "w": 2200
-  },
-  "banner92": {
-   "motiv": "Straßenhandel, Arbat, Moskau",
-   "datum": "Dezember 1992",
-   "urheber": "Much Ramblings",
-   "lizenz": "CC BY 2.0",
-   "h": 1478,
-   "w": 2200
-  },
-  "vilnius_soldaten": {
-   "motiv": "Pressehaus Vilnius",
-   "datum": "Januar 1991",
-   "urheber": "Paulius Lileikis / Litauisches Zentrales Staatsarchiv",
-   "lizenz": "CC BY 4.0",
-   "h": 1432,
-   "w": 2200
-  },
-  "senat91b": {
-   "motiv": "Kreml, Senatspalast mit Flagge der UdSSR",
-   "datum": "Sommer 1991",
-   "urheber": "fdecomite",
-   "lizenz": "CC BY 2.0",
-   "h": 1466,
-   "w": 2200
-  },
-  "mcdonalds": {
-   "motiv": "Warteschlange vor McDonald's, Moskau",
-   "datum": "1991",
-   "urheber": "fdecomite",
-   "lizenz": "CC BY 2.0",
-   "h": 1468,
-   "w": 2200
-  },
-  "btr": {
-   "motiv": "Soldaten am Roten Platz, Moskau",
-   "datum": "20.08.1991",
-   "urheber": "Tove Knutsen",
-   "lizenz": "CC BY-SA 2.0",
-   "h": 1490,
-   "w": 2200
-  },
-  "jelzins_panzer": {
-   "motiv": "Panzer vor dem Weißen Haus, Moskau",
-   "datum": "20.08.1991",
-   "urheber": "Ole Husby",
-   "lizenz": "CC BY-SA 2.0",
-   "h": 1588,
-   "w": 2200
-  },
-  "barrikade": {
-   "motiv": "Barrikade am Weißen Haus, Moskau",
-   "datum": "22.08.1991",
-   "urheber": "Ivan Petrovich Vtorov",
+  "steg80": {
+   "motiv": "Anlegestelle im peruanischen Amazonasgebiet",
+   "datum": "Dezember 1980",
+   "urheber": "LBM1948",
    "lizenz": "CC BY-SA 4.0",
-   "h": 1435,
+   "h": 880,
    "w": 2200
   },
-  "viskuli_drei": {
-   "motiv": "Krawtschuk, Schuschkewitsch und Jelzin in Wiskuli",
-   "datum": "08.12.1991",
-   "urheber": "Yuriy Ivanov / RIA Novosti",
+  "ufer": {
+   "motiv": "Fluss bei Panguana",
+   "datum": "2004",
+   "urheber": "Klaus Schönitzer",
    "lizenz": "CC BY-SA 3.0",
-   "h": 1404,
-   "w": 2200
+   "h": 1437,
+   "w": 1920
   },
-  "balt_autobahn": {
-   "motiv": "Baltischer Weg bei Vilnius",
-   "datum": "23.08.1989",
-   "urheber": "Vladas Ščiavinskas / Litauisches Zentrales Staatsarchiv",
-   "lizenz": "CC BY 4.0",
-   "h": 3337,
-   "w": 2200
-  },
-  "dep91": {
-   "motiv": "Abgeordnete des Obersten Sowjets der UdSSR",
-   "datum": "12.12.1991",
-   "urheber": "Yuryi Abramochkin / RIA Novosti",
+  "bach": {
+   "motiv": "Río Llullapichis bei Panguana",
+   "datum": "2004",
+   "urheber": "Klaus Schönitzer",
    "lizenz": "CC BY-SA 3.0",
-   "h": 1531,
-   "w": 2200
+   "h": 1436,
+   "w": 1920
   },
-  "alma_table": {
-   "motiv": "Unterzeichnung in Alma-Ata",
-   "datum": "Dezember 1991",
-   "urheber": "Yuriy Kuydin / RIA Novosti",
+  "lupuna": {
+   "motiv": "Lupuna-Baum bei Panguana",
+   "datum": "2004",
+   "urheber": "Klaus Schönitzer",
    "lizenz": "CC BY-SA 3.0",
-   "h": 1462,
-   "w": 2200
+   "h": 1437,
+   "w": 1920
+  },
+  "nacht": {
+   "motiv": "Panguana bei Nacht",
+   "datum": "2012",
+   "urheber": "Armino87",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 1533,
+   "w": 1920
+  },
+  "pachitea": {
+   "motiv": "Río Pachitea, Peru",
+   "datum": "2014",
+   "urheber": "Arkanaperu",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 1440,
+   "w": 1920
   }
  }
 }

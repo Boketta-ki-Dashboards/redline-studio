@@ -8,7 +8,9 @@
     "studio": "remotion studio src/index.jsx",
     "postinstall": "node scripts/restore-audio.mjs",
     "audio": "node scripts/restore-audio.mjs",
-    "folge": "python3 scripts/narration.py episodes/001-letzter-tag && node scripts/build-episode.mjs episodes/001-letzter-tag && remotion render src/index.jsx Doku out/001-letzter-tag.mp4 --concurrency=4 --crf=17 --color-space=bt709 --audio-bitrate=320k",
+    "folge": "node scripts/folge.mjs",
+    "pruefung": "node scripts/folge.mjs --nur=pruefung",
+    "caption": "node scripts/caption.mjs",
     "bilder": "node scripts/stills.mjs src/index.jsx out/bilder",
     "cover": "node scripts/cover.mjs"
   },

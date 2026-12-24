@@ -1,5 +1,6 @@
 import React,{createContext,useContext} from 'react';
-import font from './advance.json';
+import {satz} from './satz.mjs';
+export {satz};
 import {continueRender,delayRender,interpolate,random,staticFile,useCurrentFrame} from 'remotion';
 import '@fontsource/sofia-sans-extra-condensed/900.css';
 import '@fontsource/sofia-sans-extra-condensed/700.css';
@@ -32,11 +33,6 @@ export function place(w,h,[cx,cy,z]){
  return {width:W,height:H,transform:`translate3d(${k(960-cx*W,1920-W)}px,${k(540-cy*H,1080-H)}px,0)`,position:'absolute',left:0,top:0,maxWidth:'none',transformOrigin:'0 0'};
 }
 export const mixCam=(a,b,p)=>a.map((v,i)=>i===2?v*Math.pow(b[2]/v,p):v+(b[i]-v)*p);
-const breite=t=>[...t].reduce((n,c)=>n+(font.adv[c]??.45)-.012,0),UML=/[ÄÖÜ]/;
-export function satz({lines,size=9999,w=1640,h=880}){
- const pitch=lines.map((l,i)=>i?(UML.test(l)?.91:.8):font.cap+(UML.test(l)?.14:0)),H=pitch.reduce((a,b)=>a+b,0),q=Math.min(size,w/Math.max(...lines.map(breite)),h/H);
- return {q,H:H*q,base:pitch.map((_,i)=>pitch.slice(0,i+1).reduce((a,b)=>a+b,0)*q)};
-}
 // Schlagzeile. pos: o = oben, m = Mitte, u = unten. Groesse passt sich an w und h an, size ist nur die Obergrenze.
 export function Big({lines,size,w,h,x=80,y,pos='o',align='left',color='rot',puls='titel',ab=0,style}){
  const f=useCurrentFrame(),{e}=usePuls(),{q,H,base}=satz({lines,size,w,h}),c=align==='center',top=y??(pos==='u'?1080-92-H:pos==='m'?(1080-H)/2:74);

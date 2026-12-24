@@ -4,7 +4,13 @@ Eigenständiges Remotion-Projekt für 1920 × 1080 bei 60 fps. 145 BPM, erster S
 
 ## Dokumentationsfolge
 
-Die Pilotfolge „Der letzte Tag der Sowjetunion“ liegt in episodes/001-letzter-tag. `pip install numpy`, dann `npm run folge`. Das Ergebnis liegt unter out/001-letzter-tag.mp4. Bearbeitet wird scenes.json, die Marken erklärt CLAUDE.md. Quellen, Mediennachweise und Uploadtext liegen im selben Ordner. Der Workflow Redline rendert ohne weitere Eingaben diese Folge.
+Jede Folge liegt in episodes/<nummer>-<kurzname>. Einmal `pip install numpy`, dann:
+
+```bash
+npm run folge -- 2
+```
+
+Das baut Ton, Film, Titelbild und Beschreibung, prüft die fertige Datei und legt alles für den Upload in out/redline-002-juliane-koepcke ab. Ohne Nummer wird die neueste Folge genommen. Einzelne Schritte gehen mit `npm run folge -- 2 --nur=cover,paket`. Bearbeitet wird scenes.json, die Marken erklärt CLAUDE.md. Wie eine Folge erzählt wird, steht in docs/WATCHTIME.md.
 
 ## Mac
 
@@ -41,4 +47,4 @@ step gibt die Anzahl Beats pro Motiv vor, hold die Anzahl pro Text. Bei 72 Beats
 
 ## Actions
 
-Nur zur Veröffentlichung bestimmte Dateien im Ordner episode committen. Actions → Redline → Run workflow. Optional bei einer Rede captions aktivieren. Das MP4 steht nach erfolgreichem Lauf als Artefakt redline bereit. Ein leeres episode rendert die stumme Demo. Für öffentliche Repos alle Eingaben, Logs und Ergebnisse als öffentlich behandeln. Die Tonspur kann separat beim Upload ergänzt werden. Keine weiteren privaten Medien oder Zugangsdaten ins Repo übernehmen.
+Nur zur Veröffentlichung bestimmte Dateien im Ordner episode committen. Actions → Redline → Run workflow. Für eine Dokumentationsfolge die Nummer eintragen, zum Beispiel 2. Das Artefakt redline-<folge> enthält alles für den Upload, kontrolle-<folge> die Prüfung. Optional bei einer Rede captions aktivieren, das MP4 liegt dann im Artefakt redline. Ein leeres episode rendert die stumme Demo. Für öffentliche Repos alle Eingaben, Logs und Ergebnisse als öffentlich behandeln. Die Tonspur kann separat beim Upload ergänzt werden. Keine weiteren privaten Medien oder Zugangsdaten ins Repo übernehmen.

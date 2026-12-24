@@ -6,6 +6,7 @@ import {at,beatAt} from './grid.mjs';
 import data from './cut.json';
 import {Doku,frames as dokuFrames} from './doc/Doku.jsx';
 import {Cover} from './doc/Cover.jsx';
+import {CoverKontrolle} from './doc/CoverKontrolle.jsx';
 const red='#f31331', ink='#10080b', paper='#ffe7c8';
 const range=n=>Array.from({length:n},(_,i)=>i);
 const fill={position:'absolute',inset:0};
@@ -54,4 +55,4 @@ function Film(){
  <div style={{position:'absolute',bottom:0,height:10,background:paper,width:100*f/at(beats)+'%'}}/>
  </AbsoluteFill>
 }
-registerRoot(()=> <><Composition id="Doku" component={Doku} width={1920} height={1080} fps={60} durationInFrames={dokuFrames}/><Still id="Cover" component={Cover} width={1080} height={1920} defaultProps={{nr:1,titel:["TITEL"],bild:"grain.png",figur:{x:100,y:155,w:760,band:773,hw:1.4},nachweis:""}}/><Composition id="Redline" component={Film} width={1920} height={1080} fps={60} durationInFrames={data.frames||at(data.beats||32)}/></>);
+registerRoot(()=> <><Composition id="Doku" component={Doku} width={1920} height={1080} fps={60} durationInFrames={dokuFrames}/><Still id="Cover" component={Cover} width={1080} height={1920} defaultProps={{nr:1,titel:["TITEL"],bild:"grain.png",figur:{x:100,y:155,w:760,hw:1.4},nachweis:""}}/><Still id="CoverKontrolle" component={CoverKontrolle} width={2160} height={1200} defaultProps={{bild:"grain.png",name:""}}/><Composition id="Redline" component={Film} width={1920} height={1080} fps={60} durationInFrames={data.frames||at(data.beats||32)}/></>);

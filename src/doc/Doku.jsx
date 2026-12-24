@@ -4,13 +4,18 @@ import ep from './current.json';
 import {cue,resolve} from './timeline.mjs';
 import {Finish,Glitch,Takt} from './look.jsx';
 import * as T from './scenes.jsx';
-const types={photo:T.Photo,doc:T.Doc,dates:T.Dates,card:T.Card,list:T.List,map:T.MapScene,quote:T.Quote,cloth:T.ClothClose,portrait:T.Portrait,flag:T.Flag,split:T.Split,montage:T.Montage,end:T.End};
+import * as G from './grafik.jsx';
+import {BrandOutro} from './BrandOutro.jsx';
+const types={photo:T.Photo,doc:T.Doc,dates:T.Dates,card:T.Card,list:T.List,map:T.MapScene,quote:T.Quote,cloth:T.ClothClose,portrait:T.Portrait,flag:T.Flag,split:T.Split,montage:T.Montage,end:T.End,route:G.Route,fall:G.Fall,bruch:G.Bruch,lauf:G.Lauf,tage:G.Tage,wochen:G.Wochen,punkte:G.Punkte,drei:G.Drei};
 const scenes=resolve(ep);
 for(const s of scenes) if(s.shots) s.shots.forEach((q,i)=>{q.f=i?Math.round(cue(q[1],ep)*ep.beatmap.fps)-s.from:0;});
-export const frames=ep.beatmap.durationInFrames;
+// Informationsteil und Outro sind getrennt gemessen. Ohne outroBeats (Folge 1) endet der Film mit der letzten Szene.
+const info=ep.beatmap.durationInFrames;
+export const frames=ep.beatmap.totalFrames??info;
 export function Doku(){
  return <AbsoluteFill style={{background:'#0c0405',overflow:'hidden'}}>
  {ep.audio!==false&&<Audio src={staticFile(`${ep.name}/mix.wav`)}/>}
  {scenes.map(s=>{const S=types[s.type];return <Sequence key={s.id} name={s.id} from={s.from} durationInFrames={s.frames}><Takt.Provider value={{from:s.from,frames:ep.beatmap.frames,masse:s.type==='end'?.3:1}}><Glitch on={s.glitch} ruhig={s.ruhig||s.type==='end'} id={s.id} frames={s.frames}><S s={s} ep={ep}/></Glitch></Takt.Provider><Finish paper={s.paper||s.type==='list'}/></Sequence>;})}
+ {frames>info&&<Sequence name="Markenoutro" from={info} durationInFrames={frames-info}><Takt.Provider value={{from:info,frames:ep.beatmap.frames,masse:1}}><BrandOutro frames={frames-info}/></Takt.Provider><Finish/></Sequence>}
  </AbsoluteFill>;
 }

@@ -6,13 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       format:
-        description: Dokumentation rendert die Pilotfolge, Rede oder Mix den Ordner episode
+        description: Dokumentation rendert eine Folge, Rede oder Mix den Ordner episode
         type: choice
         options: [Dokumentation, Rede oder Mix]
         default: Dokumentation
       folge:
-        description: Ordner unter episodes (nur Dokumentation)
-        default: 001-letzter-tag
+        description: Folgennummer oder Ordner, z. B. 2 (leer = neueste Folge, nur Dokumentation)
+        default: ""
       captions:
         description: Rede automatisch transkribieren
         type: boolean
@@ -33,21 +33,41 @@ jobs:
           cache: npm
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: npm ci && npm test
+      - id: folge
+        if: inputs.format != 'Rede oder Mix'
+        env:
+          FOLGE: ${{ inputs.folge }}
+        run: echo "name=$(basename "$(node scripts/folgen.mjs "$FOLGE")")" >> "$GITHUB_OUTPUT"
       - if: inputs.format != 'Rede oder Mix'
         env:
-          FOLGE: ${{ inputs.folge || '001-letzter-tag' }}
+          FOLGE: ${{ steps.folge.outputs.name }}
         run: |
           pip install numpy
-          python3 scripts/narration.py "episodes/$FOLGE"
-          node scripts/build-episode.mjs "episodes/$FOLGE"
-          npx remotion render src/index.jsx Doku out/redline.mp4 --concurrency=3 --crf=17 --color-space=bt709 --audio-bitrate=320k
+          npm run folge -- "$FOLGE"
+          cat "out/kontrolle/$FOLGE/pruefung.md" >> "$GITHUB_STEP_SUMMARY"
+      - if: inputs.format != 'Rede oder Mix'
+        uses: actions/upload-artifact@v6
+        with:
+          name: redline-${{ steps.folge.outputs.name }}
+          path: out/redline-${{ steps.folge.outputs.name }}/
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+      - if: ${{ !cancelled() && inputs.format != 'Rede oder Mix' }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: kontrolle-${{ steps.folge.outputs.name }}
+          path: out/kontrolle/${{ steps.folge.outputs.name }}/
+          retention-days: 7
+          if-no-files-found: warn
       - if: inputs.format == 'Rede oder Mix'
         run: python3 prepare.py episode
       - if: inputs.format == 'Rede oder Mix' && inputs.captions
         run: pip install faster-whisper && python3 captions.py
       - if: inputs.format == 'Rede oder Mix'
         run: npm run render
-      - uses: actions/upload-artifact@v6
+      - if: inputs.format == 'Rede oder Mix'
+        uses: actions/upload-artifact@v6
         with:
           name: redline
           path: out/redline.mp4

@@ -1,0 +1,418 @@
+{
+ "electra": {
+  "motiv": "Lockheed Electra, baugleicher Typ (Ecuatoriana)",
+  "datum": "07.02.1971",
+  "urheber": "RuthAS",
+  "urheberOriginal": "RuthAS",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Lockheed_L188A_HC-ANQ_Ecuat_MIA_07.02.71_edited-3.jpg",
+  "datei": "Lockheed L188A HC-ANQ Ecuat MIA 07.02.71 edited-3.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.95,
+   "contrast": 1.2,
+   "mask": "electra_hand.png",
+   "maskClip": [
+    0.3,
+    0.7
+   ],
+   "width": 1920
+  }
+ },
+ "juliane19": {
+  "motiv": "Juliane Diller, geb. Koepcke",
+  "datum": "03.04.2019",
+  "urheber": "Cancillería del Perú",
+  "urheberOriginal": "Cancillería del Perú",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Ceremonia_de_condecoraci%C3%B3n_a_la_doctora_Juliane_Koepcke_-_46616983225.jpg",
+  "datei": "Ceremonia de condecoración a la doctora Juliane Koepcke - 46616983225.jpg",
+  "credit": "https://www.flickr.com/photos/50197436@N08/46616983225/",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.95,
+   "contrast": 1.12,
+   "local": 0.35,
+   "mask": "juliane19_u2net_human_seg.png"
+  }
+ },
+ "panguana71": {
+  "motiv": "Forschungsstation Panguana, Peru",
+  "datum": "1971",
+  "urheber": "Maria oder Hans-Wilhelm Koepcke",
+  "urheberOriginal": "Maria Koepcke or Hans-Wilhelm Koepcke",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Panguana-1971.jpg",
+  "datei": "Panguana-1971.jpg",
+  "credit": "Juliane Diller gave it to me for Wikipedia",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.95,
+   "contrast": 1.2,
+   "width": 1700
+  }
+ },
+ "tuer": {
+  "motiv": "Tür von Flug 508, später in einer Hütte verbaut",
+  "datum": "2004",
+  "urheber": "Klaus Schönitzer",
+  "urheberOriginal": "Benutzer:Schoenitzer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:LANSA-Flight_508-door-1.jpg",
+  "datei": "LANSA-Flight 508-door-1.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.95,
+   "contrast": 1.2,
+   "width": 1920
+  }
+ },
+ "gewitter": {
+  "motiv": "Gewitter (Symbolbild)",
+  "datum": "2015",
+  "urheber": "Thalia Traianou",
+  "urheberOriginal": "ThaliaTraianou",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Cloud_to_Cloud_Lightning.jpg",
+  "datei": "Cloud to Cloud Lightning.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "glut",
+   "crop": [
+    0,
+    0,
+    1,
+    0.8
+   ],
+   "gamma": 0.8,
+   "contrast": 1.2,
+   "width": 1920
+  }
+ },
+ "blitz": {
+  "motiv": "Blitze (Symbolbild)",
+  "datum": "2015",
+  "urheber": "Duncan Maloney",
+  "urheberOriginal": "Duncan Maloney droland",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Duncan_Maloney_2015_(Unsplash).jpg",
+  "datei": "Duncan Maloney 2015 (Unsplash).jpg",
+  "credit": "https://unsplash.com/photos/dg5KvcVv7tU Image at the Wayback Machine Gallery at the Wayback Machine",
+  "grade": {
+   "pal": "glut",
+   "gamma": 0.62,
+   "contrast": 1.3,
+   "width": 1920
+  }
+ },
+ "noaa": {
+  "motiv": "Gewitterwolke (Symbolbild)",
+  "datum": "o. J.",
+  "urheber": "NOAA",
+  "urheberOriginal": "NOAA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Cloud-to-cloud_lightning2_-_NOAA.jpg",
+  "datei": "Cloud-to-cloud lightning2 - NOAA.jpg",
+  "credit": "",
+  "grade": {
+   "pal": "glut",
+   "gamma": 0.8,
+   "contrast": 1.2,
+   "width": 1600
+  }
+ },
+ "fluss_iss": {
+  "motiv": "Flusslauf in Peru, von der ISS",
+  "datum": "11.04.2015",
+  "urheber": "NASA",
+  "urheberOriginal": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:ISS043-E-101702_-_View_of_Peru.jpg",
+  "datei": "ISS043-E-101702 - View of Peru.jpg",
+  "credit": "JSC Gateway to Astronaut Photography of Earth",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 1.0,
+   "contrast": 1.1,
+   "width": 1920
+  }
+ },
+ "maeander": {
+  "motiv": "Río Ucayali, Peru, von der ISS",
+  "datum": "09.10.2015",
+  "urheber": "NASA, Kjell Lindgren",
+  "urheberOriginal": "NASA/Kjell Lindgren",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Meandering_River_-_Rio_Ucayali.jpg",
+  "datei": "ISS-45 StoryOfWater, Meandering River - Rio Ucayali.jpg",
+  "credit": "https://www.flickr.com/photos/nasa2explore/23631659763/",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.9,
+   "contrast": 1.15,
+   "clip": [
+    1,
+    97
+   ],
+   "width": 1800
+  }
+ },
+ "ucayali_luft": {
+  "motiv": "Flussschleifen in Ucayali, Peru",
+  "datum": "28.11.2023",
+  "urheber": "Ovruni",
+  "urheberOriginal": "Ovruni",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vista_de_r%C3%ADo_en_Ucayali_desde_el_avi%C3%B3n_01.jpg",
+  "datei": "Vista de río en Ucayali desde el avión 01.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.95,
+   "contrast": 1.35,
+   "local": 0.6,
+   "width": 1920
+  }
+ },
+ "dschungel": {
+  "motiv": "Regenwald bei Panguana",
+  "datum": "2004",
+  "urheber": "Klaus Schönitzer",
+  "urheberOriginal": "Klaus Schönitzer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Panguana-2004-5.JPG",
+  "datei": "Panguana-2004-5.JPG",
+  "credit": "Own work (Original text: selfmade)",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.78,
+   "contrast": 1.2,
+   "local": 0.3,
+   "width": 1920
+  }
+ },
+ "dschungel2": {
+  "motiv": "Regenwald bei Panguana",
+  "datum": "2004",
+  "urheber": "Klaus Schönitzer",
+  "urheberOriginal": "Klaus Schönitzer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Panguana-2004-2.JPG",
+  "datei": "Panguana-2004-2.JPG",
+  "credit": "Own work (Original text: selfmade)",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.85,
+   "contrast": 1.25,
+   "crop": [
+    0,
+    0.12,
+    1,
+    0.72
+   ],
+   "width": 1920
+  }
+ },
+ "lima_platz": {
+  "motiv": "Lima, Plaza de Armas",
+  "datum": "1971",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Lima_1971.jpg",
+  "datei": "Plaza de Armas de Lima 1971.jpg",
+  "credit": "https://elcomercio.pe/archivo-elcomercio/grafico/postales-historicas-asi-lucia-la-plaza-de-armas-de-lima-en-1971-noticia/",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.95,
+   "contrast": 1.15,
+   "width": 1700
+  }
+ },
+ "boot80": {
+  "motiv": "Motorboot am Amazonas, Peru",
+  "datum": "Dezember 1980",
+  "urheber": "LBM1948",
+  "urheberOriginal": "LBM1948",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Amazonas_peruano_1980_03.jpg",
+  "datei": "Amazonas peruano 1980 03.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.95,
+   "contrast": 1.25,
+   "width": 1600
+  }
+ },
+ "huette80": {
+  "motiv": "Hütte im peruanischen Amazonasgebiet (Symbolbild)",
+  "datum": "Dezember 1980",
+  "urheber": "LBM1948",
+  "urheberOriginal": "LBM1948",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Amazonia_Peruana_1980_07.jpg",
+  "datei": "Amazonia Peruana 1980 07.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.72,
+   "contrast": 1.2,
+   "local": 0.35,
+   "width": 2200
+  }
+ },
+ "steg80": {
+  "motiv": "Anlegestelle im peruanischen Amazonasgebiet",
+  "datum": "Dezember 1980",
+  "urheber": "LBM1948",
+  "urheberOriginal": "LBM1948",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Amazonia_Peruana_1980_03.jpg",
+  "datei": "Amazonia Peruana 1980 03.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.75,
+   "contrast": 1.2,
+   "local": 0.3,
+   "width": 2200
+  }
+ },
+ "ufer": {
+  "motiv": "Fluss bei Panguana",
+  "datum": "2004",
+  "urheber": "Klaus Schönitzer",
+  "urheberOriginal": "Klaus Schönitzer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Panguana-2004-6.JPG",
+  "datei": "Panguana-2004-6.JPG",
+  "credit": "Own work (Original text: selfmade)",
+  "grade": {
+   "pal": "papier",
+   "gamma": 0.9,
+   "contrast": 1.2,
+   "width": 1920
+  }
+ },
+ "bach": {
+  "motiv": "Río Llullapichis bei Panguana",
+  "datum": "2004",
+  "urheber": "Klaus Schönitzer",
+  "urheberOriginal": "Klaus Schönitzer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Panguana-2004-3.JPG",
+  "datei": "Panguana-2004-3.JPG",
+  "credit": "Own work (Original text: selfmade)",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.9,
+   "contrast": 1.25,
+   "crop": [
+    0,
+    0.22,
+    1,
+    0.78
+   ],
+   "width": 1920
+  }
+ },
+ "lupuna": {
+  "motiv": "Lupuna-Baum bei Panguana",
+  "datum": "2004",
+  "urheber": "Klaus Schönitzer",
+  "urheberOriginal": "Klaus Schönitzer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Panguana-Lupuna-2004-3.JPG",
+  "datei": "Panguana-Lupuna-2004-3.JPG",
+  "credit": "Own work (Original text: selfmade)",
+  "grade": {
+   "pal": "rot",
+   "gamma": 1.0,
+   "contrast": 1.2,
+   "width": 1920
+  }
+ },
+ "nacht": {
+  "motiv": "Panguana bei Nacht",
+  "datum": "2012",
+  "urheber": "Armino87",
+  "urheberOriginal": "Armino87",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Panguana_night.jpg",
+  "datei": "Panguana night.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.62,
+   "contrast": 1.2,
+   "crop": [
+    0.25,
+    0.05,
+    1,
+    0.95
+   ],
+   "width": 1920
+  }
+ },
+ "pachitea": {
+  "motiv": "Río Pachitea, Peru",
+  "datum": "2014",
+  "urheber": "Arkanaperu",
+  "urheberOriginal": "Arkanaperu",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:View_of_Pachitea_river.jpg",
+  "datei": "View of Pachitea river.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "gamma": 0.82,
+   "contrast": 1.25,
+   "width": 1920
+  }
+ }
+}

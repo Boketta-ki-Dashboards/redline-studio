@@ -1,0 +1,6 @@
+{
+ "titel": ["3.000 METER", "TIEFER", "STURZ"],
+ "bild": "electra",
+ "zusatz": "Bildmontage, baugleicher Typ.",
+ "figur": {"x": -10, "y": 60, "w": 1090, "dreh": 9, "schultern": false, "stern": 480}
+}

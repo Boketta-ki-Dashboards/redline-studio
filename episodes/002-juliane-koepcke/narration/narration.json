@@ -1,0 +1,198 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "An Heiligabend stürzt eine 17-Jährige 3.000 Meter tief in den Regenwald.",
+   "spoken": "An Heiligabend stürzt eine Siebzehnjährige dreitausend Meter tief in den Regenwald.",
+   "a": 0.0,
+   "b": 5.105,
+   "gap": 0.17
+  },
+  {
+   "text": "Und überlebt.",
+   "spoken": "Und überlebt.",
+   "a": 5.55,
+   "b": 6.515,
+   "gap": 0.3
+  },
+  {
+   "text": "Doch der Absturz ist erst der Anfang.",
+   "spoken": "Doch der Absturz ist erst der Anfang.",
+   "a": 7.09,
+   "b": 9.255,
+   "gap": 0.34,
+   "snap": 0.5
+  },
+  {
+   "text": "Peru, 1971.",
+   "spoken": "Peru, neunzehnhunderteinundsiebzig.",
+   "a": 10.025,
+   "b": 12.305,
+   "gap": 0.35,
+   "snap": 0.5
+  },
+  {
+   "text": "Juliane Koepcke und ihre Mutter fliegen nach Pucallpa, zum Vater.",
+   "spoken": "Juliane Köpcke und ihre Mutter fliegen nach Pukalpa, zum Vater.",
+   "a": 12.79,
+   "b": 16.71,
+   "gap": 0.18
+  },
+  {
+   "text": "Dann ein Gewitter.",
+   "spoken": "Dann ein Gewitter.",
+   "a": 17.23,
+   "b": 18.33,
+   "gap": 0.27,
+   "snap": 0.5
+  },
+  {
+   "text": "Das Flugzeug zerbricht in der Luft.",
+   "spoken": "Das Flugzeug zerbricht in der Luft.",
+   "a": 18.735,
+   "b": 20.685,
+   "gap": 0.22
+  },
+  {
+   "text": "Juliane fällt, angeschnallt an ihre Sitzreihe.",
+   "spoken": "Juliane fällt, angeschnallt an ihre Sitzreihe.",
+   "a": 21.105,
+   "b": 23.9,
+   "gap": 0.35,
+   "snap": 0.5
+  },
+  {
+   "text": "Warum sie überlebt, weiß bis heute niemand sicher.",
+   "spoken": "Warum sie überlebt, weiß bis heute niemand sicher.",
+   "a": 24.445,
+   "b": 27.25,
+   "gap": 0.25
+  },
+  {
+   "text": "Vielleicht bremsten sie die Baumkronen.",
+   "spoken": "Vielleicht bremsten sie die Baumkronen.",
+   "a": 27.65,
+   "b": 29.65,
+   "gap": 0.2
+  },
+  {
+   "text": "Sie erwacht verletzt, ohne Brille, allein.",
+   "spoken": "Sie erwacht verletzt, ohne Brille, allein.",
+   "a": 30.24,
+   "b": 33.28,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Von ihrer Mutter keine Spur.",
+   "spoken": "Von ihrer Mutter keine Spur.",
+   "a": 33.74,
+   "b": 35.485,
+   "gap": 0.28
+  },
+  {
+   "text": "Doch sie weiß etwas Entscheidendes.",
+   "spoken": "Doch sie weiß etwas Entscheidendes.",
+   "a": 35.97,
+   "b": 37.695,
+   "gap": 0.35,
+   "snap": 0.5
+  },
+  {
+   "text": "Ihre Eltern erforschen den Regenwald.",
+   "spoken": "Ihre Eltern erforschen den Regenwald.",
+   "a": 38.11,
+   "b": 40.395,
+   "gap": 0.3
+  },
+  {
+   "text": "Von ihnen weiß sie: Wasser führt zu Menschen.",
+   "spoken": "Von ihnen weiß sie: Wasser führt zu Menschen.",
+   "a": 40.72,
+   "b": 43.7,
+   "gap": 0.2
+  },
+  {
+   "text": "Aus einem Bach wird ein Fluss.",
+   "spoken": "Aus einem Bach wird ein Fluss.",
+   "a": 44.22,
+   "b": 45.935,
+   "gap": 0.3,
+   "snap": 0.5
+  },
+  {
+   "text": "Am zehnten Tag: ein Boot.",
+   "spoken": "Am zehnten Tag: ein Boot.",
+   "a": 46.315,
+   "b": 48.26,
+   "gap": 0.35,
+   "snap": 0.5
+  },
+  {
+   "text": "Eine Hütte.",
+   "spoken": "Eine Hütte.",
+   "a": 48.635,
+   "b": 49.235,
+   "gap": 0.24
+  },
+  {
+   "text": "Aber niemand da.",
+   "spoken": "Aber niemand da.",
+   "a": 49.685,
+   "b": 50.585,
+   "gap": 0.24
+  },
+  {
+   "text": "Am Morgen will sie weiter.",
+   "spoken": "Am Morgen will sie weiter.",
+   "a": 51.23,
+   "b": 52.58,
+   "gap": 0.34,
+   "snap": 0.5
+  },
+  {
+   "text": "Doch es regnet.",
+   "spoken": "Doch es regnet.",
+   "a": 53.01,
+   "b": 53.83,
+   "gap": 0.22
+  },
+  {
+   "text": "Sie bleibt.",
+   "spoken": "Sie bleibt.",
+   "a": 54.24,
+   "b": 54.835,
+   "gap": 0.3
+  },
+  {
+   "text": "Dann treten drei Männer ein.",
+   "spoken": "Dann treten drei Männer ein.",
+   "a": 55.375,
+   "b": 56.885,
+   "gap": 0.5,
+   "snap": 0.5
+  },
+  {
+   "text": "Laut einem Bericht kamen sie nur etwa alle drei Wochen hierher.",
+   "spoken": "Laut einem Bericht kamen sie nur etwa alle drei Wochen hierher.",
+   "a": 57.38,
+   "b": 60.615,
+   "gap": 0.24
+  },
+  {
+   "text": "92 Menschen waren an Bord.",
+   "spoken": "Zweiundneunzig Menschen waren an Bord.",
+   "a": 60.995,
+   "b": 63.055,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Nur Juliane hat überlebt.",
+   "spoken": "Nur Juliane hat überlebt.",
+   "a": 63.48,
+   "b": 65.175,
+   "gap": 0.36
+  }
+ ]
+}
