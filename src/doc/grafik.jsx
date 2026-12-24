@@ -83,7 +83,7 @@ export function Tv({s,ep}){
  {s.schild&&!aus&&<div style={{position:'absolute',right:240,top:130,background:C.schwarz,color:C.hell,fontFamily:HEAD,fontWeight:700,fontSize:66,lineHeight:1,padding:'8px 22px 12px'}}>{s.schild}</div>}
  <Shade k="unten"/><Texte s={s} f={f}/><Credit m={{...m,motiv:(s.zusatz?s.zusatz+' ':'')+m.motiv}}/></div>;
 }
-const Heli=({x,y,g=1,f,farbe='#050102'})=>{const r=Math.cos(f*1.9);return <g transform={`translate(${x} ${y}) scale(${g})`} fill={farbe}>
+const Heli=({x,y,g=1,f,farbe='#050102'})=>{const r=Math.cos(f*1.9);return <g transform={`translate(${x} ${y}) scale(${-g} ${g}) rotate(${-4})`} fill={farbe}>
  <path d="M-250 18C-262 -40 -210 -86 -138 -96L-60 -104C0 -108 60 -98 104 -72L330 -44L366 -118H414L404 -32C402 -8 386 6 360 6L120 40C60 66 -60 74 -150 66C-206 60 -244 46 -250 18Z"/><circle cx="380" cy="-22" r="42"/><circle cx="380" cy="-22" r="24" fill="#7d1013"/><path d="M300 -56H356V-44H300ZM-40 -104L-20 -138H64L88 -92Z"/><path d="M-228 4C-226 -34 -190 -64 -138 -72L-128 -72V6ZM-108 -74L-34 -80V2H-108ZM-14 -80L54 -76V-2H-14Z" fill="#a3120f"/>
  <rect x="10" y="-166" width="22" height="34"/><rect x={21-360*Math.abs(r)} y="-176" width={720*Math.abs(r)} height="9" rx="4"/><ellipse cx="21" cy="-172" rx="360" ry="13" opacity=".28"/><path d="M-120 64V96M70 60V96" stroke={farbe} strokeWidth="12"/><circle cx="-120" cy="102" r="15"/><circle cx="70" cy="102" r="15"/></g>;};
 // dach: ein Gebaeude, zwei Orte. Kamera steht auf s.unten, schwenkt bei cue schwenk zu s.oben, ab cue heli hebt der Hubschrauber (Silhouette) ab.
