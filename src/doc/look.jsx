@@ -11,7 +11,7 @@ export const HEAD="'Sofia Sans Extra Condensed'",MONO="'IBM Plex Mono'";
 export const fill={position:'absolute',inset:0};
 if(typeof document!=='undefined'){
  const h=delayRender('Schriften');
- Promise.all([['900 90px '+HEAD,'AÄßЖ'],['700 90px '+HEAD,'AÄßЖ'],['500 20px '+MONO,'AÄЖ']].map(([f,t])=>document.fonts.load(f,t))).then(()=>continueRender(h));
+ Promise.all([['900 90px '+HEAD,'AÄßЖȘ'],['700 90px '+HEAD,'AÄßЖȘ'],['500 20px '+MONO,'AÄЖ']].map(([f,t])=>document.fonts.load(f,t))).then(()=>continueRender(h));
 }
 // Der Beat im Bild. Kurve an der Hauptreferenz gemessen: Sprung zwei Frames vor dem Schlag, danach in rund 150 ms
 // zurueck auf die laufende Kamerafahrt. Die Eins jedes Taktes schlaegt staerker. PULS = Hub in Anteilen der Groesse.

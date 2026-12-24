@@ -5,7 +5,7 @@ import {renderStill,selectComposition} from '@remotion/renderer';
 import {copyFileSync,cpSync,existsSync,mkdirSync,readFileSync} from 'node:fs';
 import {basename,resolve} from 'node:path';
 import {jpegSize} from './build-episode.mjs';
-import {nummer,waehle} from './folgen.mjs';
+import {alle,nummer,waehle} from './folgen.mjs';
 const dir=waehle(process.argv[2]),name=basename(dir),nr=nummer(dir);
 const c=JSON.parse(readFileSync(`${dir}/cover.json`,'utf8')),m=JSON.parse(readFileSync(`${dir}/media.json`,'utf8'))[c.bild];
 if(!m?.urheber||!m.lizenz) throw Error(c.bild+' hat keinen vollstaendigen Nachweis');
@@ -16,7 +16,8 @@ const inputProps={nr,titel:c.titel,figur:{...c.figur,hw:h/w},bild:`${name}/media
 const browserExecutable=process.env.REMOTION_BROWSER||null,entryPoint=resolve('src/index.jsx');
 const still=async(id,props,output)=>{const serveUrl=await bundle({entryPoint}),composition=await selectComposition({serveUrl,id,inputProps:props,browserExecutable});await renderStill({serveUrl,composition,inputProps:props,output,browserExecutable});};
 await still('Cover',inputProps,ziel);
-// Vorschau aus dem fertigen Bild. Folge 1 liegt zum Vergleich daneben.
-copyFileSync(ziel,`public/${name}/cover.png`);const eins='episodes/001-letzter-tag/cover-optimiert.png';let vergleich;if(nr!==1&&existsSync(eins)){vergleich=`${name}/cover-folge1.png`;copyFileSync(eins,`public/${vergleich}`);}
-await still('CoverKontrolle',{bild:`${name}/cover.png`,name:`Folge ${nr}`,vergleich},`${pruef}/cover-vorschau.png`);
+// Vorschau aus dem fertigen Bild, daneben alle frueheren Titelbilder der Reihe (optimierte Fassung, falls vorhanden)
+copyFileSync(ziel,`public/${name}/cover.png`);
+const reihe=alle().filter(d=>nummer(d)<nr).map(d=>['cover-optimiert.png','cover.png'].map(f=>`episodes/${d}/${f}`).find(existsSync)).filter(Boolean).map((f,i)=>{const z=`${name}/reihe-${i}.png`;copyFileSync(f,'public/'+z);return z;});
+await still('CoverKontrolle',{bild:`${name}/cover.png`,name:`Folge ${nr}`,reihe},`${pruef}/cover-vorschau.png`);
 console.log(ziel,'Folge',nr,'| Vorschau',`${pruef}/cover-vorschau.png`);

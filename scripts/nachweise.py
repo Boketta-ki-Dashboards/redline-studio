@@ -3,6 +3,7 @@ import json, pathlib, re, sys
 ep = pathlib.Path(sys.argv[1]); M = json.loads((ep / 'media.json').read_text()); p = ep / 'MEDIEN.md'; s = p.read_text()
 def zeile(k, m):
     l = 'Gemeinfrei' if m['lizenz'] == 'Public domain' else (f"[{m['lizenz']}]({m['lizenzUrl']})" if m['lizenzUrl'] else m['lizenz'])
+    if m['lizenz'] == 'Namensnennung' and m.get('credit'): l += ' (' + m['credit'].replace('|', '/')[:120] + ')'
     return f"| {k} | {m['motiv']} | {m['datum']} | {m['urheber']} | {l} | [Wikimedia Commons]({m['quelle']}) |"
 kopf = '| Datei | Motiv | Datum | Urheber | Lizenz | Quelle |\n|---|---|---|---|---|---|\n'
 a = s.index('| Datei |'); b = s.index('Eigene Grafiken'); s = s[:a] + kopf + '\n'.join(zeile(k, m) for k, m in M.items()) + '\n\n' + s[b:]

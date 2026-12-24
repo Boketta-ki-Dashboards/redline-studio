@@ -6,7 +6,7 @@ import {Finish,Glitch,Takt} from './look.jsx';
 import * as T from './scenes.jsx';
 import * as G from './grafik.jsx';
 import {BrandOutro} from './BrandOutro.jsx';
-const types={photo:T.Photo,doc:T.Doc,dates:T.Dates,card:T.Card,list:T.List,map:T.MapScene,quote:T.Quote,cloth:T.ClothClose,portrait:T.Portrait,flag:T.Flag,split:T.Split,montage:T.Montage,end:T.End,route:G.Route,fall:G.Fall,bruch:G.Bruch,lauf:G.Lauf,tage:G.Tage,wochen:G.Wochen,punkte:G.Punkte,drei:G.Drei};
+const types={photo:T.Photo,doc:T.Doc,dates:T.Dates,card:T.Card,list:T.List,map:T.MapScene,quote:T.Quote,cloth:T.ClothClose,portrait:T.Portrait,flag:T.Flag,split:T.Split,montage:T.Montage,end:T.End,route:G.Route,fall:G.Fall,bruch:G.Bruch,lauf:G.Lauf,tage:G.Tage,wochen:G.Wochen,punkte:G.Punkte,drei:G.Drei,datum:G.Datum,tv:G.Tv,dach:G.Dach,gericht:G.Gericht,bilanz:G.Bilanz};
 const scenes=resolve(ep);
 for(const s of scenes) if(s.shots) s.shots.forEach((q,i)=>{q.f=i?Math.round(cue(q[1],ep)*ep.beatmap.fps)-s.from:0;});
 // Informationsteil und Outro sind getrennt gemessen. Ohne outroBeats (Folge 1) endet der Film mit der letzten Szene.

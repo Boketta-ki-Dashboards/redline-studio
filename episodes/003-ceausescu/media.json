@@ -1,0 +1,619 @@
+{
+ "pult86": {
+  "motiv": "Nicolae Ceaușescu, vermutlich auf einem Parteitag",
+  "datum": "1986",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "fototeca.iiccr.ro",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Personality_cult86d.jpg",
+  "datei": "Personality cult86d.jpg",
+  "credit": "http://fototeca.iiccr.ro/picdetails.php?picid=44348X171X226",
+  "file": "pult86",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.4,
+   "width": 2400
+  }
+ },
+ "kopf86": {
+  "motiv": "Nicolae Ceaușescu, vermutlich auf einem Parteitag",
+  "datum": "1986",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "fototeca.iiccr.ro",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Personality_cult86d.jpg",
+  "datei": "Personality cult86d.jpg",
+  "credit": "http://fototeca.iiccr.ro/picdetails.php?picid=44348X171X226",
+  "file": "pult86",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.92,
+   "local": 0.55,
+   "width": 2200,
+   "crop": [
+    0.33,
+    0.4,
+    0.73,
+    0.8
+   ],
+   "mask": "kopf86.png"
+  }
+ },
+ "parteitag86": {
+  "motiv": "Rede Ceaușescus, vermutlich auf einem Parteitag",
+  "datum": "1986",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "fototeca.iiccr.ro",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Cult86e.jpg",
+  "datei": "Cult86e.jpg",
+  "credit": "http://fototeca.iiccr.ro/picdetails.php?picid=44348X171X226",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.3,
+   "width": 1920
+  }
+ },
+ "show86": {
+  "motiv": "Fernsehshow zu Ehren Ceaușescus",
+  "datum": "1986",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "unknown, image comes from the National Archives",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Epoca_Nicolae_Ceau%C8%99escu_TV_Show.jpg",
+  "datei": "Epoca Nicolae Ceaușescu TV Show.jpg",
+  "credit": "Fototeca online a comunismului românesc, photo #V023 (accessed 23:59, 16 September 2010 (UTC))",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.8,
+   "width": 1920
+  }
+ },
+ "stadion": {
+  "motiv": "Festveranstaltung im Stadion „23. August“, Bukarest",
+  "datum": "23.09.1978",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "fototeca.iiccr.ro",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Propaganda_-_Cultul_personalitatii_-_B.jpg",
+  "datei": "Propaganda - Cultul personalitatii - B.jpg",
+  "credit": "http://fototeca.iiccr.ro/picdetails.php?picid=45286X66X71",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.9,
+   "width": 1700
+  }
+ },
+ "portrait65": {
+  "motiv": "Offizielles Porträt Nicolae Ceaușescu",
+  "datum": "1965",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "unknown",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Nicolae_Ceau%C8%99escu.jpg",
+  "datei": "Nicolae Ceaușescu.jpg",
+  "credit": "Fototeca online a comunismului românesc, Photo no. #E594,",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "mask": "portrait65_u2net_human_seg.png",
+   "width": 1500
+  }
+ },
+ "zepter74": {
+  "motiv": "Ceaușescu erhält das Präsidentenzepter",
+  "datum": "1974",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "unknown, image comes from the National Archives",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Ceausescu_receiving_the_presidential_sceptre_1974.jpg",
+  "datei": "Ceausescu receiving the presidential sceptre 1974.jpg",
+  "credit": "Fototeca online a comunismului românesc, photo #E580, 1/1974 (accessed 30.01.2009)",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700
+  }
+ },
+ "tv78": {
+  "motiv": "Neujahrsansprache Ceaușescus",
+  "datum": "01.01.1978",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "unknown, image comes from the National Archives",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Nicolae_Ceau%C5%9Fescu_addressing_his_New_Year%27s_Eve_message_on_tv_and_radio,_1._January_1978.jpg",
+  "datei": "Nicolae Ceauşescu addressing his New Year's Eve message on tv and radio, 1. January 1978.jpg",
+  "credit": "Fototeca online a comunismului românesc, photo #BA231, 1/1978 (accessed 23:37, 16 September 2010 (UTC))",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1700
+  }
+ },
+ "obor86": {
+  "motiv": "Schlange für Speiseöl, Bukarest",
+  "datum": "1986",
+  "urheber": "Scott Edelman",
+  "urheberOriginal": "Scott Edelman",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bucur_Obor_(1986).jpg",
+  "datei": "Bucur Obor (1986).jpg",
+  "credit": "Source of the picture: http://lcweb2.loc.gov/frd/cs/romania/ro03_07e.jpg. From the Library of Congress, Country Studies: Romania (1989) Chapter III, AGRICULTURE. Courtesy photo by Scott Edelman",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.75,
+   "local": 0.4,
+   "width": 1700
+  }
+ },
+ "markt86": {
+  "motiv": "Markt am Unirii-Platz, Bukarest",
+  "datum": "1986",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Piata_Unirii,_nagycsarnok_%C3%A9s_piac._Fortepan_31992.jpg",
+  "datei": "Piata Unirii, nagycsarnok és piac. Fortepan 31992.jpg",
+  "credit": "http://www.fortepan.hu/_photo/download/fortepan_47175.jpg",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.72,
+   "local": 0.35,
+   "width": 1920
+  }
+ },
+ "brotkarte": {
+  "motiv": "Rumänische Brotkarte",
+  "datum": "1989",
+  "urheber": "Alex:D",
+  "urheberOriginal": "Alex:D",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Romanian_ration-card_for_bread,_1989.jpg",
+  "datei": "Romanian ration-card for bread, 1989.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1500
+  }
+ },
+ "akte_sec": {
+  "motiv": "Überwachungsplan der Securitate",
+  "datum": "03.04.1986",
+  "urheber": "Viorel Rogoz",
+  "urheberOriginal": "Viorgel Rogoz",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Plan_de_urm%C4%83rire_informativ%C4%83_a_lui_Viorel_Rogoz_-_Pag_1.jpg",
+  "datei": "Plan de urmărire informativă a lui Viorel Rogoz - Pag 1.jpg",
+  "credit": "Viorgel Rogoz",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1700,
+   "crop": [
+    0,
+    0,
+    1,
+    0.36
+   ]
+  }
+ },
+ "tm_panzer": {
+  "motiv": "Panzer vor der Oper, Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Rom%C3%A1n_Nemzeti_Sz%C3%ADnh%C3%A1z_%C3%A9s_Operah%C3%A1z,_T-55_harckocsi._Rom%C3%A1niai_forradalom._Fortepan_31905.jpg",
+  "datei": "Román Nemzeti Színház és Operaház, T-55 harckocsi. Romániai forradalom. Fortepan 31905.jpg",
+  "credit": "http://www.fortepan.hu/_photo/download/fortepan_47081.jpg archive copy at the Wayback Machine",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "tm_panzer2": {
+  "motiv": "Panzer in Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Piata_Victoriei,_szemben_a_Bulevardul_Republicii._Rom%C3%A1niai_forradalom._Fortepan_31901.jpg",
+  "datei": "Piata Victoriei, szemben a Bulevardul Republicii. Romániai forradalom. Fortepan 31901.jpg",
+  "credit": "https://www.fortepan.hu/_photo/download/fortepan_47073.jpg archive copy at the Wayback Machine",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "tm_soldat": {
+  "motiv": "Demonstration in Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_December_16._sug%C3%A1r%C3%BAt_%C3%A9s_a_Tudor_Vladimirescu_%C3%BAt_keresztez%C5%91d%C3%A9se._Rom%C3%A1niai_forradalom._Fortepan_31894.jpg",
+  "datei": "1989 December 16. sugárút és a Tudor Vladimirescu út kereszteződése. Romániai forradalom. Fortepan 31894.jpg",
+  "credit": "https://www.fortepan.hu/_photo/download/fortepan_47065.jpg archive copy at the Wayback Machine",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "tm_menge": {
+  "motiv": "Menschen in Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Romania,_Transylvania,_Timisoara_Fortepan_31893.jpg",
+  "datei": "Romania, Transylvania, Timisoara Fortepan 31893.jpg",
+  "credit": "http://www.fortepan.hu/_photo/download/fortepan_47064.jpg archive copy at the Wayback Machine",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1920
+  }
+ },
+ "tm_redner": {
+  "motiv": "Demonstration in Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_December_16._sug%C3%A1r%C3%BAt_%C3%A9s_a_Tudor_Vladimirescu_%C3%BAt_keresztez%C5%91d%C3%A9se._Fortepan_31892.jpg",
+  "datei": "1989 December 16. sugárút és a Tudor Vladimirescu út kereszteződése. Fortepan 31892.jpg",
+  "credit": "http://www.fortepan.hu/_photo/download/fortepan_47063.jpg archive copy at the Wayback Machine",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1920
+  }
+ },
+ "tm_kolonne": {
+  "motiv": "Timișoara, heimlich fotografiert von der Securitate",
+  "datum": "17.12.1989",
+  "urheber": "Securitate, Archivfoto (Partizanu)",
+  "urheberOriginal": "Partizanu",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Coloana_de_manifestanti_in_Timisoara,_17_decembrie_1989.jpg",
+  "datei": "Coloana de manifestanti in Timisoara, 17 decembrie 1989.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.3,
+   "width": 1700,
+   "crop": [
+    0.035,
+    0.605,
+    0.965,
+    0.98
+   ]
+  }
+ },
+ "tm_oben": {
+  "motiv": "Menschenmenge in Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Romania,_Transylvania,_Timisoara_Fortepan_31937.jpg",
+  "datei": "Romania, Transylvania, Timisoara Fortepan 31937.jpg",
+  "credit": "http://www.fortepan.hu/_photo/download/fortepan_47116.jpg archive copy at the Wayback Machine",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "width": 1920
+  }
+ },
+ "tm_wagen": {
+  "motiv": "Demonstranten auf einem Schützenpanzer, Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Piata_Libertatii._Rom%C3%A1niai_forradalom._Fortepan_31923.jpg",
+  "datei": "Piata Libertatii. Romániai forradalom. Fortepan 31923.jpg",
+  "credit": "http://www.fortepan.hu/_photo/download/fortepan_47102.jpg",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "tm_leer": {
+  "motiv": "Siegesplatz, Timișoara",
+  "datum": "Dezember 1989",
+  "urheber": "Fortepan / Urbán Tamás",
+  "urheberOriginal": "FOTO:FORTEPAN / Urbán Tamás",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "FOTO:FORTEPAN / Urbán Tamás",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Piata_Victoriei,_Ortodox_F%C5%91sz%C3%A9kesegyh%C3%A1z._Rom%C3%A1niai_forradalom._Fortepan_31915.jpg",
+  "datei": "Piata Victoriei, Ortodox Főszékesegyház. Romániai forradalom. Fortepan 31915.jpg",
+  "credit": "http://www.fortepan.hu/_photo/download/fortepan_47091.jpg",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "bu_magheru": {
+  "motiv": "Magheru-Boulevard, Bukarest",
+  "datum": "Dezember 1989",
+  "urheber": "Nationales Geschichtsmuseum Rumäniens",
+  "urheberOriginal": "The National Museum of Romanian History",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "The National Museum of Romanian History",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Revolutia_Bucuresti_1989_000.JPG",
+  "datei": "Revolutia Bucuresti 1989 000.JPG",
+  "credit": "Romanian National History Museum - www.comunismulinromania.ro",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1600
+  }
+ },
+ "bu_oben": {
+  "motiv": "Demonstration in Bukarest",
+  "datum": "Dezember 1989",
+  "urheber": "Nationales Geschichtsmuseum Rumäniens",
+  "urheberOriginal": "The National Museum of Romanian History",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "The National Museum of Romanian History",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Revolutia_Bucuresti_1989_007.JPG",
+  "datei": "Revolutia Bucuresti 1989 007.JPG",
+  "credit": "Romanian National History Museum - www.comunismulinromania.ro",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.3,
+   "width": 1600
+  }
+ },
+ "bu_balkon": {
+  "motiv": "Demonstranten auf Ceaușescus Balkon, Bukarest",
+  "datum": "Dezember 1989",
+  "urheber": "Nationales Geschichtsmuseum Rumäniens",
+  "urheberOriginal": "The National Museum of Romanian History",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "The National Museum of Romanian History",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Revolutie_Bucuresti1.JPG",
+  "datei": "Revolutie Bucuresti1.JPG",
+  "credit": "Romanian National History Museum - www.comunismulinromania.ro",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.3,
+   "width": 1600
+  }
+ },
+ "bu_redner": {
+  "motiv": "Redner vor dem ZK-Gebäude, Bukarest",
+  "datum": "Dezember 1989",
+  "urheber": "Nationales Geschichtsmuseum Rumäniens",
+  "urheberOriginal": "The National Museum of Romanian History",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "The National Museum of Romanian History",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_Revolutia_Mircea_Diaconu.jpg",
+  "datei": "1989 Revolutia Mircea Diaconu.jpg",
+  "credit": "Romanian National History Museum - www.comunismulinromania.ro",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1600
+  }
+ },
+ "bu_tab": {
+  "motiv": "Schützenpanzer in Bukarest",
+  "datum": "Dezember 1989",
+  "urheber": "CristianChirita",
+  "urheberOriginal": "CristianChirita",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:LAV_TAB_in_Drumul_Taberei_1989_December.jpg",
+  "datei": "LAV TAB in Drumul Taberei 1989 December.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1600
+  }
+ },
+ "bacau": {
+  "motiv": "Menschenmenge mit rumänischer Fahne, Bacău",
+  "datum": "29.12.1989",
+  "urheber": "Diac Lucian",
+  "urheberOriginal": "Diac Lucian",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Revolutia_din_1989_la_Bacau.jpg",
+  "datei": "Revolutia din 1989 la Bacau.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.72,
+   "local": 0.35,
+   "width": 1500
+  }
+ },
+ "flagge": {
+  "motiv": "Fahne der Revolution, Museum Timișoara",
+  "datum": "2023",
+  "urheber": "Chainwit.",
+  "urheberOriginal": "Chainwit.",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Memorialul_Revolutiei_din_1989,_Timisoara_(2023)_-_img_03.jpg",
+  "datei": "Memorialul Revolutiei din 1989, Timisoara (2023) - img 03.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.9,
+   "local": 0.3,
+   "width": 1920
+  }
+ },
+ "zk70": {
+  "motiv": "Gebäude des Zentralkomitees, Bukarest",
+  "datum": "19.05.1971",
+  "urheber": "Willy Pragher / Landesarchiv Baden-Württemberg",
+  "urheberOriginal": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 094553b / Fotograf: Willy Pragher",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 094553b / Fotograf: Willy Pragher",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bukarest-_Parteigeb%C3%A4ude_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._094553b.jpeg",
+  "datei": "Bukarest- Parteigebäude - LABW - Staatsarchiv Freiburg W 134 Nr. 094553b.jpeg",
+  "credit": "This image was catalogued by Staatsarchiv Freiburg of the Landesarchiv Baden-Württemberg under ID: W 134 Nr. 094553b.",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "local": 0.45,
+   "width": 2600
+  }
+ },
+ "scinteia": {
+  "motiv": "Parteizeitung Scînteia, Schlagzeile übersetzt",
+  "datum": "21.12.1989",
+  "urheber": "Scînteia",
+  "urheberOriginal": "Scînteia",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Sc%C3%AEnteia_21_decembrie_1989.jpg",
+  "datei": "Scînteia 21 decembrie 1989.jpg",
+  "credit": "scanned issue of Scînteia, official newspaper of the party-state Communist Party of Romania",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1920
+  }
+ },
+ "elena86": {
+  "motiv": "Elena Ceaușescu",
+  "datum": "1986",
+  "urheber": "Fototeca online a comunismului românesc",
+  "urheberOriginal": "fototeca.iiccr.ro",
+  "lizenz": "Namensnennung",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Personality_cult86d.jpg",
+  "datei": "Personality cult86d.jpg",
+  "credit": "http://fototeca.iiccr.ro/picdetails.php?picid=44348X171X226",
+  "file": "pult86",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.45,
+   "width": 1900,
+   "crop": [
+    0.02,
+    0.33,
+    0.36,
+    0.8
+   ]
+  }
+ },
+ "mug36": {
+  "motiv": "Polizeifoto des jungen Ceaușescu, Târgoviște",
+  "datum": "1936",
+  "urheber": "Polizei Târgoviște",
+  "urheberOriginal": "Târgovişte, Romania Police department",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:007_Ceau%C8%99escu_mug_shot_T%C3%A2rgovi%C8%99te_police_1936.jpg",
+  "datei": "007 Ceaușescu mug shot Târgoviște police 1936.jpg",
+  "credit": "Fototeca online a comunismului românesc, photo #E007 (accessed 3 June 2009), 2/1936",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700
+  }
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "titel": ["HINGERICHTET", "AN", "WEIHNACHTEN"],
+ "bild": "kopf86",
+ "figur": {"x": -330, "y": 38, "w": 1560, "schultern": false, "stern": 430}
+}

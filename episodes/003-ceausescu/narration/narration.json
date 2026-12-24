@@ -1,0 +1,174 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Dieser Diktator wurde am ersten Weihnachtsfeiertag erschossen.",
+   "spoken": "Dieser Diktator wurde am ersten Weihnachtsfeiertag erschossen.",
+   "a": 0.0,
+   "b": 3.705,
+   "gap": 0.2
+  },
+  {
+   "text": "Vier Tage zuvor regierte er noch Rumänien.",
+   "spoken": "Vier Tage zuvor regierte er noch Rumänien.",
+   "a": 4.16,
+   "b": 6.8,
+   "gap": 0.26
+  },
+  {
+   "text": "Wie konnte er so schnell alles verlieren?",
+   "spoken": "Wie konnte er so schnell alles verlieren?",
+   "a": 7.24,
+   "b": 9.63,
+   "gap": 0.26
+  },
+  {
+   "text": "Nicolae Ceaușescu herrscht seit 1965.",
+   "spoken": "Nikolae Tschauschesku herrscht seit neunzehnhundertfünfundsechzig.",
+   "a": 10.48,
+   "b": 13.96,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Er lässt sich feiern.",
+   "spoken": "Er lässt sich feiern.",
+   "a": 14.4,
+   "b": 15.465,
+   "gap": 0.2
+  },
+  {
+   "text": "Sein Volk friert, steht Schlange und fürchtet die Securitate.",
+   "spoken": "Sein Volk friert, steht Schlange und fürchtet die Sekuritate.",
+   "a": 15.84,
+   "b": 19.745,
+   "gap": 0.2
+  },
+  {
+   "text": "Dann schießt das Regime in Timișoara auf Demonstranten.",
+   "spoken": "Dann schießt das Regime in Timischoara auf Demonstranten.",
+   "a": 20.225,
+   "b": 23.315,
+   "gap": 0.34,
+   "snap": 0.5
+  },
+  {
+   "text": "21. Dezember, Bukarest.",
+   "spoken": "Einundzwanzigster Dezember, Bukarest.",
+   "a": 24.35,
+   "b": 26.735,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Vor laufenden Kameras soll die Menge ihm zujubeln.",
+   "spoken": "Vor laufenden Kameras soll die Menge ihm zujubeln.",
+   "a": 27.195,
+   "b": 29.965,
+   "gap": 0.2
+  },
+  {
+   "text": "Doch plötzlich wird sie unruhig.",
+   "spoken": "Doch plötzlich wird sie unruhig.",
+   "a": 30.45,
+   "b": 32.12,
+   "gap": 0.26
+  },
+  {
+   "text": "Er wird ausgepfiffen.",
+   "spoken": "Er wird ausgepfiffen.",
+   "a": 32.51,
+   "b": 33.555,
+   "gap": 0.4,
+   "snap": 0.5
+  },
+  {
+   "text": "Zum ersten Mal.",
+   "spoken": "Zum ersten Mal.",
+   "a": 33.99,
+   "b": 35.145,
+   "gap": 0.22
+  },
+  {
+   "text": "Am nächsten Tag ziehen die Truppen ab.",
+   "spoken": "Am nächsten Tag ziehen die Truppen ab.",
+   "a": 35.78,
+   "b": 37.75,
+   "gap": 0.34,
+   "snap": 0.5
+  },
+  {
+   "text": "Demonstranten stürmen sein Hauptquartier.",
+   "spoken": "Demonstranten stürmen sein Hauptquartier.",
+   "a": 38.125,
+   "b": 40.34,
+   "gap": 0.2
+  },
+  {
+   "text": "Gestern stand er auf dem Balkon.",
+   "spoken": "Gestern stand er auf dem Balkon.",
+   "a": 40.96,
+   "b": 42.61,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Heute flieht er vom Dach.",
+   "spoken": "Heute flieht er vom Dach.",
+   "a": 43.09,
+   "b": 44.5,
+   "gap": 0.28
+  },
+  {
+   "text": "Im Hubschrauber, mit seiner Frau Elena.",
+   "spoken": "Im Hubschrauber, mit seiner Frau Elena.",
+   "a": 44.93,
+   "b": 47.19,
+   "gap": 0.22
+  },
+  {
+   "text": "Stunden später sind beide gefangen.",
+   "spoken": "Stunden später sind beide gefangen.",
+   "a": 47.645,
+   "b": 49.64,
+   "gap": 0.24
+  },
+  {
+   "text": "Drei Tage später ist Weihnachten.",
+   "spoken": "Drei Tage später ist Weihnachten.",
+   "a": 50.285,
+   "b": 52.28,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Ein Militärgericht, ein kurzer Prozess, zwei Todesurteile.",
+   "spoken": "Ein Militärgericht, ein kurzer Prozess, zwei Todesurteile.",
+   "a": 52.77,
+   "b": 56.87,
+   "gap": 0.26
+  },
+  {
+   "text": "Noch am selben Tag werden sie erschossen.",
+   "spoken": "Noch am selben Tag werden sie erschossen.",
+   "a": 57.315,
+   "b": 59.39,
+   "gap": 0.24
+  },
+  {
+   "text": "24 Jahre an der Macht.",
+   "spoken": "Vierundzwanzig Jahre an der Macht.",
+   "a": 60.1,
+   "b": 62.12,
+   "gap": 0.42,
+   "snap": 0.5
+  },
+  {
+   "text": "Vier Tage vom Balkon bis zur Hinrichtung.",
+   "spoken": "Vier Tage vom Balkon bis zur Hinrichtung.",
+   "a": 62.51,
+   "b": 65.475,
+   "gap": 0.28
+  }
+ ]
+}
