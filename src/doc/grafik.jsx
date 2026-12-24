@@ -91,7 +91,7 @@ export function Dach({s,ep}){
  const f=useCurrentFrame(),{e}=usePuls(),m=ep.media[s.img],p=ease(lin(f,s.cues.schwenk-4,s.cues.schwenk+22,0,1)),h=f>=s.cues.heli,k=lin(f,s.cues.heli-6,s.frames,0,1),q=mixCam(s.unten,s.oben,p),z=q[2]*(1+.05*f/s.frames)*(1+PULS.foto*e),st=place(m.w,m.h,[q[0],q[1],z]);
  const o=/translate3d\((-?[\d.]+)px,(-?[\d.]+)px/.exec(st.transform),P=([x,y])=>[Number(o[1])+x*st.width,Number(o[2])+y*st.height],a=P(s.balkon),b=P(s.dach),ring=(c,on)=>on&&<g><circle cx={c[0]} cy={c[1]} r={104*(1+.1*e)} fill="none" stroke={C.hell} strokeWidth="14"/><circle cx={c[0]} cy={c[1]} r={104+((f*3)%90)} fill="none" stroke={C.hell} strokeWidth="5" opacity={1-((f*3)%90)/90}/></g>;
  const u=Math.sin(Math.min(1,Math.max(0,p))*Math.PI)*16;
- return <div style={{...fill,background:C.schwarz,overflow:'hidden'}}><Img src={src(ep,s.img)} style={{...st,filter:u>1?`blur(${u*.5}px)`:'none'}}/><Shade k="unten"/><svg width="1920" height="1080" style={fill}>{ring(a,p<.35&&f>6)}{ring(b,p>.9&&!h)}
+ return <div style={{...fill,background:C.schwarz,overflow:'hidden'}}><Img src={src(ep,s.img)} style={{...st,filter:u>1?`blur(${u*1.7}px)`:'none'}}/><Shade k="unten"/><svg width="1920" height="1080" style={fill}>{ring(a,p<.35&&f>6)}{ring(b,p>.9&&!h)}
  {h&&<Heli x={b[0]+40+k*k*620} y={b[1]-90-k*190-Math.sin(f*.12)*8} g={.55+.55*k} f={f}/>}</svg><Texte s={s} f={f}/><Credit m={{...m,motiv:(h?'Hubschrauber: Grafik. ':'')+m.motiv}}/></div>;
 }
 // gericht: Schema eines Verhandlungsraums. Zwei Gestalten hinter einem Tisch, ab cue leer sind die Stuehle leer und das Licht geht aus.
