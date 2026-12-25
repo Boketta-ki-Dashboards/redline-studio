@@ -1,0 +1,378 @@
+{
+ "gruppe": {
+  "motiv": "Deutsche und britische Soldaten, Ploegsteert, Belgien",
+  "datum": "25.12.1914",
+  "urheber": "Imperial War Museum",
+  "urheberOriginal": "Imperial War Museum",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Weihachtsfriede.jpg",
+  "datei": "Weihachtsfriede.jpg",
+  "credit": "http://www.wdr5.de/sendungen/zeitzeichen/frieden114.html",
+  "file": "truce_kopf",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.35,
+   "width": 1900,
+   "mask": "gruppe.png"
+  }
+ },
+ "treffen": {
+  "motiv": "Deutsche und britische Soldaten im Niemandsland",
+  "datum": "25.12.1914",
+  "urheber": "Harold B. Robson / IWM Q 50719",
+  "urheberOriginal": "Harold Burge Robson",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg",
+  "datei": "Christmas Truce 1914 IWM Q 50719.jpg",
+  "credit": "This photograph Q 50719 comes from the collections of the Imperial War Museums.",
+  "file": "truce_gruppe",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.25,
+   "width": 1920
+  }
+ },
+ "feld": {
+  "motiv": "Niemandsland: Soldaten begraben Gefallene",
+  "datum": "25.12.1914",
+  "urheber": "IWM Q 50720",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:The_Christmas_Truce_on_the_Western_Front,_1914_Q50720.jpg",
+  "datei": "The Christmas Truce on the Western Front, 1914 Q50720.jpg",
+  "credit": "http://media.iwm.org.uk/iwm/mediaLib//11/media-11160/large.jpg This photograph Q 50720 comes from the collections of the Imperial War Museums.",
+  "file": "truce_feld",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700,
+   "crop": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  }
+ },
+ "offiziere": {
+  "motiv": "Britische und deutsche Offiziere im Niemandsland",
+  "datum": "25.12.1914",
+  "urheber": "IWM Q 50721",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:The_Christmas_Truce_on_the_Western_Front,_1914_Q50721.jpg",
+  "datei": "The Christmas Truce on the Western Front, 1914 Q50721.jpg",
+  "credit": "http://media.iwm.org.uk/iwm/mediaLib//348/media-348310/large.jpg This photograph Q 50721 comes from the collections of the Imperial War Museums.",
+  "file": "truce_off",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1600,
+   "crop": [
+    0,
+    0,
+    1,
+    0.92
+   ]
+  }
+ },
+ "zeichnung": {
+  "motiv": "Zeichnung des Weihnachtsfriedens",
+  "datum": "Januar 1915",
+  "urheber": "A. C. Michael",
+  "urheberOriginal": "A.C. Michael (1881-1965) [4]",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1914-es_kar%C3%A1csonyi_fegyversz%C3%BCnet.jpg",
+  "datei": "1914-es karácsonyi fegyverszünet.jpg",
+  "credit": "The Guardian [2] / [3]",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1800
+  }
+ },
+ "villiers": {
+  "motiv": "Zeichnung: ein Deutscher bringt einen Weihnachtsbaum",
+  "datum": "09.01.1915",
+  "urheber": "Frederic Villiers",
+  "urheberOriginal": "Frederic Villiers (1851–1922)",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_by_Frederic_Villiers.jpg",
+  "datei": "Christmas Truce by Frederic Villiers.jpg",
+  "credit": "https://bshistorian.files.wordpress.com/2013/12/christmas-truce.jpg",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.8,
+   "width": 1700
+  }
+ },
+ "zeitung": {
+  "motiv": "Englischer Zeitungsbericht",
+  "datum": "Winter 1914/15",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:ChristmasTruce.jpg",
+  "datei": "ChristmasTruce.jpg",
+  "credit": "Unknown UK newspaper",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1700,
+   "crop": [
+    0.045,
+    0.05,
+    0.93,
+    1
+   ]
+  }
+ },
+ "weihnacht": {
+  "motiv": "Weihnachten deutscher Soldaten",
+  "datum": "1914",
+  "urheber": "Bain News Service",
+  "urheberOriginal": "Bain News Service, publisher",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:German_soldier%27s_Christmas_LCCN2014698374.jpg",
+  "datei": "German soldier's Christmas LCCN2014698374.jpg",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014698374 Image download: https://cdn.loc.gov/service/pnp/ggbain/18300/18338v.jpg Original url: https://www.loc.gov/pictures/item/2014698374/",
+  "file": "weihnacht_de",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "local": 0.35,
+   "width": 1920,
+   "crop": [
+    0.035,
+    0.06,
+    0.92,
+    0.95
+   ]
+  }
+ },
+ "bunker": {
+  "motiv": "Deutsche Soldaten mit Weihnachtsbaum, Argonnen",
+  "datum": "Dezember 1914",
+  "urheber": "unbekannt / Spaarnestad",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Soldaten_vieren_kerstmis_met_een_kerstboom_met_brandende_kaarsjes_in_een_bomvrije_stelling_in_het,_SFA001018674.jpg",
+  "datei": "Soldaten vieren kerstmis met een kerstboom met brandende kaarsjes in een bomvrije stelling in het, SFA001018674.jpg",
+  "credit": "https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA001018674&searchtype=0#ctr-thumbnails",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.8,
+   "local": 0.35,
+   "width": 1920
+  }
+ },
+ "draht": {
+  "motiv": "Deutsche Soldaten am Drahtverhau",
+  "datum": "1914 bis 1918",
+  "urheber": "Bain News Service",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Germans_fixing_barbed_wire_tangle.jpg",
+  "datei": "Germans fixing barbed wire tangle.jpg",
+  "credit": "https://picryl.com/media/germans-fixing-barbed-wire-tangle-653a95",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700,
+   "crop": [
+    0.03,
+    0.06,
+    0.965,
+    0.95
+   ]
+  }
+ },
+ "aisne": {
+  "motiv": "Deutscher Schützengraben an der Aisne",
+  "datum": "um 1914",
+  "urheber": "Bain News Service",
+  "urheberOriginal": "Bain News Service (publisher)",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:German_trenches_on_the_aisne.jpg",
+  "datei": "German trenches on the aisne.jpg",
+  "credit": "Library of Congress",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920,
+   "crop": [
+    0,
+    0.05,
+    1,
+    1
+   ]
+  }
+ },
+ "schuetzen": {
+  "motiv": "Deutscher Schützengraben, belgische Grenze",
+  "datum": "um 1914",
+  "urheber": "Underwood & Underwood",
+  "urheberOriginal": "Underwood & Underwood",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:German_troops_on_the_Belgian_frontier_HD-SN-99-02292.JPEG",
+  "datei": "German troops on the Belgian frontier HD-SN-99-02292.JPEG",
+  "credit": "Downloaded from http://www.dodmedia.osd.mil/DVIC_View/Still_Details.cfm?SDAN=HDSN9902292&JPGPath=/Assets/Still/1999/DoD/HD-SN-99-02292.JPG",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "hussars": {
+  "motiv": "Britischer Schützengraben, Zillebeke",
+  "datum": "Januar 1915",
+  "urheber": "Thomas T. Pitman / IWM Q 51194",
+  "urheberOriginal": "Pitman, Thomas Tait (Photographer)",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Xi_Hussars_on_the_Western_Front_1914-1915_Q51194.jpg",
+  "datei": "Xi Hussars on the Western Front 1914-1915 Q51194.jpg",
+  "credit": "http://media.iwm.org.uk/iwm/mediaLib//10/media-10736/large.jpg This photograph Q 51194 comes from the collections of the Imperial War Museums.",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "local": 0.3,
+   "width": 1700,
+   "crop": [
+    0,
+    0.02,
+    1,
+    0.93
+   ]
+  }
+ },
+ "cameron": {
+  "motiv": "Britischer Schützengraben, Nordfrankreich",
+  "datum": "22.02.1915",
+  "urheber": "Robert C. Money / IWM Q 51587",
+  "urheberOriginal": "Robert Cotton Money",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1st_Battalion_Cameronians_(scottish_Rifles)_on_the_Western_Front,_1914_-_1915_Q51587.jpg",
+  "datei": "1st Battalion Cameronians (scottish Rifles) on the Western Front, 1914 - 1915 Q51587.jpg",
+  "credit": "http://media.iwm.org.uk/iwm/mediaLib//10/media-10718/large.jpg This photograph Q 51587 comes from the collections of the Imperial War Museums.",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.9,
+   "local": 0.3,
+   "width": 1700
+  }
+ },
+ "gans": {
+  "motiv": "Britische Soldaten braten Weihnachtsgänse",
+  "datum": "30.12.1914",
+  "urheber": "britische Wochenzeitung",
+  "urheberOriginal": "Various (Periodical)",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Wn21-44.jpg",
+  "datei": "Wn21-44.jpg",
+  "credit": "Image Processed by Distributed Proofreaders as part of the e-book creation process for Project Gutenberg e-book Illustrated War News - Part 21",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700
+  }
+ },
+ "dose": {
+  "motiv": "Weihnachtsdose für britische Soldaten",
+  "datum": "1914",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Europeana staff photographer",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Tabati%C3%A8re_offerte_lors_du_No%C3%ABl_1914.jpg",
+  "datei": "Tabatière offerte lors du Noël 1914.jpg",
+  "credit": "http://www.europeana1914-1918.eu/en/contributions/12410",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1700
+  }
+ },
+ "ball": {
+  "motiv": "Historischer Lederball, J. Salter & Son, London (Symbolbild)",
+  "datum": "o. J.",
+  "urheber": "CarlosVdeHabsburgo",
+  "urheberOriginal": "CarlosVdeHabsburgo",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bal%C3%B3n_J._Salter_and_Son.jpg",
+  "datei": "Balón J. Salter and Son.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.62,
+   "local": 0.7,
+   "clip": [
+    2,
+    72
+   ],
+   "width": 1000,
+   "mask": "ball.png",
+   "crop": [
+    0.10640625000000001,
+    0.1638255033557047,
+    0.931875,
+    0.8636912751677852
+   ],
+   "maskClip": [
+    0.4,
+    0.8
+   ]
+  }
+ }
+}

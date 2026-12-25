@@ -9,7 +9,7 @@ export function jpegSize(p){const b=readFileSync(p);let i=2;while(i<b.length){co
 export function load(dir){
  const j=n=>JSON.parse(readFileSync(`${dir}/${n}.json`,'utf8'));
  const w=existsSync(`${dir}/words.json`)?j('words'):{words:[],sentences:[]};
- return {name:basename(dir),beatmap:j('beatmap'),words:w.words,sentences:w.sentences,scenes:j('scenes'),...(existsSync(`${dir}/karte.json`)?{karte:j('karte')}:{}),media:Object.fromEntries(Object.entries(j('media')).map(([k,m])=>[k,{motiv:m.motiv,datum:m.datum,urheber:m.urheber,lizenz:m.lizenz,...jpegSize(`${dir}/media/${k}.jpg`)}]))};
+ return {name:basename(dir),beatmap:j('beatmap'),words:w.words,sentences:w.sentences,scenes:j('scenes'),...(existsSync(`${dir}/karte.json`)?{karte:j('karte')}:{}),...(existsSync(`${dir}/stil.json`)?{stil:j('stil')}:{}),media:Object.fromEntries(Object.entries(j('media')).map(([k,m])=>[k,{motiv:m.motiv,datum:m.datum,urheber:m.urheber,lizenz:m.lizenz,...jpegSize(`${dir}/media/${k}.jpg`)}]))};
 }
 if(process.argv[1]?.endsWith('build-episode.mjs')&&process.argv[2]){
  const dir=waehle(process.argv[2]),ep=load(dir),s=resolve(ep);

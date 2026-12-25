@@ -20,7 +20,7 @@ const S={
  paket:()=>{
   const z=`out/redline-${name}`;rmSync(z,{recursive:true,force:true});mkdirSync(z,{recursive:true});
   for(const [von,nach] of [[film,name+'.mp4'],[`${dir}/cover.png`,'cover.png'],[`${dir}/VEROEFFENTLICHUNG.md`,'VEROEFFENTLICHUNG.md'],[`${dir}/QUELLEN.md`,'QUELLEN.md']]){if(!existsSync(von)) throw Error('Fehlt: '+von);copyFileSync(von,`${z}/${nach}`);}
-  writeFileSync(z+'/caption.txt',caption(dir));console.log('Paket fertig:',z);
+  writeFileSync(z+'/caption.txt',caption(dir));mkdirSync(`out/kontrolle/${name}`,{recursive:true});if(existsSync(dir+'/DRAMATURGIE.md')) copyFileSync(dir+'/DRAMATURGIE.md',`out/kontrolle/${name}/DRAMATURGIE.md`);console.log('Paket fertig:',z);
  }};
 console.log(`Folge ${nummer(dir)}: ${name}`);
 for(const k of Object.keys(S)) if(!nur||nur.includes(k)){console.log('\n==',k);S[k]();}

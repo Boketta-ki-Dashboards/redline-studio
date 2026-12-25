@@ -1,0 +1,10 @@
+{
+ "hinweis": "Drei Erzaehlformate. Eine Folge waehlt ihres in episodes/<folge>/stil.json mit format. Ohne stil.json gilt standard. sekunden ist der Zielwert des Informationsteils, von und bis die Grenzen der Pruefung. Das Markenoutro kommt immer obendrauf.",
+ "standard": "doku",
+ "outroBeats": 6,
+ "formate": {
+  "short": {"name": "REDLINE SHORT", "sekunden": 30, "beats": 73, "von": 26, "bis": 34, "aufbau": ["0-3 s außergewöhnliche Aussage", "3-10 s Kontext", "10-22 s überraschende Entwicklung", "22-30 s Auflösung"]},
+  "story": {"name": "REDLINE STORY", "sekunden": 45, "beats": 109, "von": 41, "bis": 49, "aufbau": ["0-4 s außergewöhnlicher Einstieg", "4-10 s Einordnung", "10-20 s Entwicklung", "20-32 s Wendepunkt", "32-40 s Auflösung", "40-45 s Schlussaussage"]},
+  "doku": {"name": "REDLINE DOKU", "sekunden": 60, "beats": 145, "von": 50, "bis": 66, "aufbau": ["wie Folge 001 bis 003, siehe docs/WATCHTIME.md"]}
+ }
+}

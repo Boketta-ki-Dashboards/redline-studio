@@ -7,6 +7,7 @@ import {alle,naechste,nummer,waehle} from './scripts/folgen.mjs';
 import {caption,pruefe} from './scripts/caption.mjs';
 import {ZONE,bandkante,titelblock} from './src/doc/cover-layout.mjs';
 import {breite} from './src/doc/satz.mjs';
+import {FORMATE,stil} from './scripts/formate.mjs';
 for(let n=0;n<1000;n++){
  assert.equal(beatAt(at(n)),n);
  assert.equal(beatAt(at(n+1)-1),n);
@@ -21,12 +22,15 @@ for(const d of readdirSync('episodes')){
  assert.ok(Math.abs(b.musicOffset-b.firstBeat-b.startBeat*60/b.bpm)<1e-5,'Offset genau einmal');
  assert.equal(S[0].from,0);assert.equal(S.at(-1).to,b.durationInFrames);
  S.forEach((s,i)=>{if(i) assert.equal(S[i-1].to,s.from);
-  for(const k of [s.img,s.left,s.right,s.type==='bruch'&&s.hinten,...(s.shots||[]).map(q=>q[0])].filter(Boolean)){assert.ok(ep.media[k],s.id+': '+k+' ohne Nachweis');assert.ok(existsSync(`${dir}/media/${k}.jpg`),k);}});
+  for(const k of [s.img,s.left,s.right,s.links&&s.rechts&&s.type==='gegen'&&s.links,s.type==='gegen'&&s.rechts,s.type==='gegen'&&s.mitte,s.ball0,s.ball?.img,s.type==='bruch'&&s.hinten,...(s.shots||[]).map(q=>q[0])].filter(Boolean)){assert.ok(ep.media[k],s.id+': '+k+' ohne Nachweis');assert.ok(existsSync(`${dir}/media/${k}.jpg`),k);}});
  S.slice(1).forEach((s,i)=>assert.ok(!(s.type==='card'&&S[i].type==='card'&&!!s.dark===!!S[i].dark),'Zwei gleiche Schriftkarten hintereinander: '+s.id));
  for(const s of S) for(const c of s.cuts) if(c.img) assert.ok(ep.media[c.img],s.id+': '+c.img+' ohne Nachweis');
  // Tempo: hoechstens 1,5 s ohne Schnitt, neues Wort oder Hintergrundwechsel (Karten wechseln alle zwei Beats selbst)
- for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
+ for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz','gegen','front','strahl'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
   e.slice(1).forEach((x,i)=>assert.ok(x-e[i]<=1.5*b.fps,s.id+': '+((x-e[i])/b.fps).toFixed(2)+' s ohne Wechsel'));}
+ // Format: Laenge passt zum gewaehlten Format, das Outro ist nie mitgezaehlt. Ab Folge 4 steht ab Bild 1 ein Motiv, und in den ersten zwei Sekunden passiert etwas
+ const st=stil(dir);assert.ok(b.duration>=st.vorgabe.von&&b.duration<=st.vorgabe.bis,`${d}: ${b.duration} s passt nicht zu ${st.vorgabe.name}`);
+ if(nummer(d)>=4){assert.ok(existsSync(dir+'/stil.json'),'stil.json fehlt: '+d);assert.ok(!['card','datum','tage','wochen','list'].includes(S[0].type),'Einstieg braucht ein Motiv, keine Texttafel: '+d);assert.ok(ep.words[0].t<.6,'Sprache setzt zu spaet ein: '+d);assert.ok(S[0].cuts.some(c=>c.f<=2*b.fps)||S[0].frames<=2*b.fps||S[0].type==='gegen','Kein Wechsel in den ersten zwei Sekunden: '+d);}
  for(const m of Object.values(ep.media)) assert.ok(m.urheber&&m.lizenz&&m.datum,'Nachweis unvollstaendig');
  const last=ep.words.at(-1);
  if(b.outroBeats){ // Informationsteil und Outro getrennt: Sprache endet im Informationsteil, das Outro dauert 1,5 bis 2,5 s und kommt obendrauf
@@ -43,8 +47,9 @@ for(const d of alle()){
  const c=JSON.parse(readFileSync(`episodes/${d}/cover.json`)),m=JSON.parse(readFileSync(`episodes/${d}/media.json`));
  assert.ok(c.titel.length&&m[c.bild]?.urheber,'cover.json '+d);assert.ok(existsSync(`episodes/${d}/cover.png`),'Titelbild fehlt: '+d);
  // Sicherheitszonen: Titel frei von Aufrufanzeige, Rand und Band
- const T=titelblock(c.titel),band=c.figur.band??T.band;
- assert.ok(T.unten<=1470&&T.unten<ZONE.anzeige.y-60,'Titel zu tief '+d);
+ const T=titelblock(c.titel,nummer(d)),band=c.figur.band??T.band;
+ for(const x of c.extra||[]) assert.ok(m[x.bild]?.urheber&&existsSync(`episodes/${d}/media/${x.bild}.cut.webp`),'Cover-Motiv ohne Nachweis: '+x.bild);
+ assert.ok(T.unten<=(nummer(d)>=4?1380:1470)&&T.unten<ZONE.anzeige.y-60,'Titel zu tief '+d);
  for(const z of T.zeilen){assert.ok(z.H<=230.01,'Zeile zu hoch '+d);assert.ok(ZONE.links+breite(z.t)*z.q<=ZONE.links+ZONE.breite+1,'Zeile zu breit '+d);}
  assert.ok(bandkante(band,ZONE.links,true)<T.oben,'Band beruehrt den Titel '+d);assert.ok(bandkante(band,1010,false)>474,'Band beruehrt das Logo '+d);
  if(nummer(d)>1){const t=caption('episodes/'+d);assert.equal(readFileSync(`episodes/${d}/caption.txt`,'utf8'),t,'caption.txt weicht ab: npm run caption');assert.deepEqual(pruefe(t).fehler,[],'Beschreibung '+d);
@@ -54,3 +59,7 @@ assert.equal(waehle('2'),'episodes/002-juliane-koepcke');assert.equal(waehle('ep
 assert.throws(()=>waehle('99'));assert.throws(()=>waehle('../x'));
 assert.throws(()=>cue('w:Nirgends',{words:[]}));
 assert.ok(!JSON.parse(readFileSync('voices/erzaehler-doku.json')).name.includes('Adam'));
+// Drei Formate, Folge 1 bis 3 laufen ohne stil.json weiter wie bisher
+assert.deepEqual(Object.values(FORMATE).map(f=>f.sekunden),[30,45,60]);for(const f of Object.values(FORMATE)) assert.ok(Math.abs(f.beats*60/145.02-f.sekunden)<.5,f.name);
+for(const n of [1,2,3]){const s=stil(waehle(String(n)));assert.equal(s.format,'doku');assert.equal(s.akzent,null);assert.equal(s.linie,false);assert.equal(titelblock(['A'],n).unten,1470);}
+assert.equal(stil(waehle('4')).format,'story');assert.equal(titelblock(['A'],4).unten,1380);

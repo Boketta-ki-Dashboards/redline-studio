@@ -1,0 +1,137 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Sie sollten sich gegenseitig erschießen.",
+   "spoken": "Sie sollten sich gegenseitig erschießen.",
+   "a": 0.0,
+   "b": 2.0,
+   "gap": 0.12
+  },
+  {
+   "text": "Stattdessen spielten sie Fußball.",
+   "spoken": "Stattdessen spielten sie Fußball.",
+   "a": 2.33,
+   "b": 4.195,
+   "gap": 0.26
+  },
+  {
+   "text": "Weihnachten 1914.",
+   "spoken": "Weihnachten neunzehnhundertvierzehn.",
+   "a": 5.115,
+   "b": 7.22,
+   "gap": 0.4,
+   "snap": 0.5
+  },
+  {
+   "text": "An der Westfront liegen sich Deutsche und Briten in Schützengräben gegenüber.",
+   "spoken": "An der Westfront liegen sich Deutsche und Briten in Schützengräben gegenüber.",
+   "a": 7.805,
+   "b": 11.885,
+   "gap": 0.26
+  },
+  {
+   "text": "An Heiligabend stimmen deutsche Soldaten Weihnachtslieder an.",
+   "spoken": "An Heiligabend stimmen deutsche Soldaten Weihnachtslieder an.",
+   "a": 12.395,
+   "b": 15.74,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Von drüben kommen Grüße zurück.",
+   "spoken": "Von drüben kommen Grüße zurück.",
+   "a": 16.25,
+   "b": 18.12,
+   "gap": 0.24
+  },
+  {
+   "text": "Am Morgen verlassen sie ihre Gräben.",
+   "spoken": "Am Morgen verlassen sie ihre Gräben.",
+   "a": 18.675,
+   "b": 20.595,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Im Niemandsland geben sich Feinde die Hand.",
+   "spoken": "Im Niemandsland geben sich Feinde die Hand.",
+   "a": 21.15,
+   "b": 23.57,
+   "gap": 0.24
+  },
+  {
+   "text": "Sie tauschen Geschenke.",
+   "spoken": "Sie tauschen Geschenke.",
+   "a": 23.97,
+   "b": 25.07,
+   "gap": 0.26
+  },
+  {
+   "text": "Sie begraben ihre Toten.",
+   "spoken": "Sie begraben ihre Toten.",
+   "a": 25.525,
+   "b": 26.99,
+   "gap": 0.26
+  },
+  {
+   "text": "Und der Brite William Eve notiert in sein Tagebuch:",
+   "spoken": "Und der Brite William Ihv notiert in sein Tagebuch:",
+   "a": 27.59,
+   "b": 30.565,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Fußball gespielt.",
+   "spoken": "Fußball gespielt.",
+   "a": 31.025,
+   "b": 32.065,
+   "gap": 0.22
+  },
+  {
+   "text": "Kein einziger Schuss.",
+   "spoken": "Kein einziger Schuss.",
+   "a": 32.3,
+   "b": 33.685,
+   "gap": 0.28
+  },
+  {
+   "text": "Ein Corporal schreibt seinen Eltern: Ich habe mitgespielt.",
+   "spoken": "Ein Corporal schreibt seinen Eltern: Ich habe mitgespielt.",
+   "a": 34.18,
+   "b": 37.63,
+   "gap": 0.34
+  },
+  {
+   "text": "Doch der Frieden gilt nur an einzelnen Abschnitten.",
+   "spoken": "Doch der Frieden gilt nur an einzelnen Abschnitten.",
+   "a": 38.225,
+   "b": 40.93,
+   "gap": 0.4,
+   "snap": 0.5
+  },
+  {
+   "text": "Anderswo wird weiter geschossen.",
+   "spoken": "Anderswo wird weiter geschossen.",
+   "a": 41.265,
+   "b": 43.01,
+   "gap": 0.22
+  },
+  {
+   "text": "Die Führung verbietet solche Treffen.",
+   "spoken": "Die Führung verbietet solche Treffen.",
+   "a": 43.375,
+   "b": 45.305,
+   "gap": 0.26
+  },
+  {
+   "text": "Und der Krieg dauert noch fast vier Jahre.",
+   "spoken": "Und der Krieg dauert noch fast vier Jahre.",
+   "a": 45.795,
+   "b": 48.31,
+   "gap": 0.42,
+   "snap": 0.5
+  }
+ ]
+}

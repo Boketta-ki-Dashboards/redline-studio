@@ -12,7 +12,8 @@ Gilt für jede neue Dokumentationsfolge. Ein starker Anfang reicht nicht, der Fi
 
 - Sofort mit dem Inhalt anfangen. Keine Begrüßung, kein Intro, kein Logo am Anfang.
 - Die stärkste Aussage kommt in den ersten Sekunden, die zentrale Frage kurz danach.
-- Etwa alle 7 bis 12 Sekunden prüfen, ob ein natürlicher Spannungsimpuls da ist. Das ist ein Richtwert, kein Raster. Genauigkeit und Natürlichkeit gehen vor.
+- Ab Folge 4: In den ersten zwei Sekunden muss der Gegensatz der Geschichte auch ohne Ton zu verstehen sein. Motiv ab Bild 0, eine Schlagzeile, der stärkste Satz. Keine zweite Eröffnung danach.
+- Etwa alle 7 bis 12 Sekunden prüfen, ob ein natürlicher Spannungsimpuls da ist (im Format story alle 6 bis 10). Das ist ein Richtwert, kein Raster. Genauigkeit und Natürlichkeit gehen vor.
 - Offene Fragen Schritt für Schritt auflösen. Neue Fragen entstehen aus dem, was gerade erklärt wurde.
 - Keine Wiederholungen, kein Strecken, keine leeren Ankündigungen wie „Das glaubst du nie“.
 - Im Informationsteil nie zum Folgen auffordern. Das übernimmt allein das Markenoutro.
@@ -26,4 +27,16 @@ Gilt für jede neue Dokumentationsfolge. Ein starker Anfang reicht nicht, der Fi
 3. Abschnitte ohne neue Frage, neue Information oder Auflösung umschreiben oder streichen.
 4. Erst dann vertonen. Danach die Zeiten in der Übersicht nachziehen.
 
-Vorbild: episodes/002-juliane-koepcke/DRAMATURGIE.md
+Vorbilder: episodes/002-juliane-koepcke/DRAMATURGIE.md (doku), episodes/004-weihnachtsfrieden/DRAMATURGIE.md (story)
+
+## Aufbau nach Format
+
+- **short, 30 s:** 0–3 außergewöhnliche Aussage, 3–10 Kontext, 10–22 überraschende Entwicklung, 22–30 Auflösung.
+- **story, 45 s:** 0–4 Einstieg, 4–10 Einordnung, 10–20 Entwicklung, 20–32 Wendepunkt, 32–40 Auflösung, 40–45 Schlussaussage.
+- **doku, 60 s:** wie Folge 1 bis 3.
+
+Das sind Richtwerte. Die Längen stehen in config/formate.json.
+
+## Was die Zahlen bisher sagen
+
+Folge 3 (63,8 s, 298 Aufrufe): im Schnitt 20,5 s gesehen, also 32 %, knapp 6 % bis zum Ende, größter Verlust bei Sekunde 2, danach flache Kurve. 64 % der Aufrufe kamen aus der Suche. Die Stichprobe ist klein, das ist eine Arbeitshypothese und kein Beweis. Folgerungen: Einstieg verdichten, kürzere Formate erproben, Beschreibung suchbar schreiben. Nicht gefolgert: ein anderer Schnittstil.

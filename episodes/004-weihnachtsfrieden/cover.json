@@ -1,0 +1,27 @@
+{
+ "titel": [
+  "FUSSBALL",
+  "MIT DEM",
+  "FEIND"
+ ],
+ "akzent": 0,
+ "bild": "gruppe",
+ "figur": {
+  "x": -520,
+  "y": 136,
+  "w": 1422,
+  "schultern": false,
+  "stern": 440,
+  "schnitt": "polygon(0 0,91% 0,91% 44%,87.5% 47%,87.5% 60%,100% 64%,100% 100%,0 100%)"
+ },
+ "extra": [
+  {
+   "bild": "ball",
+   "name": "Ball",
+   "x": 640,
+   "y": 1010,
+   "w": 370,
+   "dreh": -14
+  }
+ ]
+}

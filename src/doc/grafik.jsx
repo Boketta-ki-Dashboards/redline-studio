@@ -1,7 +1,8 @@
-import React from 'react';
+import React,{useContext} from 'react';
 import {Img,random,staticFile,useCurrentFrame} from 'remotion';
-import {Bg,Big,C,Credit,HEAD,PULS,Sub,ease,fill,lin,mixCam,place,usePuls} from './look.jsx';
+import {Bg,Big,C,Credit,HEAD,PULS,Sub,Takt,ease,fill,lin,mixCam,place,usePuls,useStil} from './look.jsx';
 import {Regen,Shade,Texte,note,src,take} from './scenes.jsx';
+import {RedLine,drehlinie} from './RedLine.jsx';
 // Sachliche Grafikszenen. Alles hier ist gezeichnet und im Bild als Grafik gekennzeichnet, nichts davon gibt sich als Archivbild aus.
 const NB='#1d0609',LAND='#c81613';
 const Flieger=({x,y,w=150,r=0,farbe=C.weiss})=><g transform={`translate(${x} ${y}) rotate(${r}) scale(${w/100})`}><path fill={farbe} d="M50 0C50 -4 44 -5 38 -5H10L-12 -40H-20L-9 -5H-32L-42 -16H-48L-43 0L-48 16H-42L-32 5H-9L-20 40H-12L10 5H38C44 5 50 4 50 0Z"/></g>;
@@ -106,4 +107,41 @@ export function Gericht({s}){
 export function Bilanz({s}){
  const f=useCurrentFrame(),{e}=usePuls(),a=s.cues.voll<3?s.n:lin(f,2,s.cues.voll,0,s.n),u=s.cues.unten??1e9,b=f>=u?Math.min(s.m,1+Math.floor((f-u)/7)):0,w=1752/s.n;
  return <div style={fill}><Bg dark kind="leer"/><div style={{...fill,transform:`scale(${(1+.025*f/s.frames)*(1+.012*e)})`}}>{Array.from({length:s.n},(_,i)=>i<a&&<div key={i} style={{position:'absolute',left:84+i*w,top:430,width:w-10,height:96,background:f>=u?'#6d0d10':C.rot}}/>)}{Array.from({length:b},(_,i)=><div key={'b'+i} style={{position:'absolute',left:84+i*w,top:900,width:w-10,height:96,background:C.weiss,transform:`scale(${i===b-1?1+.14*e:1})`}}/>)}</div><Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
+}
+// Lage im Beat: 0 auf dem Schlag, gegen 1 kurz vor dem naechsten
+function usePhase(){const c=useContext(Takt),a=c.from+useCurrentFrame();let k=0;while(k+1<c.frames.length&&c.frames[k+1]<=a) k++;const n=c.frames[k+1]??c.frames[k]+25;return Math.max(0,Math.min(1,(a-c.frames[k])/(n-c.frames[k])));}
+// Freigestellter Ball aus media.json. Liegt x, y in Bildmitte des Balls, g ist der Durchmesser.
+const Ball=({ep,img,x,y,g,r=0,druck=0})=>{const m=ep.media[img],h=g*m.h/m.w;return <><div style={{position:'absolute',left:x-g*.42,top:y+h*.36,width:g*.84,height:g*.2,borderRadius:'50%',background:'radial-gradient(ellipse,#000c,#0000 70%)'}}/><Img src={src(ep,img,true)} style={{position:'absolute',left:x-g/2,top:y-h/2,width:g,maxWidth:'none',transform:`scale(${1+druck*.1},${1-druck*.12}) rotate(${r}deg)`,transformOrigin:'50% 60%',filter:'drop-shadow(0 0 26px #0a0304)'}}/></>;};
+// Ball ueber jeder beliebigen Szene: "ball":{"img":"ball","von":[x,y],"nach":[x,y],"g":300,"bogen":300,"dreh":400,"ab":"cue","dauer":40}
+export function BallFlug({s,ep}){
+ const f=useCurrentFrame(),b=s.ball,a=b.ab?s.cues[b.ab]:0,p=lin(f,a,a+(b.dauer||s.frames),0,1),q=b.rollt?1-Math.pow(1-p,2):p;if(f<a) return null;
+ return <div style={fill}><Ball ep={ep} img={b.img} x={b.von[0]+(b.nach[0]-b.von[0])*q} y={b.von[1]+(b.nach[1]-b.von[1])*q-(b.bogen||0)*4*p*(1-p)} g={(b.g||300)*(1+((b.g2||b.g||300)/(b.g||300)-1)*q)} r={(b.dreh??360)*q}/></div>;
+}
+// gegen: zwei Seiten, dazwischen die rote Linie. ball springt auf dem Beat (still: liegt). Ab cue auf oeffnen sich die Seiten, die Linie dreht sich zur Verbindung und gibt s.mitte frei.
+export function Gegen({s,ep}){
+ const f=useCurrentFrame(),{e}=usePuls(),ph=usePhase(),c=take(s,f),st=useStil(),p=s.cues.auf===undefined?0:ease(lin(f,s.cues.auf,s.cues.auf+(s.dauer||26),0,1)),z=1+PULS.foto*e,seite=(k,cam,cp,dx,X0)=>{const m=ep.media[k],q=mixCam(cam[0],cam[1],c.p),B=1040,g=Math.max(B/m.w,1080/m.h)*q[2]*z,bw=m.w*g,bh=m.h*g,kl=(v,lo)=>Math.min(0,Math.max(lo,v)),a={position:'absolute',maxWidth:'none',width:bw,height:bh,left:X0+kl(B/2-q[0]*bw,B-bw),top:kl(540-q[1]*bh,1080-bh)};return <div style={{...fill,clipPath:cp,transform:`translateX(${dx}px)`}}><Img src={src(ep,k)} style={a}/></div>;};
+ const mm=s.mitte&&ep.media[s.mitte],mq=mm&&mixCam(s.mcam[0],s.mcam[1],f/s.frames),y0=s.bally||560,hub=s.still?0:(s.hub||150),yb=y0-hub*4*ph*(1-ph),dr=s.still?-12:f*3.1;
+ return <div style={{...fill,background:C.schwarz}}>{mm&&p>0&&<Img src={src(ep,s.mitte)} style={place(mm.w,mm.h,[mq[0],mq[1],mq[2]*z])}/>}
+ {p<1&&seite(c.links,c.lcam,'polygon(0 0,53.75% 0,46.4% 100%,0 100%)',-p*1080,0)}{p<1&&seite(c.rechts,c.rcam,'polygon(53.75% 0,100% 0,100% 100%,46.4% 100%)',p*1080,880)}
+ <div style={{...fill,background:'linear-gradient(180deg,#0a0304c8,#0a030433 40%,#0a030422 58%,#0a0304dd)',opacity:1-.35*p}}/>{s.shade&&<Shade k={s.shade}/>}
+ {st.linie&&<svg width="1920" height="1080" style={fill}><RedLine d={drehlinie(p,{y:p>0?560+p*(s.liniey?s.liniey-560:380):560})} w={18}/></svg>}
+ {s.ball0&&<Ball ep={ep} img={s.ball0} x={960+p*(s.ballx||0)} y={yb} g={s.ballg||330} r={dr} druck={s.still?0:Math.max(0,1-ph*7)}/>}
+ <Texte s={s} f={f}/><Credit m={p>.5&&mm?mm:{...ep.media[c.links],motiv:'Montage'+(s.ball0?', Ball: '+ep.media[s.ball0].urheber+', '+ep.media[s.ball0].lizenz:'')+'. '+ep.media[c.links].motiv}}/></div>;
+}
+// front: Karte aus scripts/map-front.py. sicht nennt Anfangs- und Endausschnitt, cues: los, da (Kamera), linie (Front zeichnet sich), abschnitt (hervorgehobener Teil), aus (Abschnitt erlischt)
+export function Front({s,ep}){
+ const f=useCurrentFrame(),{e}=usePuls(),st=useStil(),k=ep.karte,[A,B]=s.sicht.map(n=>k.sicht[n]),p=ease(lin(f,s.cues.los??0,s.cues.da,0,1)),q=mixCam(A,B,p),z=q[2]*(1+.03*f/s.frames)*(1+.012*e),X=s.x||1180,Y=540,T=([x,y])=>[X+(x-q[0])*z,Y+(y-q[1])*z],P=a=>'M'+a.map(o=>T(o).map(v=>v.toFixed(1)).join(' ')).join('L');
+ const l=ease(lin(f,s.cues.linie??0,(s.cues.linie??0)+(s.ldauer||44),0,1)),ab=s.cues.abschnitt===undefined?0:ease(lin(f,s.cues.abschnitt,s.cues.abschnitt+16,0,1)),aus=s.cues.aus===undefined?0:lin(f,s.cues.aus,s.cues.aus+14,0,1);
+ return <div style={{...fill,background:'#100406'}}><svg width="1920" height="1080" style={fill}><g transform={`translate(${X-q[0]*z} ${Y-q[1]*z}) scale(${z})`}><path d={k.land} fill="#5d0b0e" stroke="#c81613" strokeWidth={3/z}/></g>
+ {s.fertig?<RedLine d={P(k.front)} w={12} puls={false}/>:<RedLine d={P(k.front)} p={l} w={12} puls={false}/>}{ab>0&&aus<1&&<g opacity={1-aus}><RedLine d={P(k.abschnitt)} p={ab} w={26} farbe={st.akzent||C.weiss}/></g>}
+ {(s.orte||[]).map(n=>{const o=T(k.orte[n]);return <g key={n} opacity={p>.55?1:0}><circle cx={o[0]} cy={o[1]} r={12*(1+.1*e)} fill={C.weiss} stroke={C.schwarz} strokeWidth="5"/><text x={o[0]+26} y={o[1]+16} fontFamily={HEAD} fontWeight="900" fontSize="62" fill={C.weiss} stroke="#0a0304" strokeWidth="9" paintOrder="stroke">{n}</text></g>;})}
+ {(s.laender||[]).map(n=>{const o=T(k.laender[n]);return <text key={n} x={o[0]} y={o[1]} textAnchor="middle" fontFamily={HEAD} fontWeight="700" fontSize="58" letterSpacing="5" fill="#e98b78" opacity={.8*Math.min(1,p*2)}>{n}</text>;})}</svg>
+ <div style={{...fill,background:'linear-gradient(90deg,#0a0304d8,#0a030455 42%,transparent 60%)'}}/><Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
+}
+// strahl: die rote Linie als Zeitstrahl von s.von bis s.bis (Jahre), Beschriftung links und rechts
+export function Strahl({s,ep}){
+ const f=useCurrentFrame(),{e}=usePuls(),J=Array.from({length:s.bis-s.von+1},(_,i)=>s.von+i),a=[200,1720],p=ease(lin(f,s.cues.los??0,s.cues.da,0,1)),x=i=>a[0]+(a[1]-a[0])*i/(J.length-1),m=s.img&&ep.media[s.img],q=m&&mixCam(s.cam[0],s.cam[1],f/s.frames);
+ return <div style={{...fill,background:C.schwarz}}>{m?<Img src={src(ep,s.img)} style={{...place(m.w,m.h,[q[0],q[1],q[2]*(1+PULS.foto*e)]),filter:'brightness(.27) saturate(1.7)'}}/>:<Bg dark kind="leer"/>}
+ <svg width="1920" height="1080" style={{...fill,transform:`scale(${1+.02*f/s.frames})`}}><path d={`M${a[0]} 800H${a[1]}`} stroke="#6d0d10" strokeWidth="10"/><RedLine d={`M${a[0]} 800H${a[1]}`} p={p} w={18}/>{J.map((j,i)=>{const an=p>=i/(J.length-1)-.01,ends=i===0||i===J.length-1;return <g key={j}><circle cx={x(i)} cy="800" r={(ends?24:15)*(1+(an?.12*e:0))} fill={an?C.weiss:'#6d0d10'} stroke={C.schwarz} strokeWidth="6"/><text x={x(i)} y={ends?905:890} textAnchor="middle" fontFamily={HEAD} fontWeight="900" fontSize={ends?104:70} fill={an?C.weiss:'#8f0c0f'}>{j}</text></g>;})}</svg>
+ {s.links&&<Sub t={s.links} x={200} y={690} size={62} style={{transform:'translateX(-24px)'}}/>}{s.rechts&&p>.97&&<Sub t={s.rechts} x={1120} y={690} size={62} style={{width:624,textAlign:'right'}}/>}<Texte s={s} f={f}/>{m?<Credit m={m}/>:<div style={note}>{s.note}</div>}</div>;
 }

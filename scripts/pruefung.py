@@ -12,7 +12,7 @@ def main(ep, film):
     ok = lambda n, w, b: P.append(dict(punkt=n, wert=w, ok=bool(b)))
     j = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-show_entries', 'stream=codec_type,codec_name,width,height,r_frame_rate,nb_read_packets,channels,sample_rate:format=duration', '-of', 'json', film], capture_output=True, check=True).stdout); v = next(s for s in j['streams'] if s['codec_type'] == 'video'); a = next((s for s in j['streams'] if s['codec_type'] == 'audio'), None)
     ok('Aufloesung und Bildrate', f"{v['width']} x {v['height']}, {v['r_frame_rate']}", (v['width'], v['height'], v['r_frame_rate']) == (1920, 1080, f'{fps}/1')); ok('Bilder', f"{v['nb_read_packets']} von {ganz}", int(v['nb_read_packets']) == ganz)
-    dauer = float(j['format']['duration']); ok('Gesamtdauer', f'{dauer:.2f} s', abs(dauer - ganz / fps) < .1); ok('Informationsteil', f'{info / fps:.2f} s', 50 <= info / fps <= 66)
+    dauer = float(j['format']['duration']); ok('Gesamtdauer', f'{dauer:.2f} s', abs(dauer - ganz / fps) < .1); K = json.loads(pathlib.Path('config/formate.json').read_text()); st = json.loads((ep / 'stil.json').read_text()) if (ep / 'stil.json').exists() else {}; fm = K['formate'][st.get('format', K['standard'])]; ok(f"Informationsteil, Format {fm['name']}", f'{info / fps:.2f} s', fm['von'] <= info / fps <= fm['bis'])
     if ganz > info: ok('Markenoutro', f'{(ganz - info) / fps:.2f} s', 1.5 <= (ganz - info) / fps <= 2.51)
     w = json.loads((ep / 'words.json').read_text())['words']; ok('Letztes Wort vor Ende des Informationsteils', f"{w[-1]['e']:.2f} s", w[-1]['e'] < info / fps); ok('Tonspur', f"{a['codec_name']}, {a['channels']} Kanaele" if a else 'fehlt', a)
     e = ff('-i', film, '-af', 'ebur128=peak=true', '-vn', '-f', 'null', '-').stderr.decode(); L = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', e)[-1]); pk = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', e)[-1]); ok('Lautheit', f'{L} LUFS', -16 < L < -12); ok('Spitzenpegel', f'{pk} dBFS', pk < 0)
@@ -28,8 +28,8 @@ def main(ep, film):
     D = np.abs(np.diff(F.astype(np.int16), axis=0)).mean((1, 2, 3)); still = max((len(q) for q in ''.join('x' if v < .02 else ' ' for v in D).split()), default=0); ok('Laengster Stillstand', f'{still} Bilder', still < 12)
     # Schnitte: an jedem geplanten Schnitt muss sich das Bild wirklich aendern
     n = subprocess.run(['node', '--input-type=module', '-e', "import {load} from './scripts/build-episode.mjs';import {resolve} from './src/doc/timeline.mjs';console.log(JSON.stringify(resolve(load(process.argv[1])).map(s=>[s.id,s.from,s.frames])))", str(ep)], capture_output=True, text=True, check=True).stdout; S = json.loads(n); tr = sum(D[f - 1] > 3 for _, f, _ in S[1:]); ok('Szenenwechsel im Bild', f'{tr} von {len(S) - 1}', tr >= len(S) - 2)
-    # Kontrollbilder: gleichmaessig verteilt, dazu Anfang, letzter Infosatz und Outro
-    B = sorted({0, 20, *(round(info * i / 20) for i in range(1, 20)), info - 8, *( [info + 2, info + (ganz - info) // 2, ganz - 2] if ganz > info else [ganz - 2])}); B = B[:24]
+    # Kontrollbilder: der Einstieg dicht (dort springen die meisten ab), dann feste Zeitpunkte, letzter Infosatz und Outro
+    B = sorted({round(t * fps) for t in (0, .5, 1, 1.5, 2, 3, 5, 10, 15, 20, 25, 30, 35, 42, 50, 55) if t * fps < info - 60} | {info - 60, info - 8} | ({info + 2, info + (ganz - info) // 2, ganz - 2} if ganz > info else {ganz - 2}))
     ff('-y', '-v', 'error', '-i', film, '-vf', "select='" + '+'.join(f'eq(n,{b})' for b in B) + "',scale=480:-1,tile=4x6:padding=4", '-fps_mode', 'passthrough', '-frames:v', '1', '-q:v', '3', str(aus / 'kontrollbilder.jpg'))
     c = ep / 'cover.png'
     if c.exists(): h = c.read_bytes()[16:24]; g = (int.from_bytes(h[:4], 'big'), int.from_bytes(h[4:], 'big')); ok('Titelbild', f'{g[0]} x {g[1]}', g == (1080, 1920))

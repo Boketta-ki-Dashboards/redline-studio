@@ -1,6 +1,7 @@
 """Beat-Map aus der Original-WAV: absolute Zeiten, keine gerundeten Beatlaengen.
 
-python3 scripts/beatmap.py --beats 148 --outro 6 --out episodes/<folge>/beatmap.json
+python3 scripts/beatmap.py --format story --out episodes/<folge>/beatmap.json   (short 30 s, story 45 s, doku 60 s, siehe config/formate.json)
+python3 scripts/beatmap.py --beats 148 --outro 6 --out episodes/<folge>/beatmap.json   (genaue Zahl der Beats, --beats geht vor)
 Zeit 0 der Folge ist genau der Schlag --start. Der WAV-Versatz steckt nur in musicOffset.
 """
 import argparse, json, pathlib
@@ -14,5 +15,7 @@ def build(start=0, beats=144, fps=60, outro=0):
     # beats, duration und durationInFrames beschreiben nur den Informationsteil. Das Outro kommt immer obendrauf.
     return {**d, 'outroBeats': outro, 'totalDuration': round(t(ges), 6), 'totalFrames': round(t(ges) * fps)} if outro else d
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('--start', type=int, default=0); p.add_argument('--beats', type=int, default=144); p.add_argument('--fps', type=int, default=60); p.add_argument('--outro', type=int, default=0, help='Beats des Markenoutros nach dem Informationsteil, ueblich 6'); p.add_argument('--out', required=True)
-    a = p.parse_args(); m = build(a.start, a.beats, a.fps, a.outro); pathlib.Path(a.out).write_text(json.dumps(m) + '\n'); print(m['durationInFrames'], 'Frames Information', m['duration'], 's, gesamt', m.get('totalDuration', m['duration']), 's, Musik ab', m['musicOffset'])
+    p = argparse.ArgumentParser(); p.add_argument('--start', type=int, default=0); p.add_argument('--beats', type=int); p.add_argument('--format', help='short, story oder doku'); p.add_argument('--fps', type=int, default=60); p.add_argument('--outro', type=int, default=0, help='Beats des Markenoutros nach dem Informationsteil, ueblich 6'); p.add_argument('--out', required=True)
+    a = p.parse_args(); K = json.loads((pathlib.Path(__file__).parent.parent / 'config/formate.json').read_text())
+    if a.format: a.beats = a.beats or K['formate'][a.format]['beats']; a.outro = a.outro or K['outroBeats']
+    m = build(a.start, a.beats or 144, a.fps, a.outro); pathlib.Path(a.out).write_text(json.dumps(m) + '\n'); print(m['durationInFrames'], 'Frames Information', m['duration'], 's, gesamt', m.get('totalDuration', m['duration']), 's, Musik ab', m['musicOffset'])

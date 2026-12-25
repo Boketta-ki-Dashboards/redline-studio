@@ -17,6 +17,9 @@ if(typeof document!=='undefined'){
 // zurueck auf die laufende Kamerafahrt. Die Eins jedes Taktes schlaegt staerker. PULS = Hub in Anteilen der Groesse.
 export const PULS={karte:.055,titel:.036,foto:.014};
 const VOR=2,TAU=4.2;
+// Stil der Folge aus episodes/<folge>/stil.json: akzent (z. B. #FFD600 oder null) und linie. color "akzent" faellt ohne Akzentfarbe auf Rot zurueck.
+export const Stil=createContext({akzent:null,linie:false});
+export const useStil=()=>useContext(Stil);
 export const Takt=createContext({from:0,frames:[0],masse:1});
 export function usePuls(){
  const c=useContext(Takt),a=c.from+useCurrentFrame();let k=0;
@@ -35,9 +38,9 @@ export function place(w,h,[cx,cy,z]){
 export const mixCam=(a,b,p)=>a.map((v,i)=>i===2?v*Math.pow(b[2]/v,p):v+(b[i]-v)*p);
 // Schlagzeile. pos: o = oben, m = Mitte, u = unten. Groesse passt sich an w und h an, size ist nur die Obergrenze.
 export function Big({lines,size,w,h,x=80,y,pos='o',align='left',color='rot',puls='titel',ab=0,style}){
- const f=useCurrentFrame(),{e}=usePuls(),{q,H,base}=satz({lines,size,w,h}),c=align==='center',top=y??(pos==='u'?1080-92-H:pos==='m'?(1080-H)/2:74);
+ const f=useCurrentFrame(),{e}=usePuls(),st=useStil(),{q,H,base}=satz({lines,size,w,h}),c=align==='center',top=y??(pos==='u'?1080-92-H:pos==='m'?(1080-H)/2:74);
  const g=(1+.03*(f-ab)/60)*(1+PULS[puls]*e)*(1+.07*Math.exp(-(f-ab)/3.2));
- return <div style={{position:'absolute',left:0,top,width:1920,height:H,transform:`scale(${g})`,transformOrigin:c?'50% 50%':`${x+320}px 50%`,fontFamily:HEAD,fontWeight:900,fontSize:q,lineHeight:1,letterSpacing:-q*.012,color:C[color]||color,whiteSpace:'pre',...style}}>{lines.map((l,i)=><div key={i} style={{position:'absolute',left:c?0:x,width:c?1920:undefined,textAlign:align,top:base[i]-q*.8}}>{l}</div>)}</div>;
+ return <div style={{position:'absolute',left:0,top,width:1920,height:H,transform:`scale(${g})`,transformOrigin:c?'50% 50%':`${x+320}px 50%`,fontFamily:HEAD,fontWeight:900,fontSize:q,lineHeight:1,letterSpacing:-q*.012,color:color==='akzent'?(st.akzent||C.hell):C[color]||color,whiteSpace:'pre',...style}}>{lines.map((l,i)=><div key={i} style={{position:'absolute',left:c?0:x,width:c?1920:undefined,textAlign:align,top:base[i]-q*.8}}>{l}</div>)}</div>;
 }
 export const Sub=({t,x=96,y,size=66,color='weiss',style})=><div style={{position:'absolute',left:x,top:y,fontFamily:HEAD,fontWeight:700,fontSize:size,letterSpacing:.6,lineHeight:1,color:C[color]||color,whiteSpace:'pre',...style}}>{t}</div>;
 // Bildnachweis direkt im Bild. Erfuellt die Namensnennung der CC-Lizenzen auch ohne Beschreibungstext.
