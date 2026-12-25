@@ -34,7 +34,7 @@ Bei Folge 3 sprangen die meisten bei Sekunde 2 ab. Deshalb: ab Bild 0 ein Motiv,
 
 ## Gelber Akzent und rote Linie (ab Folge 4)
 
-- **Akzent #FFD600:** Schrift mit "color": "akzent" in texts, höchstens eine Hervorhebung pro Szene und rund 5 % der Bildfläche, nur für Schlüsselwörter. Rot bleibt Hauptfarbe, das Logo bleibt rot. "akzent": null in stil.json schaltet ihn ab, die Schrift wird dann rot.
+- **Akzent #FFD600:** Schrift mit "color": "akzent" in texts, höchstens eine Hervorhebung pro Szene, über den ganzen Film höchstens rund 5 % der Bildfläche, nur für Schlüsselwörter. Rot bleibt Hauptfarbe, das Logo bleibt rot. "akzent": null in stil.json schaltet ihn ab, die Schrift wird dann rot.
 - **Rote Linie:** src/doc/RedLine.jsx. Sie hat immer eine Aufgabe: trennen, verbinden, Front, Route, Zeitstrahl, Unterstreichung. Nie als Fortschrittsbalken und nie als bloße Verzierung. "linie": false schaltet sie ab.
 - Szenentypen dazu: gegen (zwei Seiten mit Trennlinie, ab cue auf dreht sie sich zur Verbindung und gibt mitte frei, ball0 springt auf dem Beat), front (Karte aus scripts/map-front.py), strahl (Zeitstrahl). Über jede Szene legbar: "linien" (Pfad oder Unterstreichung) und "ball" (freigestellter Gegenstand fliegt oder rollt).
 
