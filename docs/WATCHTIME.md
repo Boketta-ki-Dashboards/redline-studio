@@ -27,7 +27,7 @@ Gilt für jede neue Dokumentationsfolge. Ein starker Anfang reicht nicht, der Fi
 3. Abschnitte ohne neue Frage, neue Information oder Auflösung umschreiben oder streichen.
 4. Erst dann vertonen. Danach die Zeiten in der Übersicht nachziehen.
 
-Vorbilder: episodes/002-juliane-koepcke/DRAMATURGIE.md (doku), episodes/004-weihnachtsfrieden/DRAMATURGIE.md (story)
+Vorbilder: episodes/002-juliane-koepcke/DRAMATURGIE.md (doku), episodes/004-weihnachtsfrieden/DRAMATURGIE.md (story), episodes/005-tito/DRAMATURGIE.md (Personenporträt über ein Ereignis)
 
 ## Aufbau nach Format
 
@@ -40,3 +40,5 @@ Das sind Richtwerte. Die Längen stehen in config/formate.json.
 ## Was die Zahlen bisher sagen
 
 Folge 3 (63,8 s, 298 Aufrufe): im Schnitt 20,5 s gesehen, also 32 %, knapp 6 % bis zum Ende, größter Verlust bei Sekunde 2, danach flache Kurve. 64 % der Aufrufe kamen aus der Suche. Die Stichprobe ist klein, das ist eine Arbeitshypothese und kein Beweis. Folgerungen: Einstieg verdichten, kürzere Formate erproben, Beschreibung suchbar schreiben. Nicht gefolgert: ein anderer Schnittstil.
+
+Folge 4 (48,4 s, 372 Aufrufe): im Schnitt 13,1 s gesehen, also rund 27 %, knapp 5 % bis zum Ende, 95 % der Aufrufe über Für-dich. Die kürzere Fassung wurde anteilig nicht länger gesehen als Folge 3. Aufrufe bisher: Folge 1 414, Folge 2 124, Folge 3 1.399, Folge 4 372. Das politische Personenporträt lief am besten. Folge 5 erprobt deshalb wieder 60 s, eine Person im Mittelpunkt und ein emotionales Ereignis als Einstieg. Auch das sind kleine Stichproben.

@@ -1,0 +1,442 @@
+{
+ "umarmung": {
+  "motiv": "Symbolbild: Umarmung im Fußball, Niederlande",
+  "datum": "1975",
+  "urheber": "Hans Peters / Anefo",
+  "urheberOriginal": "Hans Peters for Anefo",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_tegen_PSV_0-0,_keeper_Rijkens_(GA)_en_Peter_Arntz_omhelzen_elkaa,_Bestanddeelnr_927-7280.jpg",
+  "datei": "Go Ahead Eagles tegen PSV 0-0, keeper Rijkens (GA) en Peter Arntz omhelzen elkaa, Bestanddeelnr 927-7280.jpg",
+  "credit": "https://proxy.handle.net/10648/ac607764-d0b4-102d-bcf8-003048976d84",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "local": 0.3,
+   "width": 1900,
+   "mask": "umarmung.png"
+  }
+ },
+ "poljudvoll": {
+  "motiv": "Stadion Poljud, Split",
+  "datum": "2000er-Jahre",
+  "urheber": "Ballota",
+  "urheberOriginal": "Ballota",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Poljud_-_full_stands.jpg",
+  "datei": "Poljud - full stands.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.8,
+   "local": 0.3,
+   "width": 1900
+  }
+ },
+ "hajduk67": {
+  "motiv": "Hajduk Split im Pokalfinale",
+  "datum": "24.05.1967",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Hajduk-Sarajevo_Kup_Mar%C5%A1ala_Tita_1966-1967.jpg",
+  "datei": "Hajduk-Sarajevo Kup Maršala Tita 1966-1967.jpg",
+  "credit": "https://www.bordovremeplov.ba/Vijest/Details?id=46",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1800
+  }
+ },
+ "zvezda64": {
+  "motiv": "Roter Stern Belgrad, Pokalsieger",
+  "datum": "1964",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Stella_Rossa_Coppa_di_Jugoslavia_1963-1964.jpg",
+  "datei": "Stella Rossa Coppa di Jugoslavia 1963-1964.jpg",
+  "credit": "https://web.archive.org/web/20090307020418/http://www.lavkup.com/1964.php",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700
+  }
+ },
+ "liga66": {
+  "motiv": "Ligaspiel Olimpija gegen Roter Stern, Ljubljana",
+  "datum": "April 1966",
+  "urheber": "Marjan Ciglič",
+  "urheberOriginal": "Marjan Ciglič",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Olimpija_proti_Crveni_zvezdi_na_napolnjenem_be%C5%BEigrajskem_stadionu_1966.jpg",
+  "datei": "Olimpija proti Crveni zvezdi na napolnjenem bežigrajskem stadionu 1966.jpg",
+  "credit": "http://fototekamnzs.com/2016/04/01/sodnik-pokvaril-tekmo/",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1800
+  }
+ },
+ "schiri": {
+  "motiv": "Symbolbild: Schiedsrichter, Rotterdam",
+  "datum": "20.10.1971",
+  "urheber": "Anefo",
+  "urheberOriginal": "Joost Evers / Anefo",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Sparta_tegen_Rode_Ster_1-1,_Bestanddeelnr_925-0659.jpg",
+  "datei": "Sparta tegen Rode Ster 1-1, Bestanddeelnr 925-0659.jpg",
+  "credit": "http://proxy.handle.net/10648/abd40b4e-d0b4-102d-bcf8-003048976d84",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "local": 0.3,
+   "width": 1900,
+   "mask": "schiri.png"
+  }
+ },
+ "fbis": {
+  "motiv": "CIA-Fernschreiben mit der Todesmeldung",
+  "datum": "04.05.1980",
+  "urheber": "CIA / FBIS",
+  "urheberOriginal": "The Central Intelligence Agency",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:FBIS_Text_Message_Announcing_Yugoslavian_President_Tito%27s_Death_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
+  "datei": "FBIS Text Message Announcing Yugoslavian President Tito's Death - Flickr - The Central Intelligence Agency.jpg",
+  "credit": "FBIS Text Message Announcing Yugoslavian President Tito's Death",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.25,
+   "local": 0.5,
+   "width": 1920,
+   "crop": [
+    0.13,
+    0.17,
+    0.92,
+    0.93
+   ]
+  }
+ },
+ "uniform": {
+  "motiv": "Josip Broz Tito",
+  "datum": "1961",
+  "urheber": "Digitale Bibliothek Sloweniens",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg",
+  "datei": "Josip Broz Tito uniform portrait.jpg",
+  "credit": "This image is available from the Digital Library of Slovenia under the reference number MJVNDGTF This tag does not indicate the copyright status of the attached work. A normal copyright tag is still r",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.2,
+   "width": 1700,
+   "mask": "uniform.png"
+  }
+ },
+ "muetze": {
+  "motiv": "Josip Broz Tito",
+  "datum": "vor 1980",
+  "urheber": "Stevan Kragujević",
+  "urheberOriginal": "Stevan Kragujević",
+  "lizenz": "CC BY-SA 3.0 rs",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Stevan_Kragujevic,_Marsal_Josip_Broz_Tito.jpg",
+  "datei": "Stevan Kragujevic, Marsal Josip Broz Tito.jpg",
+  "credit": "Transferred from sr.wikipedia to Commons.",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.8,
+   "local": 0.3,
+   "width": 1700,
+   "mask": "muetze.png"
+  }
+ },
+ "skrigin": {
+  "motiv": "Tito als Partisanenführer",
+  "datum": "1942",
+  "urheber": "Žorž Skrigin",
+  "urheberOriginal": "Žorž Skrigin",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_in_1942_(Skrigin).jpg",
+  "datei": "Josip Broz Tito in 1942 (Skrigin).jpg",
+  "credit": "Arhiv znaci.org",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "local": 0.3,
+   "width": 1700,
+   "mask": "skrigin.png"
+  }
+ },
+ "kompanie": {
+  "motiv": "Tito mit seiner Begleitkompanie, Bosnien",
+  "datum": "September 1942",
+  "urheber": "Savo Orović",
+  "urheberOriginal": "Savo Orović",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Tito_sa_prate%C4%87om_%C4%8Detom_Vrhovnog_%C5%A1taba_u_Mlini%C5%A1tu,_septembra_1942.jpg",
+  "datei": "Tito sa pratećom četom Vrhovnog štaba u Mliništu, septembra 1942.jpg",
+  "credit": "https://znaci.org/fotografija.php?br=8246",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "foca": {
+  "motiv": "Tito spricht zu Partisanen, Foča",
+  "datum": "1942",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Tito_za_vreme_govora_borcima_Prve_proleterske_brigade_u_Fo%C4%8Di,_1942.jpg",
+  "datei": "Tito za vreme govora borcima Prve proleterske brigade u Foči, 1942.jpg",
+  "credit": "https://znaci.org/fotogalerija.php",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "fahne": {
+  "motiv": "Tito mit der Fahne der Ersten Proletarischen Brigade",
+  "datum": "07.11.1942",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vrhovni_komandant_Tito_sa_zastavom_Prve_proleterske_brigade.jpg",
+  "datei": "Vrhovni komandant Tito sa zastavom Prve proleterske brigade.jpg",
+  "credit": "https://znaci.org/odrednica.php?slug=1-proleterska-udarna-brigada",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.9,
+   "width": 1700
+  }
+ },
+ "steckbrief": {
+  "motiv": "Deutsches Fahndungsplakat",
+  "datum": "1943",
+  "urheber": "deutscher Militärbefehlshaber in Serbien",
+  "urheberOriginal": "High commander of German troops in Serbia",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_poternica.jpg",
+  "datei": "Josip Broz Tito poternica.jpg",
+  "credit": "Transferd from Serbian Wikipedia (available on https://www.muzej-jugoslavije.org/en/art/1052/)",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "width": 1700
+  }
+ },
+ "jajce45": {
+  "motiv": "Marschall Tito in Jajce",
+  "datum": "November 1945",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Q16085769",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Jajce,_novembar_1945._Mar%C5%A1al_Josip_Broz_Tito_vr%C5%A1i_smotru_postrojene_jedinice.jpg",
+  "datei": "Jajce, novembar 1945. Maršal Josip Broz Tito vrši smotru postrojene jedinice.jpg",
+  "credit": "Drago Mažar, Partizanski album",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "stalin": {
+  "motiv": "Josef Stalin",
+  "datum": "1948",
+  "urheber": "W. Kowrigin / TASS",
+  "urheberOriginal": "V. Kovrigin for TASS",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:J.V._Stalin_TASS_1948_Portrait_(2x3_cropped).jpg",
+  "datei": "J.V. Stalin TASS 1948 Portrait (2x3 cropped).jpg",
+  "credit": "https://www.muis.ee/museaalview/2034496",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "local": 0.2,
+   "width": 1700,
+   "mask": "stalin.png"
+  }
+ },
+ "konferenz": {
+  "motiv": "Belgrader Konferenz der Blockfreien",
+  "datum": "September 1961",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Belgrade_Conference,_1961.jpg",
+  "datei": "Belgrade Conference, 1961.jpg",
+  "credit": "UnknownUnknown",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1920
+  }
+ },
+ "nehru": {
+  "motiv": "Nasser, Tito und Nehru",
+  "datum": "laut Archiv 1961",
+  "urheber": "Nehru Memorial Museum",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru,_Nasser_and_Tito_at_the_Conference_of_Non-Aligned_Nations_held_in_Belgrade.jpg",
+  "datei": "Jawaharlal Nehru, Nasser and Tito at the Conference of Non-Aligned Nations held in Belgrade.jpg",
+  "credit": "http://www.nehrumemorial.nic.in/en/galleries/photo-gallery/category/41-jawaharlal-nehru-with-foreign-dignitaries.html",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700,
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.95
+   ]
+  }
+ },
+ "slet": {
+  "motiv": "Tag der Jugend, Negotin",
+  "datum": "Mai 1976",
+  "urheber": "Historisches Archiv Negotin",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Slet_u_Negotinu_povodom_Dana_mladosti_1976.jpg",
+  "datei": "Slet u Negotinu povodom Dana mladosti 1976.jpg",
+  "credit": "Historical Archive of Negotin",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "width": 1700
+  }
+ },
+ "goliluft": {
+  "motiv": "Gefangeneninsel Goli Otok",
+  "datum": "2025",
+  "urheber": "Carsten Steger",
+  "urheberOriginal": "Carsten Steger",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Goli_otok_(view_from_the_south).jpg",
+  "datei": "Aerial image of Goli otok (view from the south).jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1920
+  }
+ },
+ "golihaus": {
+  "motiv": "Ruine des Lagers auf Goli Otok",
+  "datum": "2010er-Jahre",
+  "urheber": "Zoran Kurelić Rabko",
+  "urheberOriginal": "Zoran Kurelić Rabko",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "Zoran Kurelić Rabko",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Old_prison_-_Goli_Otok_-_panoramio.jpg",
+  "datei": "Old prison - Goli Otok - panoramio.jpg",
+  "credit": "https://web.archive.org/web/20161102165535/http://www.panoramio.com/photo/81529502",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.9,
+   "width": 1800
+  }
+ },
+ "sahrana1": {
+  "motiv": "Staatsbegräbnis in Belgrad",
+  "datum": "08.05.1980",
+  "urheber": "Museum Jugoslawiens",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC BY-SA 3.0 rs",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Sahrana_Josipa_Broza_Tita_(2).jpg",
+  "datei": "Sahrana Josipa Broza Tita (2).jpg",
+  "credit": "Museum of Yugoslavia",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700
+  }
+ },
+ "sahrana2": {
+  "motiv": "Trauerzug in Belgrad",
+  "datum": "08.05.1980",
+  "urheber": "Museum Jugoslawiens",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC BY-SA 3.0 rs",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Sahrana_Josipa_Broza_Tita.jpg",
+  "datei": "Sahrana Josipa Broza Tita.jpg",
+  "credit": "Museum of Yugoslavia",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700
+  }
+ }
+}

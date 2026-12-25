@@ -1,0 +1,137 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Mitten im Fußballspiel weinen plötzlich Spieler beider Mannschaften.",
+   "spoken": "Mitten im Fußballspiel weinen plötzlich Spieler beider Mannschaften.",
+   "a": 0.0,
+   "b": 3.83,
+   "gap": 0.12
+  },
+  {
+   "text": "Die Lautsprecher melden: Josip Broz Tito ist tot.",
+   "spoken": "Die Lautsprecher melden: Jossip Bros Tito ist tot.",
+   "a": 4.29,
+   "b": 7.89,
+   "gap": 0.26
+  },
+  {
+   "text": "4. Mai 1980, Split.",
+   "spoken": "Vierter Mai neunzehnhundertachtzig, Split.",
+   "a": 8.685,
+   "b": 11.33,
+   "gap": 0.4,
+   "snap": 0.5
+  },
+  {
+   "text": "Hajduk spielt gegen Roter Stern Belgrad.",
+   "spoken": "Haiduk spielt gegen Roter Stern Belgrad.",
+   "a": 11.92,
+   "b": 14.285,
+   "gap": 0.24
+  },
+  {
+   "text": "Kurz vor der Halbzeit wird das Spiel gestoppt.",
+   "spoken": "Kurz vor der Halbzeit wird das Spiel gestoppt.",
+   "a": 14.765,
+   "b": 16.96,
+   "gap": 0.26
+  },
+  {
+   "text": "Spieler liegen sich in den Armen.",
+   "spoken": "Spieler liegen sich in den Armen.",
+   "a": 17.425,
+   "b": 19.165,
+   "gap": 0.28
+  },
+  {
+   "text": "Auf den Tribünen singen Tausende: Genosse Tito, wir schwören dir.",
+   "spoken": "Auf den Tribünen singen Tausende: Genosse Tito, wir schwören dir.",
+   "a": 19.635,
+   "b": 24.225,
+   "gap": 0.24
+  },
+  {
+   "text": "Wer war dieser Mann?",
+   "spoken": "Wer war dieser Mann?",
+   "a": 25.06,
+   "b": 26.21,
+   "gap": 0.42,
+   "snap": 0.5
+  },
+  {
+   "text": "Im Zweiten Weltkrieg führt er die Partisanen gegen die Besatzer.",
+   "spoken": "Im Zweiten Weltkrieg führt er die Partisanen gegen die Besatzer.",
+   "a": 26.88,
+   "b": 30.21,
+   "gap": 0.28
+  },
+  {
+   "text": "Danach regiert er Jugoslawien, einen Staat aus sechs Republiken.",
+   "spoken": "Danach regiert er Jugoslawien, einen Staat aus sechs Republiken.",
+   "a": 30.61,
+   "b": 34.54,
+   "gap": 0.26
+  },
+  {
+   "text": "1948 widersetzt er sich sogar Stalin.",
+   "spoken": "Neunzehnhundertachtundvierzig widersetzt er sich sogar Stalin.",
+   "a": 35.005,
+   "b": 38.285,
+   "gap": 0.4,
+   "snap": 0.5
+  },
+  {
+   "text": "Jugoslawien geht eigene Wege und gründet die Blockfreien mit.",
+   "spoken": "Jugoslawien geht eigene Wege und gründet die Blockfreien mit.",
+   "a": 38.695,
+   "b": 42.485,
+   "gap": 0.26
+  },
+  {
+   "text": "Viele verehren ihn als Symbol der Einheit.",
+   "spoken": "Viele verehren ihn als Symbol der Einheit.",
+   "a": 42.85,
+   "b": 45.54,
+   "gap": 0.28
+  },
+  {
+   "text": "Doch er herrscht autoritär.",
+   "spoken": "Doch er herrscht autoritär.",
+   "a": 45.99,
+   "b": 47.71,
+   "gap": 0.4,
+   "snap": 0.5
+  },
+  {
+   "text": "Tausende Gegner landen auf der Gefangeneninsel Goli Otok.",
+   "spoken": "Tausende Gegner landen auf der Gefangeneninsel Goli Otok.",
+   "a": 48.08,
+   "b": 51.65,
+   "gap": 0.24
+  },
+  {
+   "text": "Tito stirbt mit 87. Das Spiel in Split wird abgebrochen.",
+   "spoken": "Tito stirbt mit siebenundachtzig. Das Spiel in Split wird abgebrochen.",
+   "a": 52.14,
+   "b": 56.48,
+   "gap": 0.42,
+   "snap": 0.5
+  },
+  {
+   "text": "Jugoslawien besteht weiter.",
+   "spoken": "Jugoslawien besteht weiter.",
+   "a": 56.895,
+   "b": 58.685,
+   "gap": 0.32
+  },
+  {
+   "text": "Elf Jahre später beginnt der Staat zu zerbrechen, den er jahrzehntelang regiert hat.",
+   "spoken": "Elf Jahre später beginnt der Staat zu zerbrechen, den er jahrzehntelang regiert hat.",
+   "a": 59.12,
+   "b": 63.83,
+   "gap": 0.36,
+   "snap": 0.5
+  }
+ ]
+}

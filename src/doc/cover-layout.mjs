@@ -7,9 +7,11 @@ export const zone=nr=>nr>=4?{...ZONE,unten:1380,block:505,dauer:{y:1440}}:ZONE;
 export const BAND={hoehe:124,winkel:-13.3,rand:18};
 // Unter- und Oberkante des schraegen Bandes an der Stelle x, wenn es bei y=band sitzt (Drehpunkt x 540)
 export const bandkante=(band,x,unten)=>{const a=BAND.winkel*Math.PI/180;return band+BAND.hoehe/2+(x-540)*Math.tan(a)+(unten?1:-1)*(BAND.hoehe/2+BAND.rand)/Math.cos(a);};
+// J und Q ragen unter die Grundlinie, danach bekommt die naechste Zeile etwas mehr Abstand
+const luecke=(titel,i)=>i<titel.length-1?ZONE.luecke+(/[JQ]/.test(titel[i])?22:0):0;
 export function titelblock(titel,nr=1){
  const Z=zone(nr);let h=Z.zeile,z,H;
- do{z=titel.map(t=>({t,...satz({lines:[t],w:ZONE.breite,h})}));H=z.reduce((n,l)=>n+l.H+ZONE.luecke,-ZONE.luecke);h-=2;}while(H>Z.block&&h>80);
- let y=Z.unten-H;const oben=y,zeilen=z.map(l=>{const r={...l,y};y+=l.H+ZONE.luecke;return r;});
+ do{z=titel.map(t=>({t,...satz({lines:[t],w:ZONE.breite,h})}));H=z.reduce((n,l,i)=>n+l.H+luecke(titel,i),0);h-=2;}while(H>Z.block&&h>80);
+ let y=Z.unten-H;const oben=y,zeilen=z.map((l,i)=>{const r={...l,y};y+=l.H+luecke(titel,i);return r;});
  return {zeilen,oben,unten:Z.unten,band:Math.round(oben-266)};
 }

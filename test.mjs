@@ -22,15 +22,15 @@ for(const d of readdirSync('episodes')){
  assert.ok(Math.abs(b.musicOffset-b.firstBeat-b.startBeat*60/b.bpm)<1e-5,'Offset genau einmal');
  assert.equal(S[0].from,0);assert.equal(S.at(-1).to,b.durationInFrames);
  S.forEach((s,i)=>{if(i) assert.equal(S[i-1].to,s.from);
-  for(const k of [s.img,s.left,s.right,s.links&&s.rechts&&s.type==='gegen'&&s.links,s.type==='gegen'&&s.rechts,s.type==='gegen'&&s.mitte,s.ball0,s.ball?.img,s.type==='bruch'&&s.hinten,...(s.shots||[]).map(q=>q[0])].filter(Boolean)){assert.ok(ep.media[k],s.id+': '+k+' ohne Nachweis');assert.ok(existsSync(`${dir}/media/${k}.jpg`),k);}});
+  for(const k of [s.img,s.left,s.right,s.links&&s.rechts&&s.type==='gegen'&&s.links,s.type==='gegen'&&s.rechts,s.type==='gegen'&&s.mitte,s.ball0,s.ball?.img,...(s.figuren||[]).map(g=>g.img),...s.cuts.flatMap(c=>(c.figuren||[]).map(g=>g.img)),s.type==='bruch'&&s.hinten,...(s.shots||[]).map(q=>q[0])].filter(Boolean)){assert.ok(ep.media[k],s.id+': '+k+' ohne Nachweis');assert.ok(existsSync(`${dir}/media/${k}.jpg`),k);}});
  S.slice(1).forEach((s,i)=>assert.ok(!(s.type==='card'&&S[i].type==='card'&&!!s.dark===!!S[i].dark),'Zwei gleiche Schriftkarten hintereinander: '+s.id));
  for(const s of S) for(const c of s.cuts) if(c.img) assert.ok(ep.media[c.img],s.id+': '+c.img+' ohne Nachweis');
  // Tempo: hoechstens 1,5 s ohne Schnitt, neues Wort oder Hintergrundwechsel (Karten wechseln alle zwei Beats selbst)
- for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz','gegen','front','strahl'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
+ for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz','gegen','front','strahl','teile'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
   e.slice(1).forEach((x,i)=>assert.ok(x-e[i]<=1.5*b.fps,s.id+': '+((x-e[i])/b.fps).toFixed(2)+' s ohne Wechsel'));}
  // Format: Laenge passt zum gewaehlten Format, das Outro ist nie mitgezaehlt. Ab Folge 4 steht ab Bild 1 ein Motiv, und in den ersten zwei Sekunden passiert etwas
  const st=stil(dir);assert.ok(b.duration>=st.vorgabe.von&&b.duration<=st.vorgabe.bis,`${d}: ${b.duration} s passt nicht zu ${st.vorgabe.name}`);
- if(nummer(d)>=4){assert.ok(existsSync(dir+'/stil.json'),'stil.json fehlt: '+d);assert.ok(!['card','datum','tage','wochen','list'].includes(S[0].type),'Einstieg braucht ein Motiv, keine Texttafel: '+d);assert.ok(ep.words[0].t<.6,'Sprache setzt zu spaet ein: '+d);assert.ok(S[0].cuts.some(c=>c.f<=2*b.fps)||S[0].frames<=2*b.fps||S[0].type==='gegen','Kein Wechsel in den ersten zwei Sekunden: '+d);}
+ if(nummer(d)>=4){assert.ok(existsSync(dir+'/stil.json'),'stil.json fehlt: '+d);assert.ok(!['card','datum','tage','wochen','list'].includes(S[0].type),'Einstieg braucht ein Motiv, keine Texttafel: '+d);assert.ok(ep.words[0].t<.6,'Sprache setzt zu spaet ein: '+d);assert.ok(S[0].cuts.some(c=>c.f<=2*b.fps)||S[0].frames<=2*b.fps||['gegen'].includes(S[0].type),'Kein Wechsel in den ersten zwei Sekunden: '+d);}
  for(const m of Object.values(ep.media)) assert.ok(m.urheber&&m.lizenz&&m.datum,'Nachweis unvollstaendig');
  const last=ep.words.at(-1);
  if(b.outroBeats){ // Informationsteil und Outro getrennt: Sprache endet im Informationsteil, das Outro dauert 1,5 bis 2,5 s und kommt obendrauf

@@ -1,0 +1,17 @@
+{
+ "titel": [
+  "ALS",
+  "JUGOSLAWIEN",
+  "WEINTE"
+ ],
+ "akzent": 1,
+ "bild": "uniform",
+ "figur": {
+  "x": 110,
+  "y": 40,
+  "w": 715,
+  "schultern": false,
+  "stern": 440,
+  "schnitt": "polygon(0 0,100% 0,100% 100%,0 100%)"
+ }
+}
