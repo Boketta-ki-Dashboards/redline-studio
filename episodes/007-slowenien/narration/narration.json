@@ -24,62 +24,62 @@
    "snap": 0.5
   },
   {
-   "text": "Doch nach Titos Tod wachsen die wirtschaftlichen und nationalen Spannungen.",
-   "spoken": "Doch nach Titos Tod wachsen die wirtschaftlichen und nationalen Spannungen.",
-   "a": 16.4,
-   "b": 20.305,
+   "text": "Doch nach dem Tod von Tito wachsen die wirtschaftlichen und nationalen Spannungen.",
+   "spoken": "Doch nach dem Tod von Tito wachsen die wirtschaftlichen und nationalen Spannungen.",
+   "a": 16.415,
+   "b": 21.02,
    "gap": 0.26
   },
   {
    "text": "Die Staatsführung erklärt die Abstimmung für verfassungswidrig.",
    "spoken": "Die Staatsführung erklärt die Abstimmung für verfassungswidrig.",
-   "a": 20.695,
-   "b": 23.91,
+   "a": 21.335,
+   "b": 24.55,
    "gap": 0.36,
    "snap": 0.5
   },
   {
    "text": "Slowenien stimmt trotzdem ab.",
    "spoken": "Slowenien stimmt trotzdem ab.",
-   "a": 24.32,
-   "b": 26.14,
+   "a": 24.96,
+   "b": 26.78,
    "gap": 0.24
   },
   {
    "text": "Drei Tage später wird das Ergebnis verkündet.",
    "spoken": "Drei Tage später wird das Ergebnis verkündet.",
-   "a": 26.545,
-   "b": 28.99,
+   "a": 27.185,
+   "b": 29.63,
    "gap": 0.26
   },
   {
    "text": "Unabhängig ist das Land damit noch nicht.",
    "spoken": "Unabhängig ist das Land damit noch nicht.",
-   "a": 29.45,
-   "b": 31.8,
+   "a": 30.09,
+   "b": 32.44,
    "gap": 0.38,
    "snap": 0.5
   },
   {
    "text": "Das erklärt es erst am 25. Juni 1991.",
    "spoken": "Das erklärt es erst am fünfundzwanzigsten Juni neunzehnhunderteinundneunzig.",
-   "a": 32.145,
-   "b": 36.25,
+   "a": 32.785,
+   "b": 36.89,
    "gap": 0.24
   },
   {
    "text": "Zwei Tage später beginnen die Kämpfe. Sie dauern zehn Tage.",
    "spoken": "Zwei Tage später beginnen die Kämpfe. Sie dauern zehn Tage.",
-   "a": 36.605,
-   "b": 40.605,
+   "a": 37.245,
+   "b": 41.245,
    "gap": 0.36,
    "snap": 0.5
   },
   {
    "text": "Und der Tag, an dem das Ergebnis verkündet wurde, ist bis heute ein Feiertag.",
    "spoken": "Und der Tag, an dem das Ergebnis verkündet wurde, ist bis heute ein Feiertag.",
-   "a": 40.945,
-   "b": 45.22,
+   "a": 41.585,
+   "b": 45.86,
    "gap": 0.4,
    "snap": 0.5
   }

@@ -17,7 +17,7 @@ Alle Abrufe am 26. Dezember 2026. Gesucht wurde auf Deutsch, Englisch und Slowen
 | Slowenien wollte raus aus Jugoslawien. | Frage der Abstimmung: Soll die Republik Slowenien ein selbstständiger und unabhängiger Staat werden? Stimmzettel, Gov 1 |
 | 88,5 Prozent aller Wahlberechtigten | Gov 1. Bezugsgröße sind alle Wahlberechtigten, nicht die Abstimmenden. |
 | Eine von sechs Republiken | bpb 1, bpb 2 |
-| Nach Titos Tod wachsen wirtschaftliche und nationale Spannungen. | bpb 1, Gov 3 (wirtschaftliche, soziale und nationale Spannungen) |
+| Nach dem Tod von Tito wachsen wirtschaftliche und nationale Spannungen. | bpb 1, Gov 3 (wirtschaftliche, soziale und nationale Spannungen) |
 | Die Staatsführung erklärt die Abstimmung für verfassungswidrig. | Gov 3: Staatspräsidium der SFRJ am 18. Dezember 1990, das Bundesparlament verlangte den Stopp der Vorbereitungen |
 | Slowenien stimmt trotzdem ab, Ergebnis drei Tage später | Gov 1, 3: 23. und 26. Dezember 1990 |
 | Damit noch nicht unabhängig, erst am 25. Juni 1991 erklärt | Gov 1, 2, bpb 1 |
