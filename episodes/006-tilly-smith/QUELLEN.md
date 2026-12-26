@@ -53,7 +53,7 @@ Frühe Berichte (ABC und NBC im Januar 2005, beide nach The Sun) zitieren Tilly 
 ## Bildliche Einordnung
 
 - Von Tilly Smith gibt es kein frei nutzbares Foto. Das Kind ist als Silhouette zu sehen, fotografiert 2015 am selben Strand, im Bild als SYMBOLBILD beschriftet und nicht erkennbar.
-- Der Strand Mai Khao ist der echte Ort, die Fotos stammen von 2012 bis 2017.
+- Der Strand Mai Khao ist der echte Ort, die Fotos stammen von 2012 bis 2017 und zeigen nicht den Tag des Tsunamis. Ort und Jahr stehen in jeder dieser Szenen als Schildchen im Bild.
 - Die Welle ist ein echtes Foto vom 26. Dezember 2004 aus Ao Nang in Thailand, also von einem anderen Strand. Der Ort steht groß im Bild.
 - Hilo auf Hawaii ist ein echtes Foto vom 1. April 1946, nicht aus dem Unterrichtsfilm. Das steht im Nachweis.
 - Die Tafelzeichnung ist ein Schema und nicht maßstäblich, die Wellenringe auf der Karte ebenfalls.

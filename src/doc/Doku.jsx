@@ -7,6 +7,8 @@ import {Linien} from './RedLine.jsx';
 import * as T from './scenes.jsx';
 import * as G from './grafik.jsx';
 import {BrandOutro} from './BrandOutro.jsx';
+// Schildchen im Bild: [Text, x, y, Marke fuer das Ende]
+const Hinweis=({s})=>{const f=useCurrentFrame(),[t,x,y,bis]=s.hinweis;return bis&&f>=s.cues[bis]?null:<G.Zeichen t={t} style={{left:x,top:y}}/>;};
 const types={photo:T.Photo,doc:T.Doc,dates:T.Dates,card:T.Card,list:T.List,map:T.MapScene,quote:T.Quote,cloth:T.ClothClose,portrait:T.Portrait,flag:T.Flag,split:T.Split,montage:T.Montage,end:T.End,route:G.Route,fall:G.Fall,bruch:G.Bruch,lauf:G.Lauf,tage:G.Tage,wochen:G.Wochen,punkte:G.Punkte,drei:G.Drei,datum:G.Datum,tv:G.Tv,dach:G.Dach,gericht:G.Gericht,bilanz:G.Bilanz,gegen:G.Gegen,front:G.Front,strahl:G.Strahl,buehne:G.Buehne,teile:G.Teile,region:G.Region,tafel:G.Tafel,kette:G.Kette,anteil:G.Anteil};
 const scenes=resolve(ep);
 for(const s of scenes) if(s.shots) s.shots.forEach((q,i)=>{q.f=i?Math.round(cue(q[1],ep)*ep.beatmap.fps)-s.from:0;});
@@ -20,7 +22,7 @@ const Kopf=({s})=><T.Texte s={s} f={useCurrentFrame()}/>;
 export function Doku(){
  return <Stil.Provider value={stil}><AbsoluteFill style={{background:'#0c0405',overflow:'hidden'}}>
  {ep.audio!==false&&<Audio src={staticFile(`${ep.name}/mix.wav`)}/>}
- {scenes.map(s=>{const S=types[s.type];return <Sequence key={s.id} name={s.id} from={s.from} durationInFrames={s.frames}><Takt.Provider value={{from:s.from,frames:ep.beatmap.frames,masse:s.type==='end'?.3:1}}><Glitch on={s.glitch} ruhig={s.ruhig||s.type==='end'} id={s.id} frames={s.frames}><S s={klar(s)?{...s,texts:(s.texts||[]).filter(t=>t.hinten)}:s} ep={ep}/>{s.linien&&<Linien s={s}/>}{s.ball&&<G.BallFlug s={s} ep={ep}/>}</Glitch>{s.hinweis&&<G.Zeichen t={s.hinweis[0]} style={{left:s.hinweis[1],top:s.hinweis[2]}}/>}{klar(s)&&<Kopf s={{...s,texts:(s.texts||[]).filter(t=>!t.hinten)}}/>}</Takt.Provider><Finish paper={s.paper||s.type==='list'}/></Sequence>;})}
+ {scenes.map(s=>{const S=types[s.type];return <Sequence key={s.id} name={s.id} from={s.from} durationInFrames={s.frames}><Takt.Provider value={{from:s.from,frames:ep.beatmap.frames,masse:s.type==='end'?.3:1}}><Glitch on={s.glitch} ruhig={s.ruhig||s.type==='end'} id={s.id} frames={s.frames}><S s={klar(s)?{...s,texts:(s.texts||[]).filter(t=>t.hinten)}:s} ep={ep}/>{s.linien&&<Linien s={s}/>}{s.ball&&<G.BallFlug s={s} ep={ep}/>}</Glitch>{s.hinweis&&<Hinweis s={s}/>}{klar(s)&&<Kopf s={{...s,texts:(s.texts||[]).filter(t=>!t.hinten)}}/>}</Takt.Provider><Finish paper={s.paper||s.type==='list'}/></Sequence>;})}
  {frames>info&&<Sequence name="Markenoutro" from={info} durationInFrames={frames-info}><Takt.Provider value={{from:info,frames:ep.beatmap.frames,masse:1}}><BrandOutro frames={frames-info}/></Takt.Provider><Finish/></Sequence>}
  </AbsoluteFill></Stil.Provider>;
 }

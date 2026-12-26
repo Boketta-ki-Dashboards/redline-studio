@@ -47,7 +47,7 @@ Alle Abrufe am 26. Dezember 2026. Gesucht wurde auf Deutsch, Englisch und Slowen
 
 - Stimmzettel: Original von 1990. Der rote Kreis um „DA“ ist eine redaktionelle Markierung.
 - Bekanntmachung vom 6. Dezember 1990: Original, der rote Strich steht für die Ablehnung durch die jugoslawische Führung und ist keine Verfälschung des Dokuments.
-- Unterschrift von France Bučar: aus einem Dokument vom 25. Juni 1991, nicht vom 26. Dezember 1990. Das Jahr steht im Nachweis.
+- Unterschrift von France Bučar: aus einem Dokument vom 25. Juni 1991, nicht vom 26. Dezember 1990. Das Jahr steht als Schildchen im Bild.
 - Wahlurne: Foto von 2026, im Bild als Symbolbild beschriftet.
 - Panzer, Grenzübergänge und Barrikade: echte Fotos aus dem Juni und Juli 1991 in Slowenien. Für die Fotos aus Vrtojba nennt das Archiv den 26. und den 27. Juni, im Bild steht deshalb Juni 1991.
 - Die weiß-blau-rote Flagge auf dem Foto vom Grenzübergang Rožna Dolina ist zeitgenössisch.
