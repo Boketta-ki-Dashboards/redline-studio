@@ -1,0 +1,102 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Heute vor 22 Jahren half eine Zehnjährige, rund 100 Menschen das Leben zu retten.",
+   "spoken": "Heute vor zweiundzwanzig Jahren half eine Zehnjährige, rund hundert Menschen das Leben zu retten.",
+   "a": 0.0,
+   "b": 5.955,
+   "gap": 0.12
+  },
+  {
+   "text": "Wegen einer einzigen Schulstunde.",
+   "spoken": "Wegen einer einzigen Schulstunde.",
+   "a": 6.42,
+   "b": 8.385,
+   "gap": 0.26
+  },
+  {
+   "text": "Tilly Smith macht mit ihrer Familie Urlaub auf Phuket in Thailand.",
+   "spoken": "Tilly Smith macht mit ihrer Familie Urlaub auf Puket in Thailand.",
+   "a": 9.31,
+   "b": 13.255,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Am Strand fällt ihr auf: Das Meer schäumt, und das Wasser kommt immer näher.",
+   "spoken": "Am Strand fällt ihr auf: Das Meer schäumt, und das Wasser kommt immer näher.",
+   "a": 13.785,
+   "b": 18.62,
+   "gap": 0.26
+  },
+  {
+   "text": "Es geht nicht mehr zurück.",
+   "spoken": "Es geht nicht mehr zurück.",
+   "a": 19.065,
+   "b": 20.265,
+   "gap": 0.28
+  },
+  {
+   "text": "Genau das kennt sie: Zwei Wochen zuvor sah ihre Klasse einen Film über einen Tsunami auf Hawaii.",
+   "spoken": "Genau das kennt sie: Zwei Wochen zuvor sah ihre Klasse einen Film über einen Tsunami auf Hawaii.",
+   "a": 20.86,
+   "b": 26.83,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Ihre Mutter glaubt ihr nicht.",
+   "spoken": "Ihre Mutter glaubt ihr nicht.",
+   "a": 27.45,
+   "b": 28.93,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Doch ihr Vater warnt die Sicherheitsleute.",
+   "spoken": "Doch ihr Vater warnt die Sicherheitsleute.",
+   "a": 29.285,
+   "b": 31.535,
+   "gap": 0.24
+  },
+  {
+   "text": "Der Strand wird geräumt.",
+   "spoken": "Der Strand wird geräumt.",
+   "a": 31.95,
+   "b": 33.335,
+   "gap": 0.26
+  },
+  {
+   "text": "Nur Minuten später kommt die Welle.",
+   "spoken": "Nur Minuten später kommt die Welle.",
+   "a": 33.78,
+   "b": 36.065,
+   "gap": 0.38,
+   "snap": 0.5
+  },
+  {
+   "text": "Rund um den Indischen Ozean sterben etwa 230.000 Menschen.",
+   "spoken": "Rund um den Indischen Ozean sterben etwa zweihundertdreißigtausend Menschen.",
+   "a": 36.595,
+   "b": 41.185,
+   "gap": 0.3
+  },
+  {
+   "text": "An diesem Strand niemand.",
+   "spoken": "An diesem Strand niemand.",
+   "a": 41.725,
+   "b": 43.495,
+   "gap": 0.4,
+   "snap": 0.5
+  },
+  {
+   "text": "Weil ein Mädchen im Geografieunterricht aufgepasst hat.",
+   "spoken": "Weil ein Mädchen im Geografieunterricht aufgepasst hat.",
+   "a": 43.92,
+   "b": 47.165,
+   "gap": 0.4,
+   "snap": 0.5
+  }
+ ]
+}

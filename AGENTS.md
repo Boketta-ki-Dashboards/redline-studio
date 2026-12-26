@@ -5,8 +5,8 @@ Die vollständigen und verbindlichen Regeln stehen in [CLAUDE.md](CLAUDE.md) und
 1. **Einrichten:** npm ci. Musik, Referenzen und Logo liegen im Repository, nichts erneut anfordern.
 2. **Folge wählen:** npm run folge -- 4 produziert alles für eine Folge, mit --nur=cover,caption nur einzelne Schritte. Kein Folgenname fest im Code.
 3. **Format:** short 30 s, story 45 s, doku 60 s aus config/formate.json, gewählt in episodes/<folge>/stil.json. Das Markenoutro kommt immer zusätzlich.
-4. **Einstieg:** ab Bild 0 ein Motiv mit dem Gegensatz der Geschichte, siehe docs/WATCHTIME.md.
+4. **Einstieg und Tempo (Watchtime 2.0):** ab Bild 0 Motiv und Schlagzeile, bis Sekunde 5 ist der Kern klar, danach etwa alle 5 bis 7 Sekunden ein inhaltlicher Fortschritt. Echten Jahrestag als Einstieg prüfen. Drei bewertete Hook-Varianten in DRAMATURGIE.md, nur die beste vertonen. "klar": 5 in stil.json. Alles in docs/WATCHTIME.md.
 5. **Stil:** Puls, Schnitttempo, große Schrift, Musik und Stimme (voices/erzaehler-doku.json) nicht abschwächen und nicht ersetzen. Gelb #FFD600 sparsam, rote Linie nur mit Funktion.
 6. **Fakten vor Vertonung:** QUELLEN.md und DRAMATURGIE.md zuerst. Kein Bild ohne vollständigen Nachweis in media.json.
-7. **Prüfen:** npm test, dann out/kontrolle/<folge> selbst ansehen. Ein grüner Lauf genügt nicht.
+7. **Prüfen:** npm test, dann out/kontrolle/<folge> selbst ansehen, zuerst einstieg.jpg. Ein grüner Lauf genügt nicht.
 8. **Unantastbar:** veröffentlichte Folgen, das Logo assets/brand/redline-logo.png, das Outro assets/brand/outro. Keine Schlüssel oder privaten Dateien ins Repository, es ist öffentlich.

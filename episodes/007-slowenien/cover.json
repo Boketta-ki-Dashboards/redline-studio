@@ -1,0 +1,26 @@
+{
+ "titel": [
+  "SLOWENIEN",
+  "WOLLTE",
+  "RAUS"
+ ],
+ "akzent": 0,
+ "bild": "karte",
+ "figur": {
+  "x": 130,
+  "y": 150,
+  "w": 1900,
+  "schultern": false,
+  "stern": 440
+ },
+ "extra": [
+  {
+   "bild": "stimmzettel",
+   "name": "Stimmzettel",
+   "x": 735,
+   "y": 1068,
+   "w": 258,
+   "dreh": 9
+  }
+ ]
+}

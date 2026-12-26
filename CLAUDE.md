@@ -30,13 +30,21 @@ Zentral in config/formate.json, je Folge gewählt in episodes/<folge>/stil.json,
 
 ## Die ersten zwei Sekunden (ab Folge 4)
 
-Bei Folge 3 sprangen die meisten bei Sekunde 2 ab. Deshalb: ab Bild 0 ein Motiv, das den Gegensatz der Geschichte ohne Ton zeigt, dazu eine Schlagzeile und der stärkste Satz. Kein Schwarzbild, kein Intro, keine Texttafel, keine alleinstehende Jahreszahl, kein stehendes Bild, keine zweite Eröffnung („Aber wie kam es dazu?“). Vorbild: Szene hook in Folge 4. Schnittstil und Puls werden deswegen nicht verändert.
+Bei Folge 3 sprangen die meisten bei Sekunde 2 ab. Deshalb: ab Bild 0 ein Motiv, das den Gegensatz der Geschichte ohne Ton zeigt, dazu eine Schlagzeile und der stärkste Satz. Kein Schwarzbild, kein Intro, keine Texttafel, keine alleinstehende Jahreszahl, kein stehendes Bild, keine zweite Eröffnung („Aber wie kam es dazu?“). Vorbild: Szene hook in Folge 6. Schnittstil und Puls werden deswegen nicht verändert.
+
+Ab Folge 6 zusätzlich (Watchtime 2.0, Einzelheiten in docs/WATCHTIME.md):
+
+- Bis Sekunde 5 ist der außergewöhnliche Kern verstanden, danach etwa alle 5 bis 7 Sekunden ein inhaltlicher Fortschritt.
+- Echter Jahrestag am Tag der Veröffentlichung: „Heute vor … Jahren“ zuerst als Einstieg prüfen, nur wenn genau dieses Ereignis an dem Datum stattfand.
+- Drei bewertete Hook-Varianten in DRAMATURGIE.md, nur die beste vertonen.
+- "klar": 5 in stil.json ist Pflicht: In den ersten fünf Sekunden zerschneidet der Ruck nur das Bild, die Schlagzeile liegt unversehrt darüber. Einzelne Szenen können mit "klar": true oder false abweichen. Hintergrund: In Folge 5 zeigte die Analyse bei Sekunde 1 das zerschnittene Wort WEINTEN. Das war der gewollte Ruck (0,1 s), er darf entscheidende Wörter aber nicht unlesbar machen.
+- npm test und pruefung.py prüfen das automatisch, Bilder in out/kontrolle/<folge>/einstieg.jpg.
 
 ## Gelber Akzent und rote Linie (ab Folge 4)
 
 - **Akzent #FFD600:** Schrift mit "color": "akzent" in texts, höchstens eine Hervorhebung pro Szene, über den ganzen Film höchstens rund 5 % der Bildfläche, nur für Schlüsselwörter. Rot bleibt Hauptfarbe, das Logo bleibt rot. "akzent": null in stil.json schaltet ihn ab, die Schrift wird dann rot.
 - **Rote Linie:** src/doc/RedLine.jsx. Sie hat immer eine Aufgabe: trennen, verbinden, Front, Route, Zeitstrahl, Unterstreichung. Nie als Fortschrittsbalken und nie als bloße Verzierung. "linie": false schaltet sie ab.
-- Szenentypen dazu: gegen (zwei Seiten mit Trennlinie, ab cue auf dreht sie sich zur Verbindung und gibt mitte frei, ball0 springt auf dem Beat), front (Karte aus scripts/map-front.py), strahl (Zeitstrahl). buehne (Hintergrund oder Schraffur mit beliebig vielen Freistellern, zeichen beschriftet Montagen und Symbolbilder) und teile (Bundesstaat aus scripts/map-teile.py: Teile nacheinander aufbauen, Strecke zwischen zwei Orten, Zerfall) gibt es ab Folge 5. Über jede Szene legbar: "linien" (Pfad oder Unterstreichung) und "ball" (freigestellter Gegenstand fliegt oder rollt).
+- Szenentypen dazu: gegen (zwei Seiten mit Trennlinie, ab cue auf dreht sie sich zur Verbindung und gibt mitte frei, ball0 springt auf dem Beat), front (Karte aus scripts/map-front.py), strahl (Zeitstrahl). buehne (Hintergrund oder Schraffur mit beliebig vielen Freistellern, zeichen beschriftet Montagen und Symbolbilder) und teile (Bundesstaat aus scripts/map-teile.py: Teile nacheinander aufbauen, Strecke zwischen zwei Orten, Zerfall) gibt es ab Folge 5. Ab Folge 6: region (Weltgegend aus scripts/map-region.py mit Orten und Wellenringen), tafel (Kreidezeichnung, Entstehung eines Tsunamis), kette (Weitergabe einer Nachricht von Person zu Person), anteil (Prozentwert als Raster, der Rest wird nie pauschal Nein genannt), in teile zusätzlich hervor und umriss. "hinweis": [Text, x, y] setzt in jeder Szene ein lesbares Schildchen. Über jede Szene legbar: "linien" (Pfad oder Unterstreichung) und "ball" (freigestellter Gegenstand fliegt oder rollt).
 
 ## Dokumentationsfolge bearbeiten
 
@@ -45,14 +53,14 @@ Bei Folge 3 sprangen die meisten bei Sekunde 2 ab. Deshalb: ab Bild 0 ein Motiv,
 - Ablauf: npm run folge -- 2 (Ton, Szenen, Film, Titelbild, Beschreibung, Prüfung, Paket). Ohne Nummer wird die höchste Folge genommen, mit --nur=film,pruefung einzelne Schritte. Alle Skripte wählen die Folge über scripts/folgen.mjs, nirgends einen Folgennamen fest eintragen. Einzelbilder mit npm run bilder. Tests mit npm test.
 - Neuer Sprechertext: narration/text.json schreiben (text sichtbar, spoken gesprochen), python3 scripts/saetze.py <ordner> --text, damit die Stimme erzeugen (scripts/voice.py), dann scripts/saetze.py ohne --text für die Satzgrenzen, scripts/beatmap.py --beats n --outro 6. Die Zahl der Beats richtet sich nach dem Format (145 Beats sind 60 s, 109 sind 45 s).
 - Zeitleiste, Sprechertext und Untertitel schreibt node scripts/zeitleiste.mjs <nummer>, Nachweise python3 scripts/nachweise.py <ordner>.
-- Grafikszenen für jedes Thema in src/doc/grafik.jsx: route (Karte aus scripts/map-land.py), fall, bruch, lauf, tage, wochen, punkte, drei, datum (Kalendersprung), tv (Fernsehbild mit Störung), dach (Schwenk zwischen zwei Orten eines Gebäudes, Hubschrauber), gericht, bilanz (lange gegen kurze Zeit). Montagen und Schemata sind im Bild immer als solche beschriftet. Stammt ein Archivbild nicht vom erzählten Ereignis, steht das Jahr groß im Bild (tag, schild oder eigene Textzeile), nicht nur im kleinen Nachweis. Gibt es vom Kernmoment kein frei nutzbares Bild, ein Symbolbild nehmen: Personen als Silhouette oder mit abgedunkeltem Gesicht, im Bild sichtbar SYMBOLBILD, Herkunft in QUELLEN.md.
+- Grafikszenen für jedes Thema in src/doc/grafik.jsx: route (Karte aus scripts/map-land.py), fall, bruch, lauf, tage, wochen, punkte, drei, datum (Kalendersprung), tv (Fernsehbild mit Störung), dach (Schwenk zwischen zwei Orten eines Gebäudes, Hubschrauber), gericht, bilanz (lange gegen kurze Zeit). Montagen und Schemata sind im Bild immer als solche beschriftet. Stammt ein Archivbild nicht vom erzählten Ereignis, steht das Jahr groß im Bild (tag, schild oder eigene Textzeile), nicht nur im kleinen Nachweis. Schlagzeilen liegen nie über dem Bildnachweis (unten, ab y 990) und verdecken keinen Kopf. Gibt es vom Kernmoment kein frei nutzbares Bild, ein Symbolbild nehmen: Personen als Silhouette oder mit abgedunkeltem Gesicht, im Bild sichtbar SYMBOLBILD, Herkunft in QUELLEN.md.
 - Blitzgrenze: höchstens 25 % der Bildfläche mit mehr als drei Blitzen pro Sekunde, misst scripts/pruefung.py. Nichts mit starkem Hell-Dunkel-Wechsel schnell durchblättern. Auch schnelle Schwenks über kontrastreiche Motive (Bäume, Fassaden) treiben den Wert, dort die Kamerafahrt verkürzen.
 - Schnittregeln stehen in docs/ANALYSE.md. Der Puls auf jedem Beat, der Ruck alle zwei Beats, schnelle Schnitte und riesige Schrift sind vom Auftraggeber ausdrücklich gewünscht und dürfen nicht abgeschwächt werden. Stärke in src/doc/look.jsx (PULS), "ruhig": true schaltet in einer Szene nur den Ruck ab.
 - texts sind Schlagzeilen: size, w und h sind Obergrenzen, die Schrift füllt den Platz selbst. pos o, m oder u. von und bis verweisen auf cues, hinten legt sie hinter die freigestellte Person. cuts schneidet innerhalb einer Szene auf anderen Ausschnitt oder anderes Bild.
 
 ## Watchtime
 
-Jede neue Folge folgt docs/WATCHTIME.md (Curiosity Reloops): sofort Inhalt, starke erste Aussage, früh eine zentrale Frage, etwa alle 7 bis 12 Sekunden ein natürlicher Spannungsimpuls (im Format story alle 6 bis 10), jede offene Frage wird beantwortet oder ehrlich als ungeklärt benannt. DRAMATURGIE.md vor der Vertonung schreiben.
+Jede neue Folge folgt docs/WATCHTIME.md (Curiosity Reloops): sofort Inhalt, starke erste Aussage, früh eine zentrale Frage, etwa alle 5 bis 7 Sekunden ein inhaltlicher Fortschritt, jede offene Frage wird beantwortet oder ehrlich als ungeklärt benannt. DRAMATURGIE.md vor der Vertonung schreiben.
 
 ## Markenoutro
 
@@ -62,7 +70,7 @@ Jede neue Folge folgt docs/WATCHTIME.md (Curiosity Reloops): sofort Inhalt, star
 
 ## Folgennummer und Titelbild
 
-- Redaktionsplan: 001 Der letzte Tag der Sowjetunion, 002 Juliane Koepcke und LANSA-Flug 508, 003 Nicolae Ceaușescu und Weihnachten 1989, 004 Der Weihnachtsfrieden von 1914 (ersetzt den sowjetischen Weihnachtsbaum, der ist derzeit nicht geplant), 005 Der Tag, an dem Jugoslawien weinte (Tito). Nennt ein Auftrag eine Nummer, gilt diese, auch wenn eine Nummer dazwischen noch fehlt.
+- Redaktionsplan: 001 Der letzte Tag der Sowjetunion, 002 Juliane Koepcke und LANSA-Flug 508, 003 Nicolae Ceaușescu und Weihnachten 1989, 004 Der Weihnachtsfrieden von 1914 (ersetzt den sowjetischen Weihnachtsbaum, der ist derzeit nicht geplant), 005 Der Tag, an dem Jugoslawien weinte (Tito), 006 Das Mädchen, das den Tsunami erkannte (Tilly Smith), 007 Als Slowenien Jugoslawien verlassen wollte. Eine Folge 008 im Format short ist angekündigt, Thema offen. Nennt ein Auftrag eine Nummer, gilt diese, auch wenn eine Nummer dazwischen noch fehlt.
 
 - Jedes neue Thema ist automatisch die nächste Folge. Der Ordner heißt episodes/<dreistellige Nummer>-<kurzname>. Ohne Vorgabe ist die Nummer die höchste vorhandene plus eins (node scripts/folgen.mjs --naechste). Nicht nachfragen. Änderungen an einer bestehenden Folge bekommen keine neue Nummer.
 - Zu jeder Folge gehört ohne Aufforderung ein Titelbild, 1080 x 1920 hochkant. cover.json im Folgenordner anlegen (titel als drei kurze Zeilen, bild aus media.json, figur mit x, y und w, für Motive ohne Schultern schultern false), dann npm run cover -- <nummer>. Das Ergebnis ist episodes/<folge>/cover.png. Danach immer die Kontrollvorschau out/kontrolle/<folge>/cover-vorschau.png ansehen (3:4-Raster, Aufrufanzeige, kleine Kacheln, alle Titelbilder der Reihe nebeneinander). Die nachgestellte Oberfläche kommt nie ins Titelbild.

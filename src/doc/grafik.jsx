@@ -56,8 +56,8 @@ export function Wochen({s}){
 const Mensch=({x,y,g,farbe,rand})=><g transform={`translate(${x} ${y}) scale(${g})`} fill={farbe} stroke={rand} strokeWidth={rand?4:0}><circle cx="0" cy="-34" r="13"/><path d="M-19 34V-4Q-19 -17 -6 -17H6Q19 -17 19 -4V34Z"/></g>;
 // punkte: s.n Menschen als Zeichen. Ab cue nur bleibt eines hell.
 export function Punkte({s}){
- const f=useCurrentFrame(),{e}=usePuls(),nur=f>=(s.cues.nur??1e9),sp=23,r=Math.ceil(s.n/sp),held=Math.floor(s.n*.62);
- return <div style={fill}><Bg dark kind="leer"/><svg width="1920" height="1080" style={{...fill,transform:`scale(${(1+.03*f/s.frames)*(1+.012*e)})`}}>{Array.from({length:s.n},(_,i)=>{const x=122+i%sp*76,y=606+Math.floor(i/sp)*112,an=!s.cues.voll||f>=Math.floor(i/s.n*s.cues.voll),h=i===held;return an&&<Mensch key={i} x={x} y={y} g={h&&nur?1.5+.12*e:1.12} farbe={nur?(h?C.weiss:'#2a080b'):C.rot} rand={nur&&!h?'#6d0d10':null}/>;})}</svg><Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
+ const f=useCurrentFrame(),{e}=usePuls(),nur=f>=(s.cues.nur??1e9),sp=s.spalten||23,dx=s.dx||76,r=Math.ceil(s.n/sp),held=Math.floor(s.n*.62);
+ return <div style={fill}><Bg dark kind="leer"/><svg width="1920" height="1080" style={{...fill,transform:`scale(${(1+.03*f/s.frames)*(1+.012*e)})`}}>{Array.from({length:s.n},(_,i)=>{const x=122+i%sp*dx,y=606+Math.floor(i/sp)*112,an=!s.cues.voll||f>=Math.floor(i/s.n*s.cues.voll),h=i===held;return an&&<Mensch key={i} x={x} y={y} g={h&&nur?1.5+.12*e:1.12} farbe={nur?(h?C.weiss:'#2a080b'):C.rot} rand={nur&&!h?'#6d0d10':null}/>;})}</svg><Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
 }
 // drei: drei Gestalten im hellen Eingang, reine Schattenrisse
 export function Drei({s}){
@@ -125,7 +125,7 @@ export function Gegen({s,ep}){
  {p<1&&seite(c.links,c.lcam,'polygon(0 0,53.75% 0,46.4% 100%,0 100%)',-p*1080,0)}{p<1&&seite(c.rechts,c.rcam,'polygon(53.75% 0,100% 0,100% 100%,46.4% 100%)',p*1080,880)}
  <div style={{...fill,background:'linear-gradient(180deg,#0a0304c8,#0a030433 40%,#0a030422 58%,#0a0304dd)',opacity:1-.35*p}}/>{s.shade&&<Shade k={s.shade}/>}
  {st.linie&&<svg width="1920" height="1080" style={fill}><RedLine d={drehlinie(p,{y:p>0?560+p*(s.liniey?s.liniey-560:380):560})} w={18}/></svg>}
- {s.ball0&&<Ball ep={ep} img={s.ball0} x={960+p*(s.ballx||0)} y={yb} g={s.ballg||330} r={dr} druck={s.still?0:Math.max(0,1-ph*7)}/>}
+ {(s.marken||[]).map(([t,x,y],i)=><Zeichen key={i} t={t} style={{left:x,top:y}}/>)}{s.ball0&&<Ball ep={ep} img={s.ball0} x={960+p*(s.ballx||0)} y={yb} g={s.ballg||330} r={dr} druck={s.still?0:Math.max(0,1-ph*7)}/>}
  <Texte s={s} f={f}/><Credit m={p>.5&&mm?mm:{...ep.media[c.links],motiv:'Montage'+(s.ball0?', Ball: '+ep.media[s.ball0].urheber+', '+ep.media[s.ball0].lizenz:'')+'. '+ep.media[c.links].motiv+(s.beide?`, ${ep.media[c.links].datum} / ${ep.media[c.rechts].motiv}`:''),...(s.beide?{datum:ep.media[c.rechts].datum}:{})}}/></div>;
 }
 // front: Karte aus scripts/map-front.py. sicht nennt Anfangs- und Endausschnitt, cues: los, da (Kamera), linie (Front zeichnet sich), abschnitt (hervorgehobener Teil), aus (Abschnitt erlischt)
@@ -145,22 +145,62 @@ export function Strahl({s,ep}){
  <svg width="1920" height="1080" style={{...fill,transform:`scale(${1+.02*f/s.frames})`}}><path d={`M${a[0]} 800H${a[1]}`} stroke="#6d0d10" strokeWidth="10"/><RedLine d={`M${a[0]} 800H${a[1]}`} p={p} w={18}/>{J.map((j,i)=>{const an=p>=i/(J.length-1)-.01,ends=i===0||i===J.length-1;return <g key={j}><circle cx={x(i)} cy="800" r={(ends?24:15)*(1+(an?.12*e:0))} fill={an?C.weiss:'#6d0d10'} stroke={C.schwarz} strokeWidth="6"/>{(J.length<=8||ends)&&<text x={x(i)} y={ends?905:890} textAnchor="middle" fontFamily={HEAD} fontWeight="900" fontSize={ends?104:70} fill={an?C.weiss:'#8f0c0f'}>{j}</text>}</g>;})}</svg>
  {s.links&&<Sub t={s.links} x={200} y={690} size={62} style={{transform:'translateX(-24px)'}}/>}{s.rechts&&p>.97&&<Sub t={s.rechts} x={1120} y={690} size={62} style={{width:624,textAlign:'right'}}/>}<Texte s={s} f={f}/>{m?<Credit m={m}/>:<div style={note}>{s.note}</div>}</div>;
 }
+// Gut lesbarer Hinweis im Bild, z. B. SYMBOLBILD
+export const Zeichen=({t,style})=><div style={{position:'absolute',background:'#0a0304d0',color:C.weiss,fontFamily:HEAD,fontWeight:700,fontSize:44,lineHeight:1,letterSpacing:1,padding:'7px 14px 10px',...style}}>{t}</div>;
 // buehne: Hintergrundbild oder Schraffur, davor beliebig viele Freisteller. figuren: [{img,x,y,w,von,dx,dunkel}], dx verschiebt waehrend der Szene. hinten-Texte liegen zwischen Hintergrund und Figuren.
 export function Buehne({s,ep}){
  const f=useCurrentFrame(),{e}=usePuls(),c=take(s,f),b=c.img&&ep.media[c.img],z=1+PULS.foto*e,q=b&&mixCam(c.cam[0],c.cam[1],c.p);
  return <div style={{...fill,background:C.schwarz}}>{b?<Img src={src(ep,c.img)} style={{...place(b.w,b.h,[q[0],q[1],q[2]*z]),filter:`blur(${c.unscharf||0}px) brightness(${c.licht||.7})`}}/>:<Bg kind={s.redbg||'linien'} dark={!s.redbg}/>}
  {c.glut&&<div style={{...fill,background:`radial-gradient(ellipse 46% 62% at ${c.glut}% 46%,#ff2a20cc,#b0140f66 48%,transparent 74%)`,mixBlendMode:'screen'}}/>}<Texte s={s} f={f} hinten/>
  {c.figuren.map((g,i)=>{const a=g.von?s.cues[g.von]:0;if(f<a) return null;const p=(f-a)/Math.max(1,s.frames-a),rein=Math.exp(-(f-a)/3.4);return <Img key={i} src={src(ep,g.img,true)} style={{position:'absolute',left:g.x+(g.dx||0)*p+(g.von?(g.seite||0)*rein*160:0),top:g.y,width:g.w,maxWidth:'none',transform:`scale(${(1+(g.grow??.07)*p)*(1+PULS.foto*1.3*e)})`,transformOrigin:'50% 40%',filter:`drop-shadow(0 0 30px #0a0304) brightness(${g.licht||1})`}}/>;})}
- <Shade k={s.shade}/><Texte s={s} f={f}/>{s.zeichen&&<div style={{position:'absolute',right:70,bottom:32,background:'#0a0304d0',color:C.weiss,fontFamily:HEAD,fontWeight:700,fontSize:44,lineHeight:1,letterSpacing:1,padding:'7px 14px 10px'}}>{s.zeichen}</div>}<Credit m={ep.media[(c.nachweis||c.figuren[0]?.img)??c.img]}/></div>;
+ <Shade k={s.shade}/><Texte s={s} f={f}/>{s.zeichen&&<Zeichen t={s.zeichen} style={{right:70,bottom:32}}/>}<Credit m={ep.media[(c.nachweis||c.figuren[0]?.img)??c.img]}/></div>;
 }
 // teile: Bundesstaat aus scripts/map-teile.py. sicht [[x,y,zoom],[x,y,zoom]] in Kartenmass. teile {Name: cue} baut auf, ohne Angabe sind alle da. strecke [Ort,Ort] mit cues los und da. weg [Namen] loest sich ab cue bruch.
 export function Teile({s,ep}){
- const f=useCurrentFrame(),{e}=usePuls(),k=ep.karte,g=s.weg?lin(f,s.cues.bruch,s.frames,0,1):0,ruck=s.weg?ease(lin(f,s.cues.bruch,s.cues.bruch+12,0,1)):0,p=f/s.frames,q=mixCam(s.sicht[0],s.sicht[1],s.cues.da?ease(lin(f,s.cues.los??0,s.cues.da,0,1)):p),z=q[2]*(1+.014*e),X=s.x??1230,Y=540,T=([a,b])=>[X+(a-q[0])*z,Y+(b-q[1])*z];
+ const f=useCurrentFrame(),{e}=usePuls(),k=ep.karte,g=s.weg?lin(f,s.cues.bruch,s.frames,0,1):0,ruck=s.weg?ease(lin(f,s.cues.bruch,s.cues.bruch+12,0,1)):0,p=f/s.frames,q=mixCam(s.sicht[0],s.sicht[1],s.cues.da?ease(lin(f,s.cues.los??0,s.cues.da,0,1)):p),z=q[2]*(1+.014*e),X=s.x??1230,Y=s.y??540,T=([a,b])=>[X+(a-q[0])*z,Y+(b-q[1])*z];
  const zeile={'Bosnien und Herzegowina':['BOSNIEN UND','HERZEGOWINA']},gr=s.schrift||34;
  return <div style={{...fill,background:'#0b0405'}}><svg width="1920" height="1080" style={fill}><g transform={`translate(${X-q[0]*z} ${Y-q[1]*z}) scale(${z})`}><path d={k.land} fill="#250709" stroke="#3f0b0d" strokeWidth={2/z}/>
- {Object.entries(k.teile).map(([n,t])=>{const a=s.teile?s.cues[s.teile[n]]:0;if(a===undefined||f<a) return null;const w=s.weg?.includes(n),neu=s.teile?Math.exp(-(f-a)/9):0,dx=w?-(16*ruck+26*g):0,dy=w?-(10*ruck+16*g):0;return <g key={n} transform={`translate(${dx} ${dy})`}><path d={t.d} fill={s.matt||(w&&ruck>0)?'#4b0b0d':'#c81613'} stroke="#f3e6d2" strokeWidth={(w&&ruck>0?4.6:3)/z}/>{neu>.02&&<path d={t.d} fill="#fff3df" opacity={neu*.9}/>}</g>;})}</g>
+ {Object.entries(k.teile).map(([n,t])=>{const a=s.teile?s.cues[s.teile[n]]:0;if(a===undefined||f<a) return null;const w=s.weg?.includes(n),neu=s.teile?Math.exp(-(f-a)/9):0,dx=w?-(16*ruck+26*g):0,dy=w?-(10*ruck+16*g):0;return <g key={n} transform={`translate(${dx} ${dy})`}><path d={t.d} fill={s.hervor?(s.hervor.includes(n)?'#e3231b':'#3d0a0c'):s.matt||(w&&ruck>0)?'#4b0b0d':'#c81613'} stroke="#f3e6d2" strokeWidth={(w&&ruck>0?4.6:3)/z}/>{neu>.02&&<path d={t.d} fill="#fff3df" opacity={neu*.9}/>}</g>;})}</g>
+ {s.umriss&&<RedLine d={k.teile[s.umriss].d.replace(/(-?[\d.]+) (-?[\d.]+)/g,(_,a,b)=>T([+a,+b]).map(v=>v.toFixed(1)).join(' '))} p={ease(lin(f,s.cues.umriss??0,(s.cues.umriss??0)+(s.udauer||30),0,1))} w={12}/>}
  {s.namen!==false&&Object.entries(k.teile).map(([n,t])=>{const a=s.teile?s.cues[s.teile[n]]:0;if(a===undefined||f<a) return null;const w=s.weg?.includes(n),o=T([t.mitte[0]-(w?16*ruck+26*g:0),t.mitte[1]-(w?10*ruck+16*g:0)]),L=zeile[n]||[n.toUpperCase()];return <g key={n}>{L.map((l,i)=><text key={i} x={o[0]+(s.versatz?.[n]?.[0]||0)} y={o[1]+(s.versatz?.[n]?.[1]||0)+i*gr*.98} textAnchor="middle" fontFamily={HEAD} fontWeight="900" fontSize={gr} fill={C.weiss} stroke="#0a0304" strokeWidth="7" paintOrder="stroke">{l}</text>)}</g>;})}
  {s.strecke&&(()=>{const [a,b]=s.strecke.map(o=>T(k.orte[o])),r=ease(lin(f,s.cues.los??0,s.cues.da,0,1));return <RedLine d={`M${a[0]} ${a[1]}Q${(a[0]+b[0])/2-40} ${(a[1]+b[1])/2-150} ${b[0]} ${b[1]}`} p={r} w={13}/>;})()}
  {(s.orte||[]).map(n=>{const o=T(k.orte[n]);return <g key={n}><circle cx={o[0]} cy={o[1]} r={14*(1+.12*e)} fill={C.weiss} stroke={C.schwarz} strokeWidth="6"/><text x={o[0]+(s.links?.includes(n)?-28:28)} y={o[1]+20} textAnchor={s.links?.includes(n)?'end':'start'} fontFamily={HEAD} fontWeight="900" fontSize="74" fill={C.weiss} stroke="#0a0304" strokeWidth="10" paintOrder="stroke">{n.toUpperCase()}</text></g>;})}</svg>
  {s.schatten!==false&&<div style={{...fill,background:'linear-gradient(90deg,#0a0304e0,#0a030466 36%,transparent 54%)'}}/>}<Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
+}
+// region: Weltgegend aus scripts/map-region.py. orte [[Name, cue oder null, 'links' optional]], ringe {ort, von, tempo} breiten sich ab der Marke aus, strecke [Ort,Ort] mit cues los und da.
+export function Region({s,ep}){
+ const f=useCurrentFrame(),{e}=usePuls(),k=ep.karte,q=mixCam(s.sicht[0],s.sicht[1],ease(lin(f,s.cues.fahrt??0,s.cues.ziel??s.frames,0,1))),z=q[2]*(1+.012*e),X=s.x??960,Y=s.y??540,T=([a,b])=>[X+(a-q[0])*z,Y+(b-q[1])*z],r=s.ringe,ra=r?s.cues[r.von]??0:0,c=r&&T(k.orte[r.ort]);
+ return <div style={{...fill,background:'#0b0405'}}><svg width="1920" height="1080" style={fill}>
+ {r&&f>=ra&&Array.from({length:r.n||6},(_,i)=>{const R=((f-ra)*(r.tempo||9)-i*(r.abstand||120))*(z/ (r.bezug||z));return R>4&&<g key={i}><circle cx={c[0]} cy={c[1]} r={R} fill="none" stroke="#0a0304" strokeWidth="16" opacity=".5"/><circle cx={c[0]} cy={c[1]} r={R} fill="none" stroke={C.hell} strokeWidth={Math.max(3,11-i*1.2)} opacity={Math.max(.12,1-R/(r.weit||1500))}/></g>;})}
+ <g transform={`translate(${X-q[0]*z} ${Y-q[1]*z}) scale(${z})`}><path d={k.land} fill="#6d0d10" stroke="#e98b78" strokeWidth={2/z}/></g>
+ {s.strecke&&f>=(s.cues.los??0)&&(()=>{const [a,b]=s.strecke.map(o=>T(k.orte[o]));return <RedLine d={`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`} p={ease(lin(f,s.cues.los??0,s.cues.da,0,1))} w={14}/>;})()}
+ {(s.orte||[]).map(([n,von,li])=>{if(von&&f<s.cues[von]) return null;const o=T(k.orte[n]),l=li==='links';return <g key={n}><circle cx={o[0]} cy={o[1]} r={15*(1+.14*e)} fill={C.weiss} stroke={C.schwarz} strokeWidth="6"/><text x={o[0]+(l?-30:30)} y={o[1]+22} textAnchor={l?'end':'start'} fontFamily={HEAD} fontWeight="900" fontSize={s.schrift||76} fill={C.weiss} stroke="#0a0304" strokeWidth="11" paintOrder="stroke">{n.toUpperCase()}</text></g>;})}</svg>
+ {s.schatten&&<div style={{...fill,background:s.schatten==='unten'?'linear-gradient(0deg,#0a0304ee,#0a030488 26%,transparent 46%)':'linear-gradient(90deg,#0a0304e0,#0a030466 36%,transparent 54%)'}}/>}<Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
+}
+// tafel: Kreidezeichnung an der Schultafel. Seebeben hebt den Meeresboden (cue beben), die Welle laeuft zur Kueste (cue welle). Die rote Linie ist der Wasserspiegel.
+export function Tafel({s}){
+ const f=useCurrentFrame(),{e}=usePuls(),st=useStil(),b=s.cues.beben??1e9,w=s.cues.welle??1e9,u=ease(lin(f,b,b+7,0,1)),p=lin(f,w,w+(s.lauf||80),0,1),zi=ease(lin(f,-6,12,0,1)),kr='#f3e7d3',cx=560+p*900,am=f<w?0:46+120*Math.pow(p,2.2),br=210-70*p,W=[];
+ for(let x=150;x<=1560;x+=15) W.push([x,400+7*Math.sin(x/42+f/9)-am*Math.exp(-Math.pow((x-cx)/br,2))]);
+ const d='M'+W.map(o=>o.map(v=>v.toFixed(1)).join(' ')).join('L'),rau={filter:'url(#kreide)'};
+ return <div style={{...fill,background:'#2b1214'}}><div style={{position:'absolute',left:34,top:30,width:1852,height:1020,background:'radial-gradient(ellipse at 40% 35%,#231a1a,#120c0d 75%)',boxShadow:'inset 0 0 0 10px #5a1d17,inset 0 0 90px #000'}}/>
+ <svg width="1920" height="1080" style={{...fill,transform:`scale(${(1+.035*f/s.frames)*(1+.016*e)})`}}><defs><filter id="kreide"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></defs>
+ <g transform="translate(60 178) scale(.94 .84)"><g style={rau} fill="none" stroke={kr} strokeLinecap="round" strokeLinejoin="round" opacity=".92"><path pathLength="1" strokeDasharray={`${zi} 2`} strokeWidth="9" d={`M620 760L900 742L1180 690L1400 560L1560 400L1800 330`}/><path pathLength="1" strokeDasharray={`${zi} 2`} strokeWidth="9" d={`M150 ${775-u*46}L590 ${768-u*46}`}/><path strokeWidth="6" strokeDasharray="4 20" d="M600 640L560 960"/>
+ {u>0&&<><path strokeWidth="9" d={`M420 ${880-u*20}V800M390 830L420 ${796}L450 830`}/><path strokeWidth="7" d="M640 830l34 26-40 18 46 30M500 900l-30 28 44 14-30 34"/></>}
+ <path strokeWidth="8" opacity={zi} d="M1720 345v-92m0 0c-46-31-77-8-86 18m86-18c-20-46-62-54-92-40m92 40c31-40 71-35 89-9m-89 9c48-14 77 6 83 37"/></g>
+ {st.linie?<RedLine d={d} p={zi} w={15} puls={false}/>:<path d={d} fill="none" stroke={kr} strokeWidth="12"/>}
+ <g style={rau} fill={kr} fontFamily={HEAD} fontWeight="700" fontSize="64" letterSpacing="2">{u>.5&&<text x="170" y="920">SEEBEBEN</text>}{f>=w&&<text x={Math.min(1180,cx-90)} y={400-am-46}>WELLE</text>}{zi>.9&&<text x="1600" y="470">KÜSTE</text>}</g></g></svg>
+ <Texte s={s} f={f}/><div style={note}>{s.note||'Schema, nicht maßstäblich'}</div></div>;
+}
+// kette: Weitergabe einer Nachricht ueber einem Foto. knoten [[Beschriftung, x, y, cue, Groesse]], die rote Linie laeuft von einem zum naechsten.
+export function Kette({s,ep}){
+ const f=useCurrentFrame(),{e}=usePuls(),c=take(s,f),m=ep.media[c.img],q=mixCam(c.cam[0],c.cam[1],c.p),K=s.knoten;
+ return <div style={{...fill,background:C.schwarz}}><Img src={src(ep,c.img)} style={{...place(m.w,m.h,[q[0],q[1],q[2]*(1+PULS.foto*e)]),filter:`brightness(${s.licht||.5})`}}/><svg width="1920" height="1080" style={fill}>
+ {K.slice(1).map((n,i)=>{const a=s.cues[n[3]]-12,v=K[i];return f>=a&&<RedLine key={i} d={`M${v[1]} ${v[2]}L${n[1]} ${n[2]}`} p={ease(lin(f,a,a+14,0,1))} w={15}/>;})}
+ {K.map((n,i)=>{const a=n[3]?s.cues[n[3]]:0;if(f<a) return null;const g=(n[4]||3)*(1+.5*Math.exp(-(f-a)/4))*(1+.05*e);return <g key={i}><circle cx={n[1]} cy={n[2]} r={g*34} fill="#0a0304" stroke={C.hell} strokeWidth="9"/><Mensch x={n[1]} y={n[2]+g*21} g={g*.55} farbe={C.weiss}/><text x={n[1]} y={n[2]+g*34+78} textAnchor="middle" fontFamily={HEAD} fontWeight="900" fontSize="74" fill={C.weiss} stroke="#0a0304" strokeWidth="11" paintOrder="stroke">{n[0]}</text></g>;})}</svg><Shade k={s.shade}/><Texte s={s} f={f}/><Credit m={m}/></div>;
+}
+// anteil: Raster aus n Feldern, davon anteil Prozent gefuellt. legende [gefuellt, Rest]. Der Rest wird nie als Nein bezeichnet, wenn er auch Nichtwaehler enthaelt.
+export function Anteil({s}){
+ const f=useCurrentFrame(),{e}=usePuls(),n=s.n||200,sp=s.spalten||40,voll=n*s.anteil/100,p=lin(f,s.cues.los??0,s.cues.voll,0,n),w=1752/sp;
+ return <div style={fill}><Bg dark kind="leer"/><svg width="1920" height="1080" style={{...fill,transform:`scale(${(1+.03*f/s.frames)*(1+.012*e)})`}}>{Array.from({length:n},(_,i)=>{const sN=Math.ceil(n/sp),x=84+Math.floor(i/sN)*w,y=(s.y||500)+i%sN*w,an=i<voll,da=i<p;return <rect key={i} x={x} y={y} width={w-7} height={w-7} fill={an&&da?C.rot:'#1d0608'} stroke={an&&da?'none':'#6d0d10'} strokeWidth="2.5"/>;})}
+ {(s.legende||[]).map((t,i)=>{const y=(s.y||500)+Math.ceil(n/sp)*w+62+i*66;return <g key={i}><rect x="84" y={y-34} width="38" height="38" fill={i?'#1d0608':C.rot} stroke={i?'#6d0d10':'none'} strokeWidth="2.5"/><text x="142" y={y} fontFamily={HEAD} fontWeight="700" fontSize="52" fill={C.weiss}>{t}</text></g>;})}</svg><Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
 }

@@ -1,0 +1,274 @@
+{
+ "kinder": {
+  "motiv": "Symbolbild: Kinder am Strand Mai Khao, Phuket",
+  "datum": "2015",
+  "urheber": "::::=UT=:::: / Panoramio",
+  "urheberOriginal": "::::=UT=::::",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Tambon_Mai_Khao,_Amphoe_Thalang,_Chang_Wat_Phuket_83110,_Thailand_-_panoramio_(2).jpg",
+  "datei": "Unnamed Road, Tambon Mai Khao, Amphoe Thalang, Chang Wat Phuket 83110, Thailand - panoramio (2).jpg",
+  "credit": "https://web.archive.org/web/20161101004001/http://www.panoramio.com/photo/124396047",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "width": 1920
+  }
+ },
+ "sonne": {
+  "motiv": "Symbolbild: Kind am Strand Mai Khao, Phuket",
+  "datum": "2015",
+  "urheber": "::::=UT=:::: / Panoramio",
+  "urheberOriginal": "::::=UT=::::",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Tambon_Mai_Khao,_Amphoe_Thalang,_Chang_Wat_Phuket_83110,_Thailand_-_panoramio_(2).jpg",
+  "datei": "Unnamed Road, Tambon Mai Khao, Amphoe Thalang, Chang Wat Phuket 83110, Thailand - panoramio (2).jpg",
+  "credit": "https://web.archive.org/web/20161101004001/http://www.panoramio.com/photo/124396047",
+  "file": "kinder",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "width": 1900,
+   "mask": "sonne.png",
+   "crop": [
+    0.4,
+    0.27,
+    0.86,
+    0.86
+   ]
+  }
+ },
+ "welle": {
+  "motiv": "Der Tsunami in Ao Nang, Thailand",
+  "datum": "26.12.2004",
+  "urheber": "David Rydevik",
+  "urheberOriginal": "David Rydevik (email: david.rydevikgmail.com), Stockholm, Sweden.",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2004-tsunami.jpg",
+  "datei": "2004-tsunami.jpg",
+  "credit": "Originally at Bild:Davidsvågfoto.JPG.",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.2,
+   "width": 1900
+  }
+ },
+ "schaum": {
+  "motiv": "Strand Mai Khao, Phuket",
+  "datum": "2012",
+  "urheber": "Michelle Maria",
+  "urheberOriginal": "Michelle Maria",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "Michelle Maria",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Marriott_Beach_Club_-_panoramio_(22).jpg",
+  "datei": "Phuket Thailand Marriott Beach Club - panoramio (22).jpg",
+  "credit": "https://web.archive.org/web/20161025011457/http://www.panoramio.com/photo/87933430",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "local": 0.2,
+   "width": 1920
+  }
+ },
+ "gischt": {
+  "motiv": "Strand Mai Khao, Phuket",
+  "datum": "2012",
+  "urheber": "Michelle Maria",
+  "urheberOriginal": "Michelle Maria",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "Michelle Maria",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Marriott_Beach_Club_-_panoramio_(35).jpg",
+  "datei": "Phuket Thailand Marriott Beach Club - panoramio (35).jpg",
+  "credit": "https://web.archive.org/web/20161025082227/http://www.panoramio.com/photo/87934226",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.1,
+   "local": 0.2,
+   "width": 1920
+  }
+ },
+ "brandung": {
+  "motiv": "Strand Mai Khao, Phuket",
+  "datum": "2012",
+  "urheber": "Michelle Maria",
+  "urheberOriginal": "Michelle Maria",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "Michelle Maria",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Marriott_Beach_Club_-_panoramio_(14).jpg",
+  "datei": "Phuket Thailand Marriott Beach Club - panoramio (14).jpg",
+  "credit": "https://web.archive.org/web/20161025224842/http://www.panoramio.com/photo/87933415",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.8,
+   "width": 1920
+  }
+ },
+ "strand": {
+  "motiv": "Strand Mai Khao, Phuket",
+  "datum": "2012",
+  "urheber": "Mikhail Deynekin",
+  "urheberOriginal": "Mikhail Deynekin",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "Mikhail Deynekin",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Mai_Khao_Beach_-_panoramio.jpg",
+  "datei": "Mai Khao Beach - panoramio.jpg",
+  "credit": "https://web.archive.org/web/20161026232208/http://www.panoramio.com/photo/83478841",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "local": 0.2,
+   "width": 1920
+  }
+ },
+ "kueste": {
+  "motiv": "Strand Mai Khao, Phuket",
+  "datum": "2012",
+  "urheber": "Michelle Maria",
+  "urheberOriginal": "Michelle Maria",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "Michelle Maria",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Marriott_Beach_Club_-_panoramio_(6).jpg",
+  "datei": "Phuket Thailand Marriott Beach Club - panoramio (6).jpg",
+  "credit": "https://web.archive.org/web/20161025115721/http://www.panoramio.com/photo/87933304",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.1,
+   "width": 1920
+  }
+ },
+ "hotelweg": {
+  "motiv": "Strand Mai Khao, Phuket",
+  "datum": "2012",
+  "urheber": "Michelle Maria",
+  "urheberOriginal": "Michelle Maria",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "Michelle Maria",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Marriott_Beach_Club_-_panoramio_(9).jpg",
+  "datei": "Phuket Thailand Marriott Beach Club - panoramio (9).jpg",
+  "credit": "https://web.archive.org/web/20161025115234/http://www.panoramio.com/photo/87933389",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.75,
+   "width": 1920
+  }
+ },
+ "schuhe": {
+  "motiv": "Strand Mai Khao, Phuket",
+  "datum": "2015",
+  "urheber": "::::=UT=:::: / Panoramio",
+  "urheberOriginal": "::::=UT=::::",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Tambon_Mai_Khao,_Amphoe_Thalang,_Chang_Wat_Phuket_83110,_Thailand_-_panoramio_(1).jpg",
+  "datei": "Unnamed Road, Tambon Mai Khao, Amphoe Thalang, Chang Wat Phuket 83110, Thailand - panoramio (1).jpg",
+  "credit": "https://web.archive.org/web/20161030154147/http://www.panoramio.com/photo/124379442",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.5,
+   "width": 1900
+  }
+ },
+ "hilo46": {
+  "motiv": "Zerstörungen nach dem Tsunami, Hilo, Hawaii",
+  "datum": "01.04.1946",
+  "urheber": "US-Nationalarchiv",
+  "urheberOriginal": "Unknown authorUnknown author or not provided",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Hawaii_-_Hilo_-_NARA_-_23937267.jpg",
+  "datei": "Hawaii - Hilo - NARA - 23937267.jpg",
+  "credit": "U.S. National Archives and Records Administration",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.3,
+   "width": 1920,
+   "crop": [
+    0.07,
+    0.115,
+    0.945,
+    0.945
+   ]
+  }
+ },
+ "patong": {
+  "motiv": "Patong, Phuket, nach dem Tsunami",
+  "datum": "Dezember 2004",
+  "urheber": "Milei.vencel",
+  "urheberOriginal": "Milei.vencel",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phuket_after_tsunami_(2004).jpg",
+  "datei": "Phuket after tsunami (2004).jpg",
+  "credit": "Own work",
+  "file": "phuket04",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1700
+  }
+ },
+ "boot": {
+  "motiv": "Gestrandetes Fischerboot, Ban Nam Khem, Thailand",
+  "datum": "2005",
+  "urheber": "Stephen Kennedy",
+  "urheberOriginal": "Stephen Kennedy from atlanta, usa",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:The_tsunami_left_this_boat.jpg",
+  "datei": "The tsunami left this boat.jpg",
+  "credit": "ship ashore",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "flagge": {
+  "motiv": "Warnflagge am Strand Mai Khao",
+  "datum": "2017",
+  "urheber": "Uwe Aranas / CEphoto",
+  "urheberOriginal": "CEphoto, Uwe Aranas",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Mai-Khao-Beach_Phuket_Warning-flag-01.jpg",
+  "datei": "Mai-Khao-Beach Phuket Warning-flag-01.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "width": 1920
+  }
+ }
+}

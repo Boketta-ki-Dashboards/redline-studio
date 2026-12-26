@@ -28,8 +28,14 @@ def main(ep, film):
     D = np.abs(np.diff(F.astype(np.int16), axis=0)).mean((1, 2, 3)); still = max((len(q) for q in ''.join('x' if v < .02 else ' ' for v in D).split()), default=0); ok('Laengster Stillstand', f'{still} Bilder', still < 12)
     # Schnitte: an jedem geplanten Schnitt muss sich das Bild wirklich aendern
     n = subprocess.run(['node', '--input-type=module', '-e', "import {load} from './scripts/build-episode.mjs';import {resolve} from './src/doc/timeline.mjs';console.log(JSON.stringify(resolve(load(process.argv[1])).map(s=>[s.id,s.from,s.frames])))", str(ep)], capture_output=True, text=True, check=True).stdout; S = json.loads(n); tr = sum(D[f - 1] > 3 for _, f, _ in S[1:]); ok('Szenenwechsel im Bild', f'{tr} von {len(S) - 1}', tr >= len(S) - 2)
+    # Einstieg (ab Folge 6 Pflicht, siehe docs/WATCHTIME.md): Bild 0 zeigt ein Motiv, die Sprache setzt sofort ein, in den ersten fuenf Sekunden steht nichts laenger als 1,5 s
+    if st.get('klar'):
+        js = "import {load} from './scripts/build-episode.mjs';import {resolve} from './src/doc/timeline.mjs';console.log(JSON.stringify(resolve(load(process.argv[1])).flatMap(s=>[s.from,...s.cuts.map(c=>s.from+c.f),...Object.values(s.cues).map(f=>s.from+f)])))"
+        T5 = sorted({0, 5 * fps, *(f for f in json.loads(subprocess.run(['node', '--input-type=module', '-e', js, str(ep)], capture_output=True, text=True, check=True).stdout) if f < 5 * fps)}); luecke = max(b - a for a, b in zip(T5, T5[1:])) / fps
+        ok('Einstieg: Bild 0 mit Motiv', f'Kontrast {l[0].std():.2f}', l[0].std() > .06); ok('Einstieg: erstes Wort', f"{w[0]['t']:.2f} s", w[0]['t'] <= .6); ok('Einstieg: laengste Zeit ohne Wechsel bis 5 s', f'{luecke:.2f} s', luecke <= 1.5)
+        ff('-y', '-v', 'error', '-t', '5', '-i', film, '-vf', 'fps=4,scale=480:-1,tile=5x4:padding=4', '-frames:v', '1', '-q:v', '3', str(aus / 'einstieg.jpg'))
     # Kontrollbilder: der Einstieg dicht (dort springen die meisten ab), dann feste Zeitpunkte, letzter Infosatz und Outro
-    B = sorted({round(t * fps) for t in (0, .5, 1, 1.5, 2, 3, 5, 10, 15, 20, 25, 30, 35, 42, 50, 55) if t * fps < info - 60} | {info - 60, info - 8} | ({info + 2, info + (ganz - info) // 2, ganz - 2} if ganz > info else {ganz - 2}))
+    B = sorted({round(t * fps) for t in (0, .5, 1, 1.5, 2, 3, 5, 10, 15, 22, 30, 37, 43, 50, 55) if t * fps < info - 60} | {info - 60, info - 8} | ({info + 2, info + (ganz - info) // 2, ganz - 2} if ganz > info else {ganz - 2}))
     ff('-y', '-v', 'error', '-i', film, '-vf', "select='" + '+'.join(f'eq(n,{b})' for b in B) + "',scale=480:-1,tile=4x6:padding=4", '-fps_mode', 'passthrough', '-frames:v', '1', '-q:v', '3', str(aus / 'kontrollbilder.jpg'))
     c = ep / 'cover.png'
     if c.exists(): h = c.read_bytes()[16:24]; g = (int.from_bytes(h[:4], 'big'), int.from_bytes(h[4:], 'big')); ok('Titelbild', f'{g[0]} x {g[1]}', g == (1080, 1920))

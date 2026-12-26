@@ -1,0 +1,17 @@
+{
+ "titel": [
+  "MIT 10 JAHREN",
+  "LEBEN",
+  "GERETTET"
+ ],
+ "akzent": 0,
+ "bild": "sonne",
+ "zusatz": "Symbolbild.",
+ "figur": {
+  "x": 40,
+  "y": 50,
+  "w": 800,
+  "schultern": false,
+  "stern": 440
+ }
+}

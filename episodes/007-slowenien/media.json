@@ -1,0 +1,232 @@
+{
+ "stimmzettel": {
+  "motiv": "Stimmzettel der Volksabstimmung",
+  "datum": "23.12.1990",
+  "urheber": "Republik Slowenien",
+  "urheberOriginal": "Globokivisoki",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Glasovnica_plebiscit.jpg",
+  "datei": "Glasovnica plebiscit.jpg",
+  "credit": "https://www.zbralismopogum.si/thumb/12/docs1/glasovnica.jpg",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.1,
+   "width": 1700,
+   "mask": "zettel.png"
+  }
+ },
+ "gesetz": {
+  "motiv": "Bekanntmachung zur Volksabstimmung, Ljubljana",
+  "datum": "06.12.1990",
+  "urheber": "Republik Slowenien",
+  "urheberOriginal": "France Bučar",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Zakon_o_plebiscitu_o_samostojnosti_in_neodvisnosti_Republike_Slovenije_str._3.jpg",
+  "datei": "Zakon o plebiscitu o samostojnosti in neodvisnosti Republike Slovenije str. 3.jpg",
+  "credit": "https://www.dz-rs.si/wps/portal/Home/mediji/danesVDrzavnemZboru/dogodek/d406f1d6-ee6e-476e-ae3b-0e86e7fdfbed",
+  "file": "gesetz1",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.3,
+   "width": 1900
+  }
+ },
+ "unterschrift": {
+  "motiv": "Unterschrift des Parlamentspräsidenten France Bučar",
+  "datum": "1991",
+  "urheber": "France Bučar",
+  "urheberOriginal": "cropped from source by uploader",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bucar_podpis.png",
+  "datei": "Bucar podpis.png",
+  "credit": "File:Temeljna_ustavna_listina_o_samostojnosti_in_neodvisnosti_Republike_Slovenije_str._2.jpg",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.2,
+   "width": 1700
+  }
+ },
+ "tito": {
+  "motiv": "Josip Broz Tito",
+  "datum": "1961",
+  "urheber": "Digitale Bibliothek Sloweniens",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg",
+  "datei": "Josip Broz Tito uniform portrait.jpg",
+  "credit": "This image is available from the Digital Library of Slovenia under the reference number MJVNDGTF This tag does not indicate the copyright status of the attached work. A normal copyright tag is still r",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.2,
+   "width": 1700,
+   "mask": "tito.png"
+  }
+ },
+ "dinar": {
+  "motiv": "Jugoslawischer 5000-Dinar-Schein mit Tito",
+  "datum": "1985",
+  "urheber": "Nationalbank Jugoslawiens",
+  "urheberOriginal": "National Bank of Yugoslavia",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Dinar_5000_1985.jpg",
+  "datei": "Dinar 5000 1985.jpg",
+  "credit": "Self-scanned",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.1,
+   "local": 0.4,
+   "width": 1920,
+   "crop": [
+    0.005,
+    0.01,
+    0.995,
+    0.485
+   ]
+  }
+ },
+ "wahl": {
+  "motiv": "Symbolbild: Wahlurne in Kranj, Slowenien",
+  "datum": "2026",
+  "urheber": "VidicK01",
+  "urheberOriginal": "VidicK01",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:11_October_Referendums_in_Slovenia_Casting_4_Votes.jpg",
+  "datei": "11 October Referendums in Slovenia Casting 4 Votes.jpg",
+  "credit": "Own work",
+  "file": "wahlurne",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "local": 0.3,
+   "width": 1700,
+   "crop": [
+    0,
+    0.02,
+    1,
+    0.72
+   ]
+  }
+ },
+ "schild": {
+  "motiv": "Grenzübergang Vrtojba, Slowenien",
+  "datum": "Juni 1991",
+  "urheber": "Miško Kranjec",
+  "urheberOriginal": "Miško Kranjec",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:DOG9102_1_14_Vrtojba_BWX.jpg",
+  "datei": "DOG9102 1 14 Vrtojba BWX.jpg",
+  "credit": "E-mail donation",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1800
+  }
+ },
+ "tankgrenze": {
+  "motiv": "Panzer der Volksarmee, Grenzübergang Rožna Dolina",
+  "datum": "Juni 1991",
+  "urheber": "Patriot1711",
+  "urheberOriginal": "Patriot1711",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:60_1_tanki_jla_mejni_prehod_rozna_dolina.jpg",
+  "datei": "60 1 tanki jla mejni prehod rozna dolina.jpg",
+  "credit": "Own work",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "local": 0.2,
+   "width": 1800
+  }
+ },
+ "barrikade": {
+  "motiv": "Panzer vor einer Barrikade, Pesnica",
+  "datum": "27.06.1991",
+  "urheber": "Egon Skamlec / Večer",
+  "urheberOriginal": "Egon Skamlec (Večer)",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "Egon Skamlec (Večer)",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Barikada,_Pesnica,_1991.jpg",
+  "datei": "Barikada, Pesnica, 1991.jpg",
+  "credit": "Vojni dogodki, Pesnica, 27. junij 1991 (Slovenian). kamra.si. Retrieved on 2025-11-17.",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.9,
+   "width": 1800
+  }
+ },
+ "tanks": {
+  "motiv": "Erbeutete Panzer der Volksarmee, Šentilj",
+  "datum": "29.06.1991",
+  "urheber": "Egon Skamlec / Večer",
+  "urheberOriginal": "Egon Skamlec (Večer)",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Zajeti_tanki_Sentilj_1991.jpg",
+  "datei": "Zajeti tanki Sentilj 1991.jpg",
+  "credit": "https://www.kamra.si/mm-elementi/zajeti-tanki-sentilj-29-junij-1991/",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1800
+  }
+ },
+ "holmec": {
+  "motiv": "Zerstörter Grenzübergang Holmec",
+  "datum": "1991",
+  "urheber": "Slowenische Streitkräfte",
+  "urheberOriginal": "Poveljstvo za doktrino, razvoj, izobraževanje in usposabljanje (Command for Doctrine, Development, education and training)",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Med_spopadi_uni%C4%8Deni_mejni_prehod_Holmec.jpg",
+  "datei": "Med spopadi uničeni mejni prehod Holmec.jpg",
+  "credit": "Vojaška doktrina. http://www.mo.gov.si/fileadmin/mo.gov.si/pageuploads/pdf/ministrstvo/vojd2006_slo.pdf",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1800
+  }
+ },
+ "karte": {
+  "motiv": "Eigene Karte Jugoslawiens mit Slowenien",
+  "datum": "Grenzen von 1990",
+  "urheber": "Redline Studio nach Natural Earth",
+  "urheberOriginal": "Natural Earth",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://www.naturalearthdata.com",
+  "datei": "karte.json",
+  "credit": ""
+ }
+}

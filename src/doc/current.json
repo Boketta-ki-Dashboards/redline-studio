@@ -1,15 +1,15 @@
 {
- "name": "005-tito",
+ "name": "007-slowenien",
  "beatmap": {
   "source": "assets/audio/matryoshka-ii.wav",
   "bpm": 145.02,
   "firstBeat": 0.0576,
   "startBeat": 0,
-  "beats": 148,
+  "beats": 108,
   "fps": 60,
   "musicOffset": 0.0576,
-  "duration": 61.232933,
-  "durationInFrames": 3674,
+  "duration": 44.683492,
+  "durationInFrames": 2681,
   "times": [
    0,
    0.41374,
@@ -125,47 +125,7 @@
    45.9247,
    46.33844,
    46.75217,
-   47.16591,
-   47.57964,
-   47.99338,
-   48.40712,
-   48.82085,
-   49.23459,
-   49.64832,
-   50.06206,
-   50.4758,
-   50.88953,
-   51.30327,
-   51.717,
-   52.13074,
-   52.54448,
-   52.95821,
-   53.37195,
-   53.78568,
-   54.19942,
-   54.61316,
-   55.02689,
-   55.44063,
-   55.85436,
-   56.2681,
-   56.68184,
-   57.09557,
-   57.50931,
-   57.92305,
-   58.33678,
-   58.75052,
-   59.16425,
-   59.57799,
-   59.99173,
-   60.40546,
-   60.8192,
-   61.23293,
-   61.64667,
-   62.06041,
-   62.47414,
-   62.88788,
-   63.30161,
-   63.71535
+   47.16591
   ],
   "frames": [
    0,
@@ -282,1215 +242,643 @@
    2755,
    2780,
    2805,
-   2830,
-   2855,
-   2880,
-   2904,
-   2929,
-   2954,
-   2979,
-   3004,
-   3029,
-   3053,
-   3078,
-   3103,
-   3128,
-   3153,
-   3177,
-   3202,
-   3227,
-   3252,
-   3277,
-   3302,
-   3326,
-   3351,
-   3376,
-   3401,
-   3426,
-   3451,
-   3475,
-   3500,
-   3525,
-   3550,
-   3575,
-   3600,
-   3624,
-   3649,
-   3674,
-   3699,
-   3724,
-   3748,
-   3773,
-   3798,
-   3823
+   2830
   ],
   "outroBeats": 6,
-  "totalDuration": 63.71535,
-  "totalFrames": 3823
+  "totalDuration": 47.165908,
+  "totalFrames": 2830
  },
  "words": [
   {
-   "w": "Mitten",
+   "w": "Heute",
    "t": 0.12,
    "e": 0.44
   },
   {
-   "w": "im",
+   "w": "vor",
    "t": 0.52,
-   "e": 0.6
+   "e": 0.68
   },
   {
-   "w": "Fußballspiel",
-   "t": 0.68,
+   "w": "sechsunddreißig",
+   "t": 0.76,
    "e": 1.48
   },
   {
-   "w": "weinen",
+   "w": "Jahren",
    "t": 1.56,
    "e": 1.88
   },
   {
-   "w": "plötzlich",
+   "w": "wurde",
    "t": 1.96,
-   "e": 2.36
+   "e": 2.2
   },
   {
-   "w": "Spieler",
-   "t": 2.48,
-   "e": 2.76
+   "w": "es",
+   "t": 2.32,
+   "e": 2.44
   },
   {
-   "w": "beider",
-   "t": 2.92,
+   "w": "offiziell:",
+   "t": 2.52,
    "e": 3.16
   },
   {
-   "w": "Mannschaften.",
-   "t": 3.24,
-   "e": 3.95
+   "w": "Slowenien",
+   "t": 3.56,
+   "e": 4.2
   },
   {
-   "w": "Die",
-   "t": 4.21,
-   "e": 4.24
+   "w": "wollte",
+   "t": 4.28,
+   "e": 4.6
   },
   {
-   "w": "Lautsprecher",
-   "t": 4.32,
-   "e": 4.8
-  },
-  {
-   "w": "melden:",
-   "t": 4.88,
-   "e": 5.28
-  },
-  {
-   "w": "Jossip",
-   "t": 5.76,
-   "e": 6.16
-  },
-  {
-   "w": "Bros",
-   "t": 6.24,
-   "e": 6.56
-  },
-  {
-   "w": "Tito",
-   "t": 6.64,
-   "e": 7.04
-  },
-  {
-   "w": "ist",
-   "t": 7.2,
-   "e": 7.36
-  },
-  {
-   "w": "tot.",
-   "t": 7.56,
-   "e": 7.81
-  },
-  {
-   "w": "Vierter",
-   "t": 8.275,
-   "e": 8.55
-  },
-  {
-   "w": "Mai",
-   "t": 8.63,
-   "e": 8.87
-  },
-  {
-   "w": "neunzehnhundertachtzig,",
-   "t": 8.95,
-   "e": 10.39
-  },
-  {
-   "w": "Split.",
-   "t": 10.47,
-   "e": 10.92
-  },
-  {
-   "w": "Haiduk",
-   "t": 11.16,
-   "e": 11.56
-  },
-  {
-   "w": "spielt",
-   "t": 11.64,
-   "e": 11.88
-  },
-  {
-   "w": "gegen",
-   "t": 11.92,
-   "e": 12.12
-  },
-  {
-   "w": "Roter",
-   "t": 12.2,
-   "e": 12.52
-  },
-  {
-   "w": "Stern",
-   "t": 12.56,
-   "e": 12.84
-  },
-  {
-   "w": "Belgrad.",
-   "t": 12.92,
-   "e": 13.525
-  },
-  {
-   "w": "Kurz",
-   "t": 13.785,
-   "e": 13.98
-  },
-  {
-   "w": "vor",
-   "t": 14.06,
-   "e": 14.14
-  },
-  {
-   "w": "der",
-   "t": 14.18,
-   "e": 14.22
-  },
-  {
-   "w": "Halbzeit",
-   "t": 14.3,
-   "e": 14.78
-  },
-  {
-   "w": "wird",
-   "t": 14.833,
-   "e": 14.94
-  },
-  {
-   "w": "das",
-   "t": 14.98,
-   "e": 15.02
-  },
-  {
-   "w": "Spiel",
-   "t": 15.1,
-   "e": 15.34
-  },
-  {
-   "w": "gestoppt.",
-   "t": 15.5,
-   "e": 15.98
-  },
-  {
-   "w": "Spieler",
-   "t": 16.26,
-   "e": 16.755
-  },
-  {
-   "w": "liegen",
-   "t": 16.835,
-   "e": 17.075
-  },
-  {
-   "w": "sich",
-   "t": 17.115,
-   "e": 17.235
-  },
-  {
-   "w": "in",
-   "t": 17.315,
-   "e": 17.395
-  },
-  {
-   "w": "den",
-   "t": 17.475,
-   "e": 17.555
-  },
-  {
-   "w": "Armen.",
-   "t": 17.635,
-   "e": 18
-  },
-  {
-   "w": "Auf",
-   "t": 18.24,
-   "e": 18.365
-  },
-  {
-   "w": "den",
-   "t": 18.405,
-   "e": 18.445
-  },
-  {
-   "w": "Tribünen",
-   "t": 18.525,
-   "e": 19.085
-  },
-  {
-   "w": "singen",
-   "t": 19.165,
-   "e": 19.405
-  },
-  {
-   "w": "Tausende:",
-   "t": 19.485,
-   "e": 20.125
-  },
-  {
-   "w": "Genosse",
-   "t": 20.525,
-   "e": 20.925
-  },
-  {
-   "w": "Tito,",
-   "t": 21.085,
-   "e": 21.725
-  },
-  {
-   "w": "wir",
-   "t": 21.765,
-   "e": 21.965
-  },
-  {
-   "w": "schwören",
-   "t": 22.045,
-   "e": 22.445
-  },
-  {
-   "w": "dir.",
-   "t": 22.525,
-   "e": 22.83
-  },
-  {
-   "w": "Wer",
-   "t": 23.169,
-   "e": 23.389
-  },
-  {
-   "w": "war",
-   "t": 23.469,
-   "e": 23.709
-  },
-  {
-   "w": "dieser",
-   "t": 23.762,
-   "e": 23.949
-  },
-  {
-   "w": "Mann?",
-   "t": 24.029,
-   "e": 24.319
-  },
-  {
-   "w": "Im",
-   "t": 24.599,
-   "e": 24.679
-  },
-  {
-   "w": "Zweiten",
-   "t": 24.759,
-   "e": 25.079
-  },
-  {
-   "w": "Weltkrieg",
-   "t": 25.159,
-   "e": 25.639
-  },
-  {
-   "w": "führt",
-   "t": 25.719,
-   "e": 25.959
-  },
-  {
-   "w": "er",
-   "t": 25.999,
-   "e": 26.039
-  },
-  {
-   "w": "die",
-   "t": 26.079,
-   "e": 26.119
-  },
-  {
-   "w": "Partisanen",
-   "t": 26.199,
-   "e": 26.919
-  },
-  {
-   "w": "gegen",
-   "t": 26.959,
-   "e": 27.159
-  },
-  {
-   "w": "die",
-   "t": 27.199,
-   "e": 27.239
-  },
-  {
-   "w": "Besatzer.",
-   "t": 27.319,
-   "e": 27.929
-  },
-  {
-   "w": "Danach",
-   "t": 28.189,
-   "e": 28.619
-  },
-  {
-   "w": "regiert",
-   "t": 28.699,
-   "e": 29.019
-  },
-  {
-   "w": "er",
-   "t": 29.059,
-   "e": 29.099
-  },
-  {
-   "w": "Jugoslawien,",
-   "t": 29.139,
-   "e": 30.219
-  },
-  {
-   "w": "einen",
-   "t": 30.299,
-   "e": 30.459
-  },
-  {
-   "w": "Staat",
-   "t": 30.539,
-   "e": 30.859
+   "w": "raus",
+   "t": 4.68,
+   "e": 5
   },
   {
    "w": "aus",
-   "t": 30.939,
-   "e": 31.099
+   "t": 5.08,
+   "e": 5.24
+  },
+  {
+   "w": "Jugoslawien.",
+   "t": 5.32,
+   "e": 6.105
+  },
+  {
+   "w": "Achtundachtzig",
+   "t": 6.345,
+   "e": 6.965
+  },
+  {
+   "w": "Komma",
+   "t": 7.125,
+   "e": 7.365
+  },
+  {
+   "w": "fünf",
+   "t": 7.405,
+   "e": 7.605
+  },
+  {
+   "w": "Prozent",
+   "t": 7.685,
+   "e": 8.085
+  },
+  {
+   "w": "aller",
+   "t": 8.245,
+   "e": 8.405
+  },
+  {
+   "w": "Wahlberechtigten",
+   "t": 8.485,
+   "e": 9.445
+  },
+  {
+   "w": "stimmten",
+   "t": 9.525,
+   "e": 10.005
+  },
+  {
+   "w": "für",
+   "t": 10.085,
+   "e": 10.165
+  },
+  {
+   "w": "einen",
+   "t": 10.272,
+   "e": 10.485
+  },
+  {
+   "w": "eigenen",
+   "t": 10.525,
+   "e": 10.885
+  },
+  {
+   "w": "Staat.",
+   "t": 10.965,
+   "e": 11.42
+  },
+  {
+   "w": "Damals",
+   "t": 11.791,
+   "e": 12.306
+  },
+  {
+   "w": "ist",
+   "t": 12.386,
+   "e": 12.466
+  },
+  {
+   "w": "Slowenien",
+   "t": 12.546,
+   "e": 13.186
+  },
+  {
+   "w": "eine",
+   "t": 13.226,
+   "e": 13.426
+  },
+  {
+   "w": "von",
+   "t": 13.506,
+   "e": 13.666
   },
   {
    "w": "sechs",
-   "t": 31.179,
-   "e": 31.339
+   "t": 13.746,
+   "e": 13.986
   },
   {
-   "w": "Republiken.",
-   "t": 31.419,
-   "e": 32.119
+   "w": "Republiken",
+   "t": 14.066,
+   "e": 14.626
   },
   {
-   "w": "Neunzehnhundertachtundvierzig",
-   "t": 32.478,
-   "e": 33.793
-  },
-  {
-   "w": "widersetzt",
-   "t": 34.033,
-   "e": 34.513
-  },
-  {
-   "w": "er",
-   "t": 34.553,
-   "e": 34.593
-  },
-  {
-   "w": "sich",
-   "t": 34.633,
-   "e": 34.753
-  },
-  {
-   "w": "sogar",
-   "t": 34.833,
-   "e": 35.073
-  },
-  {
-   "w": "Stalin.",
-   "t": 35.153,
-   "e": 35.758
-  },
-  {
-   "w": "Jugoslawien",
-   "t": 36.018,
-   "e": 36.763
-  },
-  {
-   "w": "geht",
-   "t": 36.803,
-   "e": 37.003
-  },
-  {
-   "w": "eigene",
-   "t": 37.043,
-   "e": 37.403
-  },
-  {
-   "w": "Wege",
-   "t": 37.483,
-   "e": 37.803
-  },
-  {
-   "w": "und",
-   "t": 37.963,
-   "e": 38.123
-  },
-  {
-   "w": "gründet",
-   "t": 38.203,
-   "e": 38.603
-  },
-  {
-   "w": "die",
-   "t": 38.683,
-   "e": 38.763
-  },
-  {
-   "w": "Blockfreien",
-   "t": 38.843,
-   "e": 39.483
-  },
-  {
-   "w": "mit.",
-   "t": 39.603,
-   "e": 39.808
-  },
-  {
-   "w": "Viele",
-   "t": 40.088,
-   "e": 40.438
-  },
-  {
-   "w": "verehren",
-   "t": 40.518,
-   "e": 41.078
-  },
-  {
-   "w": "ihn",
-   "t": 41.198,
-   "e": 41.318
-  },
-  {
-   "w": "als",
-   "t": 41.398,
-   "e": 41.478
-  },
-  {
-   "w": "Symbol",
-   "t": 41.718,
-   "e": 41.958
-  },
-  {
-   "w": "der",
-   "t": 42.038,
-   "e": 42.118
-  },
-  {
-   "w": "Einheit.",
-   "t": 42.198,
-   "e": 42.778
+   "w": "Jugoslawiens.",
+   "t": 14.706,
+   "e": 15.641
   },
   {
    "w": "Doch",
-   "t": 43.235,
-   "e": 43.485
+   "t": 15.901,
+   "e": 16.061
   },
   {
-   "w": "er",
-   "t": 43.645,
-   "e": 43.725
+   "w": "nach",
+   "t": 16.114,
+   "e": 16.221
   },
   {
-   "w": "herrscht",
-   "t": 43.805,
-   "e": 44.125
+   "w": "Titos",
+   "t": 16.301,
+   "e": 16.621
   },
   {
-   "w": "autoritär.",
-   "t": 44.285,
-   "e": 44.955
+   "w": "Tod",
+   "t": 16.701,
+   "e": 17.021
   },
   {
-   "w": "Tausende",
-   "t": 45.195,
-   "e": 45.675
+   "w": "wachsen",
+   "t": 17.101,
+   "e": 17.421
   },
   {
-   "w": "Gegner",
-   "t": 45.755,
-   "e": 46.155
+   "w": "die",
+   "t": 17.501,
+   "e": 17.581
   },
   {
-   "w": "landen",
-   "t": 46.235,
-   "e": 46.555
+   "w": "wirtschaftlichen",
+   "t": 17.741,
+   "e": 18.301
   },
   {
-   "w": "auf",
-   "t": 46.635,
-   "e": 46.715
+   "w": "und",
+   "t": 18.381,
+   "e": 18.541
   },
   {
-   "w": "der",
-   "t": 46.795,
-   "e": 46.875
+   "w": "nationalen",
+   "t": 18.821,
+   "e": 19.181
   },
   {
-   "w": "Gefangeneninsel",
-   "t": 46.955,
-   "e": 47.755
+   "w": "Spannungen.",
+   "t": 19.261,
+   "e": 19.806
   },
   {
-   "w": "Goli",
-   "t": 47.915,
-   "e": 48.235
+   "w": "Die",
+   "t": 20.066,
+   "e": 20.091
   },
   {
-   "w": "Otok.",
-   "t": 48.315,
-   "e": 48.765
+   "w": "Staatsführung",
+   "t": 20.171,
+   "e": 20.891
   },
   {
-   "w": "Tito",
-   "t": 49.235,
-   "e": 49.575
+   "w": "erklärt",
+   "t": 20.971,
+   "e": 21.291
   },
   {
-   "w": "stirbt",
-   "t": 49.655,
-   "e": 49.975
+   "w": "die",
+   "t": 21.331,
+   "e": 21.371
   },
   {
-   "w": "mit",
-   "t": 50.055,
-   "e": 50.135
+   "w": "Abstimmung",
+   "t": 21.451,
+   "e": 21.931
   },
   {
-   "w": "siebenundachtzig.",
-   "t": 50.215,
-   "e": 51.575
+   "w": "für",
+   "t": 22.011,
+   "e": 22.091
   },
   {
-   "w": "Das",
-   "t": 51.655,
-   "e": 51.735
+   "w": "verfassungswidrig.",
+   "t": 22.171,
+   "e": 23.281
   },
   {
-   "w": "Spiel",
-   "t": 51.775,
-   "e": 52.055
+   "w": "Slowenien",
+   "t": 23.521,
+   "e": 24.161
   },
   {
-   "w": "in",
-   "t": 52.095,
-   "e": 52.135
+   "w": "stimmt",
+   "t": 24.241,
+   "e": 24.561
   },
   {
-   "w": "Split",
-   "t": 52.215,
-   "e": 52.615
+   "w": "trotzdem",
+   "t": 24.601,
+   "e": 25.041
   },
   {
-   "w": "wird",
-   "t": 52.655,
-   "e": 52.775
+   "w": "ab.",
+   "t": 25.161,
+   "e": 25.341
   },
   {
-   "w": "abgebrochen.",
-   "t": 52.855,
-   "e": 53.575
+   "w": "Drei",
+   "t": 25.601,
+   "e": 25.776
   },
   {
-   "w": "Jugoslawien",
-   "t": 53.895,
-   "e": 54.68
-  },
-  {
-   "w": "besteht",
-   "t": 54.84,
-   "e": 55.16
-  },
-  {
-   "w": "weiter.",
-   "t": 55.24,
-   "e": 55.685
-  },
-  {
-   "w": "Elf",
-   "t": 56.061,
-   "e": 56.301
-  },
-  {
-   "w": "Jahre",
-   "t": 56.341,
-   "e": 56.541
+   "w": "Tage",
+   "t": 25.856,
+   "e": 26.096
   },
   {
    "w": "später",
-   "t": 56.621,
-   "e": 57.021
+   "t": 26.176,
+   "e": 26.576
   },
   {
-   "w": "beginnt",
-   "t": 57.181,
-   "e": 57.501
+   "w": "wird",
+   "t": 26.656,
+   "e": 26.736
+  },
+  {
+   "w": "das",
+   "t": 26.816,
+   "e": 26.896
+  },
+  {
+   "w": "Ergebnis",
+   "t": 26.976,
+   "e": 27.376
+  },
+  {
+   "w": "verkündet.",
+   "t": 27.456,
+   "e": 28.046
+  },
+  {
+   "w": "Unabhängig",
+   "t": 28.341,
+   "e": 29.051
+  },
+  {
+   "w": "ist",
+   "t": 29.131,
+   "e": 29.211
+  },
+  {
+   "w": "das",
+   "t": 29.291,
+   "e": 29.371
+  },
+  {
+   "w": "Land",
+   "t": 29.451,
+   "e": 29.691
+  },
+  {
+   "w": "damit",
+   "t": 29.771,
+   "e": 30.011
+  },
+  {
+   "w": "noch",
+   "t": 30.091,
+   "e": 30.251
+  },
+  {
+   "w": "nicht.",
+   "t": 30.331,
+   "e": 30.691
+  },
+  {
+   "w": "Das",
+   "t": 30.931,
+   "e": 31.106
+  },
+  {
+   "w": "erklärt",
+   "t": 31.186,
+   "e": 31.506
+  },
+  {
+   "w": "es",
+   "t": 31.586,
+   "e": 31.666
+  },
+  {
+   "w": "erst",
+   "t": 31.746,
+   "e": 31.906
+  },
+  {
+   "w": "am",
+   "t": 31.986,
+   "e": 32.146
+  },
+  {
+   "w": "fünfundzwanzigsten",
+   "t": 32.186,
+   "e": 33.026
+  },
+  {
+   "w": "Juni",
+   "t": 33.106,
+   "e": 33.426
+  },
+  {
+   "w": "neunzehnhunderteinundneunzig.",
+   "t": 33.506,
+   "e": 35.036
+  },
+  {
+   "w": "Zwei",
+   "t": 35.374,
+   "e": 35.649
+  },
+  {
+   "w": "Tage",
+   "t": 35.689,
+   "e": 35.889
+  },
+  {
+   "w": "später",
+   "t": 35.969,
+   "e": 36.369
+  },
+  {
+   "w": "beginnen",
+   "t": 36.529,
+   "e": 36.849
+  },
+  {
+   "w": "die",
+   "t": 36.929,
+   "e": 37.009
+  },
+  {
+   "w": "Kämpfe.",
+   "t": 37.089,
+   "e": 37.689
+  },
+  {
+   "w": "Sie",
+   "t": 37.889,
+   "e": 38.049
+  },
+  {
+   "w": "dauern",
+   "t": 38.089,
+   "e": 38.449
+  },
+  {
+   "w": "zehn",
+   "t": 38.609,
+   "e": 38.849
+  },
+  {
+   "w": "Tage.",
+   "t": 38.929,
+   "e": 39.374
+  },
+  {
+   "w": "Und",
+   "t": 39.719,
+   "e": 39.814
   },
   {
    "w": "der",
-   "t": 57.541,
-   "e": 57.581
+   "t": 39.894,
+   "e": 39.974
   },
   {
-   "w": "Staat",
-   "t": 57.661,
-   "e": 57.981
+   "w": "Tag,",
+   "t": 40.054,
+   "e": 40.347
   },
   {
-   "w": "zu",
-   "t": 58.021,
-   "e": 58.061
+   "w": "an",
+   "t": 40.401,
+   "e": 40.454
   },
   {
-   "w": "zerbrechen,",
-   "t": 58.141,
-   "e": 58.861
+   "w": "dem",
+   "t": 40.534,
+   "e": 40.614
   },
   {
-   "w": "den",
-   "t": 58.941,
-   "e": 59.021
+   "w": "das",
+   "t": 40.694,
+   "e": 40.774
   },
   {
-   "w": "er",
-   "t": 59.101,
-   "e": 59.181
+   "w": "Ergebnis",
+   "t": 40.854,
+   "e": 41.254
   },
   {
-   "w": "jahrzehntelang",
-   "t": 59.221,
-   "e": 60.061
+   "w": "verkündet",
+   "t": 41.334,
+   "e": 41.654
   },
   {
-   "w": "regiert",
-   "t": 60.141,
-   "e": 60.461
+   "w": "wurde,",
+   "t": 41.734,
+   "e": 42.214
   },
   {
-   "w": "hat.",
-   "t": 60.581,
-   "e": 60.771
+   "w": "ist",
+   "t": 42.294,
+   "e": 42.374
+  },
+  {
+   "w": "bis",
+   "t": 42.494,
+   "e": 42.614
+  },
+  {
+   "w": "heute",
+   "t": 42.694,
+   "e": 43.014
+  },
+  {
+   "w": "ein",
+   "t": 43.094,
+   "e": 43.174
+  },
+  {
+   "w": "Feiertag.",
+   "t": 43.334,
+   "e": 43.994
   }
  ],
  "sentences": [
   {
-   "text": "Mitten im Fußballspiel weinen plötzlich Spieler beider Mannschaften.",
+   "text": "Heute vor 36 Jahren wurde es offiziell: Slowenien wollte raus aus Jugoslawien.",
    "t": 0.12,
-   "e": 3.95,
+   "e": 6.105,
    "beat": 0.29
   },
   {
-   "text": "Die Lautsprecher melden: Josip Broz Tito ist tot.",
-   "t": 4.21,
-   "e": 7.81,
-   "beat": 10.18
+   "text": "88,5 Prozent aller Wahlberechtigten stimmten für einen eigenen Staat.",
+   "t": 6.345,
+   "e": 11.42,
+   "beat": 15.34
   },
   {
-   "text": "4. Mai 1980, Split.",
-   "t": 8.275,
-   "e": 10.92,
-   "beat": 20
+   "text": "Damals ist Slowenien eine von sechs Republiken Jugoslawiens.",
+   "t": 11.791,
+   "e": 15.641,
+   "beat": 28.5
   },
   {
-   "text": "Hajduk spielt gegen Roter Stern Belgrad.",
-   "t": 11.16,
-   "e": 13.525,
-   "beat": 26.97
+   "text": "Doch nach Titos Tod wachsen die wirtschaftlichen und nationalen Spannungen.",
+   "t": 15.901,
+   "e": 19.806,
+   "beat": 38.43
   },
   {
-   "text": "Kurz vor der Halbzeit wird das Spiel gestoppt.",
-   "t": 13.785,
-   "e": 15.98,
-   "beat": 33.32
+   "text": "Die Staatsführung erklärt die Abstimmung für verfassungswidrig.",
+   "t": 20.066,
+   "e": 23.281,
+   "beat": 48.5
   },
   {
-   "text": "Spieler liegen sich in den Armen.",
-   "t": 16.26,
-   "e": 18,
-   "beat": 39.3
+   "text": "Slowenien stimmt trotzdem ab.",
+   "t": 23.521,
+   "e": 25.341,
+   "beat": 56.85
   },
   {
-   "text": "Auf den Tribünen singen Tausende: Genosse Tito, wir schwören dir.",
-   "t": 18.24,
-   "e": 22.83,
-   "beat": 44.09
+   "text": "Drei Tage später wird das Ergebnis verkündet.",
+   "t": 25.601,
+   "e": 28.046,
+   "beat": 61.88
   },
   {
-   "text": "Wer war dieser Mann?",
-   "t": 23.169,
-   "e": 24.319,
-   "beat": 56
+   "text": "Unabhängig ist das Land damit noch nicht.",
+   "t": 28.341,
+   "e": 30.691,
+   "beat": 68.5
   },
   {
-   "text": "Im Zweiten Weltkrieg führt er die Partisanen gegen die Besatzer.",
-   "t": 24.599,
-   "e": 27.929,
-   "beat": 59.46
+   "text": "Das erklärt es erst am 25. Juni 1991.",
+   "t": 30.931,
+   "e": 35.036,
+   "beat": 74.76
   },
   {
-   "text": "Danach regiert er Jugoslawien, einen Staat aus sechs Republiken.",
-   "t": 28.189,
-   "e": 32.119,
-   "beat": 68.13
+   "text": "Zwei Tage später beginnen die Kämpfe. Sie dauern zehn Tage.",
+   "t": 35.374,
+   "e": 39.374,
+   "beat": 85.5
   },
   {
-   "text": "1948 widersetzt er sich sogar Stalin.",
-   "t": 32.478,
-   "e": 35.758,
-   "beat": 78.5
-  },
-  {
-   "text": "Jugoslawien geht eigene Wege und gründet die Blockfreien mit.",
-   "t": 36.018,
-   "e": 39.808,
-   "beat": 87.06
-  },
-  {
-   "text": "Viele verehren ihn als Symbol der Einheit.",
-   "t": 40.088,
-   "e": 42.778,
-   "beat": 96.89
-  },
-  {
-   "text": "Doch er herrscht autoritär.",
-   "t": 43.235,
-   "e": 44.955,
-   "beat": 104.5
-  },
-  {
-   "text": "Tausende Gegner landen auf der Gefangeneninsel Goli Otok.",
-   "t": 45.195,
-   "e": 48.765,
-   "beat": 109.24
-  },
-  {
-   "text": "Tito stirbt mit 87. Das Spiel in Split wird abgebrochen.",
-   "t": 49.235,
-   "e": 53.575,
-   "beat": 119
-  },
-  {
-   "text": "Jugoslawien besteht weiter.",
-   "t": 53.895,
-   "e": 55.685,
-   "beat": 130.26
-  },
-  {
-   "text": "Elf Jahre später beginnt der Staat zu zerbrechen, den er jahrzehntelang regiert hat.",
-   "t": 56.061,
-   "e": 60.771,
-   "beat": 135.5
+   "text": "Und der Tag, an dem das Ergebnis verkündet wurde, ist bis heute ein Feiertag.",
+   "t": 39.719,
+   "e": 43.994,
+   "beat": 96
   }
  ],
  "scenes": [
   {
    "id": "hook",
-   "type": "buehne",
+   "type": "teile",
    "at": "s:0",
-   "img": "poljudvoll",
-   "cam": [
+   "hervor": [
+    "Slowenien"
+   ],
+   "umriss": "Slowenien",
+   "udauer": 70,
+   "namen": false,
+   "schatten": false,
+   "sicht": [
     [
-     0.5,
-     0.55,
-     1.25
+     165,
+     120,
+     2.05
     ],
     [
-     0.52,
-     0.52,
-     1.4
+     165,
+     118,
+     2.4
     ]
    ],
-   "unscharf": 4,
-   "licht": 0.75,
-   "glut": 50,
-   "figuren": [
-    {
-     "img": "umarmung",
-     "x": -776,
-     "y": -174,
-     "w": 2650,
-     "grow": 0.04,
-     "licht": 1.5
-    }
-   ],
+   "x": 1470,
+   "y": 500,
+   "note": "Grenzen der Teilrepubliken 1990, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
+   "cues": {
+    "u": "b:0.5",
+    "j": "b:2.5"
+   },
    "texts": [
     {
      "lines": [
-      "BEIDE TEAMS"
+      "88,5 %"
      ],
-     "w": 1560,
-     "h": 250,
-     "y": 56,
-     "align": "center",
-     "color": "weiss",
-     "hinten": true
-    },
-    {
-     "lines": [
-      "WEINTEN"
-     ],
-     "w": 1400,
-     "h": 235,
-     "y": 792,
-     "align": "center",
+     "w": 930,
+     "h": 330,
+     "x": 70,
+     "y": 150,
      "color": "akzent"
-    }
-   ],
-   "zeichen": "SYMBOLBILD",
-   "nachweis": "umarmung",
-   "shade": "unten",
-   "cuts": [
-    {
-     "at": "b:3.5",
-     "cam": [
-      [
-       0.4,
-       0.5,
-       1.7
-      ],
-      [
-       0.38,
-       0.48,
-       1.9
-      ]
-     ],
-     "figuren": [
-      {
-       "img": "umarmung",
-       "x": -1342,
-       "y": -355,
-       "w": 3500,
-       "grow": 0.05,
-       "licht": 1.5
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "teams",
-   "type": "gegen",
-   "at": "w:beider",
-   "links": "hajduk67",
-   "rechts": "zvezda64",
-   "beide": true,
-   "glitch": true,
-   "lcam": [
-    [
-     0.62,
-     0.62,
-     1.35
-    ],
-    [
-     0.66,
-     0.6,
-     1.5
-    ]
-   ],
-   "rcam": [
-    [
-     0.42,
-     0.42,
-     1.25
-    ],
-    [
-     0.46,
-     0.4,
-     1.4
-    ]
-   ],
-   "texts": [
-    {
-     "lines": [
-      "HAJDUK"
-     ],
-     "w": 780,
-     "h": 230,
-     "x": 84,
-     "y": 770,
-     "color": "weiss"
     },
     {
      "lines": [
-      "ROTER STERN"
+      "SLOWENIEN"
      ],
-     "w": 800,
+     "w": 900,
      "h": 230,
-     "x": 1030,
-     "y": 790,
-     "color": "weiss"
-    }
-   ]
-  },
-  {
-   "id": "durchsage",
-   "type": "buehne",
-   "at": "w:Die",
-   "img": "poljudvoll",
-   "glitch": true,
-   "cam": [
-    [
-     0.6,
-     0.3,
-     1.3
-    ],
-    [
-     0.5,
-     0.25,
-     1.6
-    ]
-   ],
-   "licht": 0.55,
-   "figuren": [],
-   "cues": {
-    "m": "w:melden"
-   },
-   "texts": [
-    {
-     "lines": [
-      "UMRO JE",
-      "DRUG TITO"
-     ],
-     "w": 1640,
-     "h": 560,
-     "y": 110,
-     "color": "weiss"
-    },
-    {
-     "lines": [
-      "GENOSSE TITO IST GESTORBEN"
-     ],
-     "w": 1640,
-     "h": 130,
-     "y": 800,
-     "von": "m"
-    }
-   ],
-   "zeichen": "AMTLICHE MITTEILUNG"
-  },
-  {
-   "id": "name",
-   "type": "buehne",
-   "at": "w:Jossip",
-   "redbg": "schraffur",
-   "glitch": true,
-   "figuren": [
-    {
-     "img": "uniform",
-     "x": 830,
-     "y": -59,
-     "w": 1120
-    }
-   ],
-   "cues": {
-    "t": "w:Tito",
-    "j": "w:ist"
-   },
-   "texts": [
-    {
-     "lines": [
-      "JOSIP",
-      "BROZ"
-     ],
-     "w": 860,
-     "h": 640,
-     "x": 84,
-     "y": 220,
+     "x": 78,
+     "y": 560,
      "color": "weiss",
-     "bis": "t"
-    },
-    {
-     "lines": [
-      "TITO"
-     ],
-     "w": 880,
-     "h": 520,
-     "x": 84,
-     "y": 280,
-     "color": "akzent",
-     "von": "t",
      "bis": "j"
     },
     {
      "lines": [
-      "1892–",
-      "1980"
+      "WOLLTEN RAUS"
      ],
-     "w": 860,
-     "h": 640,
-     "x": 84,
-     "y": 220,
+     "w": 900,
+     "h": 230,
+     "x": 78,
+     "y": 560,
      "color": "weiss",
      "von": "j"
     }
-   ],
-   "cuts": [
-    {
-     "at": "w:Tito",
-     "figuren": [
-      {
-       "img": "uniform",
-       "x": 690,
-       "y": -118,
-       "w": 1420
-      }
-     ]
-    }
    ]
   },
   {
-   "id": "datum",
+   "id": "offiziell",
    "type": "photo",
-   "at": "w:Vierter",
-   "img": "fbis",
-   "glitch": true,
-   "cam": [
-    [
-     0.42,
-     0.2,
-     1.35
-    ],
-    [
-     0.4,
-     0.24,
-     1.5
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "4. MAI 1980"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "color": "akzent"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:neunzehnhundertachtzig",
-     "cam": [
-      [
-       0.36,
-       0.62,
-       1.5
-      ],
-      [
-       0.38,
-       0.64,
-       1.7
-      ]
-     ]
-    },
-    {
-     "at": "b:23.5",
-     "cam": [
-      [
-       0.5,
-       0.66,
-       2.2
-      ],
-      [
-       0.52,
-       0.67,
-       2.4
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "split",
-   "type": "teile",
-   "matt": true,
-   "at": "w:Split",
-   "glitch": true,
-   "namen": false,
-   "sicht": [
-    [
-     640,
-     540,
-     1.2
-    ],
-    [
-     640,
-     520,
-     1.35
-    ]
-   ],
-   "orte": [
-    "Split",
-    "Belgrad"
-   ],
-   "links": [
-    "Split"
-   ],
-   "strecke": [
-    "Split",
-    "Belgrad"
-   ],
-   "cues": {
-    "los": "w:spielt",
-    "da": "w:Belgrad"
-   },
-   "x": 1180,
-   "note": "Grenzen der Teilrepubliken 1980, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
-   "texts": [
-    {
-     "lines": [
-      "SPLIT"
-     ],
-     "w": 700,
-     "h": 300,
-     "x": 84,
-     "y": 120,
-     "color": "weiss",
-     "bis": "los"
-    },
-    {
-     "lines": [
-      "HAJDUK",
-      "GEGEN",
-      "ROTER STERN"
-     ],
-     "w": 760,
-     "h": 520,
-     "x": 84,
-     "y": 120,
-     "color": "weiss",
-     "von": "los"
-    }
-   ]
-  },
-  {
-   "id": "halbzeit",
-   "type": "photo",
-   "at": "w:Kurz",
-   "img": "liga66",
+   "at": "w:wurde",
+   "img": "unterschrift",
    "glitch": true,
    "cam": [
     [
@@ -1499,432 +887,223 @@
      1.05
     ],
     [
-     0.52,
-     0.55,
+     0.5,
+     0.5,
      1.25
     ]
    ],
-   "shade": "oben",
+   "shade": "unten",
+   "cues": {
+    "o": "w:offiziell"
+   },
    "texts": [
     {
      "lines": [
-      "KURZ VOR DER HALBZEIT"
+      "26. DEZEMBER 1990"
      ],
      "w": 1700,
-     "y": 64,
-     "color": "weiss"
-    }
-   ],
-   "tag": "LIGASPIEL 1966"
-  },
-  {
-   "id": "gestoppt",
-   "type": "photo",
-   "at": "w:wird",
-   "img": "schiri",
-   "cam": [
-    [
-     0.55,
-     0.6,
-     1.35
-    ],
-    [
-     0.52,
-     0.55,
-     1.6
-    ]
-   ],
-   "shade": "oben",
-   "texts": [
+     "pos": "u",
+     "color": "weiss",
+     "bis": "o"
+    },
     {
      "lines": [
-      "SPIEL GESTOPPT"
+      "ES IST OFFIZIELL"
      ],
-     "w": 1640,
-     "y": 64
+     "w": 1700,
+     "pos": "u",
+     "von": "o"
     }
-   ],
-   "tag": "SYMBOLBILD 1971"
+   ]
   },
   {
-   "id": "arme",
-   "type": "buehne",
-   "at": "w:Spieler",
-   "img": "poljudvoll",
+   "id": "raus",
+   "type": "teile",
+   "at": "w:Slowenien",
    "glitch": true,
-   "cam": [
+   "hervor": [
+    "Slowenien"
+   ],
+   "umriss": "Slowenien",
+   "udauer": 40,
+   "sicht": [
     [
-     0.35,
-     0.6,
-     1.5
+     600,
+     480,
+     0.9
     ],
     [
-     0.3,
-     0.58,
-     1.7
+     470,
+     400,
+     1.2
     ]
    ],
-   "unscharf": 5,
-   "licht": 0.8,
-   "glut": 62,
-   "figuren": [
-    {
-     "img": "umarmung",
-     "x": -538,
-     "y": -385,
-     "w": 2700,
-     "licht": 1.35
-    }
-   ],
-   "shade": "unten",
+   "x": 1380,
+   "schrift": 38,
+   "versatz": {
+    "Montenegro": [
+     -6,
+     14
+    ],
+    "Slowenien": [
+     0,
+     8
+    ],
+    "Kroatien": [
+     36,
+     -52
+    ],
+    "Mazedonien": [
+     4,
+     12
+    ]
+   },
+   "note": "Grenzen der Teilrepubliken 1990, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
+   "cues": {
+    "umriss": "w:wollte",
+    "r": "w:raus",
+    "a": "w:aus"
+   },
    "texts": [
     {
      "lines": [
-      "ARM",
-      "IN ARM"
+      "SLOWENIEN"
      ],
-     "w": 720,
-     "h": 520,
+     "w": 680,
+     "h": 240,
      "x": 84,
-     "y": 300,
+     "y": 170,
      "color": "weiss"
-    }
-   ],
-   "zeichen": "SYMBOLBILD",
-   "nachweis": "umarmung",
-   "cuts": [
-    {
-     "at": "w:Armen",
-     "figuren": [
-      {
-       "img": "umarmung",
-       "x": -1184,
-       "y": -633,
-       "w": 3700,
-       "licht": 1.35
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "gesang",
-   "type": "photo",
-   "at": "w:Auf",
-   "img": "hajduk67",
-   "cam": [
-    [
-     0.8,
-     0.6,
-     1.7
-    ],
-    [
-     0.72,
-     0.58,
-     1.95
-    ]
-   ],
-   "shade": "oben",
-   "cues": {
-    "s": "w:singen"
-   },
-   "texts": [
-    {
-     "lines": [
-      "AUF DEN TRIBÜNEN"
-     ],
-     "w": 1640,
-     "y": 64,
-     "color": "weiss",
-     "bis": "s"
     },
     {
      "lines": [
-      "TAUSENDE SINGEN"
+      "WOLLTE"
      ],
-     "w": 1640,
-     "y": 64,
-     "von": "s"
-    }
-   ],
-   "tag": "PUBLIKUM IN SPLIT 1967",
-   "linien": [
+     "w": 680,
+     "h": 240,
+     "x": 84,
+     "y": 400,
+     "color": "weiss",
+     "von": "umriss"
+    },
     {
-     "d": "M-40 620C200 490 330 750 560 620S920 490 1150 620S1500 750 1720 620S1900 570 1980 610",
-     "dauer": 60,
-     "w": 10,
-     "von": "s"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:singen",
-     "cam": [
-      [
-       0.3,
-       0.62,
-       1.7
-      ],
-      [
-       0.24,
-       0.6,
-       1.95
-      ]
-     ]
+     "lines": [
+      "RAUS"
+     ],
+     "w": 680,
+     "h": 300,
+     "x": 84,
+     "y": 660,
+     "von": "r"
     }
    ]
   },
   {
-   "id": "lied",
-   "type": "quote",
-   "at": "w:Genosse",
-   "paper": true,
-   "ru": [
-    "„Druže Tito,",
-    "mi ti se kunemo …“"
-   ],
-   "mark": 1,
-   "de": [
-    "GENOSSE TITO,",
-    "WIR SCHWÖREN DIR"
-   ],
-   "note": "Liedzeile, gesungen auf den Tribünen in Split. Übersetzung.",
-   "cues": {
-    "mark": "w:wir"
-   }
-  },
-  {
-   "id": "wer",
-   "type": "buehne",
-   "at": "w:Wer",
-   "redbg": "schraffur",
+   "id": "prozent",
+   "type": "anteil",
+   "at": "w:Achtundachtzig",
    "glitch": true,
-   "figuren": [
-    {
-     "img": "uniform",
-     "x": -130,
-     "y": -544,
-     "w": 2200
-    }
-   ],
-   "shade": "unten",
+   "anteil": 88.5,
+   "n": 200,
+   "spalten": 40,
+   "y": 500,
    "cues": {
-    "d": "w:dieser"
+    "los": "s:6.45",
+    "voll": "w:Prozent",
+    "a": "w:aller"
    },
+   "legende": [
+    "Ja: 88,5 % aller Wahlberechtigten",
+    "Nein, ungültig oder nicht abgestimmt"
+   ],
+   "note": "Je Feld 0,5 Prozent der Wahlberechtigten. Quelle: Regierung der Republik Slowenien",
    "texts": [
     {
      "lines": [
-      "WER WAR"
+      "88,5 %"
      ],
      "w": 1640,
-     "pos": "u",
-     "color": "weiss",
-     "bis": "d"
-    },
-    {
-     "lines": [
-      "DIESER MANN?"
-     ],
-     "w": 1640,
-     "pos": "u",
+     "h": 330,
+     "y": 80,
      "color": "akzent",
-     "von": "d"
-    }
-   ]
-  },
-  {
-   "id": "krieg",
-   "type": "buehne",
-   "at": "w:Im",
-   "img": "kompanie",
-   "cam": [
-    [
-     0.5,
-     0.6,
-     1.3
-    ],
-    [
-     0.5,
-     0.58,
-     1.5
-    ]
-   ],
-   "unscharf": 6,
-   "licht": 0.6,
-   "glut": 70,
-   "figuren": [
-    {
-     "img": "skrigin",
-     "x": 600,
-     "y": -60,
-     "w": 1150
-    }
-   ],
-   "shade": "unten",
-   "cues": {
-    "f": "w:führt"
-   },
-   "texts": [
+     "bis": "a"
+    },
     {
      "lines": [
-      "ZWEITER",
-      "WELTKRIEG"
+      "ALLER WAHL-",
+      "BERECHTIGTEN"
      ],
-     "w": 860,
-     "h": 470,
-     "x": 84,
-     "y": 480,
-     "color": "weiss"
-    }
-   ],
-   "zeichen": "TITO 1942",
-   "nachweis": "skrigin",
-   "cuts": [
-    {
-     "at": "w:führt",
-     "figuren": [
-      {
-       "img": "skrigin",
-       "x": 390,
-       "y": -130,
-       "w": 1500
-      }
-     ]
+     "w": 1640,
+     "h": 360,
+     "y": 64,
+     "color": "weiss",
+     "von": "a"
     }
    ]
   },
   {
-   "id": "partisanen",
+   "id": "zettel",
    "type": "photo",
-   "at": "w:Partisanen",
-   "img": "foca",
+   "at": "w:stimmten",
+   "img": "stimmzettel",
    "glitch": true,
    "cam": [
     [
-     0.35,
-     0.62,
-     1.35
-    ],
-    [
-     0.4,
-     0.6,
-     1.6
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "PARTISANEN"
-     ],
-     "w": 1640,
-     "pos": "u"
-    }
-   ]
-  },
-  {
-   "id": "kopfgeld",
-   "type": "photo",
-   "at": "w:gegen",
-   "img": "steckbrief",
-   "cam": [
-    [
      0.5,
-     0.3,
+     0.575,
      1
     ],
     [
      0.5,
-     0.3,
-     1.03
-    ]
-   ],
-   "shade": "leer",
-   "texts": [
-    {
-     "lines": [
-      "100.000",
-      "REICHSMARK",
-      "KOPFGELD"
-     ],
-     "w": 760,
-     "h": 430,
-     "x": 84,
-     "y": 60
-    }
-   ],
-   "linien": [
-    {
-     "d": "M230 905L1230 880",
-     "dauer": 16,
-     "w": 14
-    }
-   ]
-  },
-  {
-   "id": "regiert",
-   "type": "photo",
-   "at": "w:Danach",
-   "img": "jajce45",
-   "glitch": true,
-   "cam": [
-    [
-     0.62,
-     0.55,
-     1.15
-    ],
-    [
-     0.66,
-     0.5,
-     1.35
+     0.575,
+     1
     ]
    ],
    "shade": "unten",
    "cues": {
-    "j": "w:Jugoslawien"
+    "e": "w:einen"
    },
    "texts": [
     {
      "lines": [
-      "AB 1945"
+      "STIMMTEN MIT JA"
      ],
-     "w": 1640,
+     "w": 1700,
      "pos": "u",
      "color": "weiss",
-     "bis": "j"
+     "bis": "e"
     },
     {
      "lines": [
-      "JUGOSLAWIEN"
+      "EIN EIGENER STAAT"
      ],
-     "w": 1640,
+     "w": 1700,
      "pos": "u",
-     "von": "j"
+     "von": "e"
     }
    ],
-   "cuts": [
+   "linien": [
     {
-     "at": "w:Jugoslawien",
-     "cam": [
-      [
-       0.72,
-       0.66,
-       1.6
-      ],
-      [
-       0.72,
-       0.65,
-       1.8
-      ]
-     ]
+     "d": "M915 520C880 446 684 448 662 538C646 632 800 668 886 622C958 580 936 490 822 466",
+     "von": "e",
+     "dauer": 18,
+     "w": 14
     }
+   ],
+   "hinweis": [
+    "ORIGINALER STIMMZETTEL VON 1990",
+    84,
+    290
    ]
   },
   {
-   "id": "republiken",
+   "id": "sechs",
    "type": "teile",
-   "at": "w:einen",
+   "at": "w:Damals",
    "glitch": true,
+   "hervor": [
+    "Slowenien"
+   ],
    "sicht": [
     [
      600,
@@ -1934,7 +1113,7 @@
     [
      600,
      500,
-     0.97
+     0.99
     ]
    ],
    "x": 1340,
@@ -1958,693 +1137,450 @@
     ]
    },
    "teile": {
-    "Slowenien": "a",
-    "Kroatien": "b",
-    "Bosnien und Herzegowina": "c",
-    "Serbien": "d",
-    "Montenegro": "e",
-    "Mazedonien": "f"
+    "Slowenien": "s",
+    "Kroatien": "a",
+    "Bosnien und Herzegowina": "b",
+    "Serbien": "c",
+    "Montenegro": "d",
+    "Mazedonien": "e"
    },
    "cues": {
-    "a": "b:73.5",
-    "b": "b:74",
-    "c": "b:74.5",
-    "d": "b:75",
-    "e": "b:75.5",
-    "f": "b:76",
-    "n": "w:sechs"
+    "s": "s:11.9",
+    "a": "b:31.5",
+    "b": "b:32",
+    "c": "b:32.5",
+    "d": "b:33",
+    "e": "b:33.5",
+    "z": "w:sechs",
+    "j": "w:Jugoslawiens"
    },
-   "note": "Grenzen der Teilrepubliken 1980, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
+   "note": "Grenzen der Teilrepubliken 1990, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
    "texts": [
     {
      "lines": [
-      "EIN",
-      "STAAT"
+      "NUR EINE",
+      "VON SECHS"
      ],
-     "w": 640,
+     "w": 720,
      "h": 430,
      "x": 84,
      "y": 250,
+     "color": "weiss",
+     "bis": "z"
+    },
+    {
+     "lines": [
+      "SECHS",
+      "REPUBLIKEN"
+     ],
+     "w": 700,
+     "h": 430,
+     "x": 84,
+     "y": 250,
+     "color": "weiss",
+     "von": "z",
+     "bis": "j"
+    },
+    {
+     "lines": [
+      "EIN STAAT:",
+      "JUGO-",
+      "SLAWIEN"
+     ],
+     "w": 610,
+     "h": 560,
+     "x": 84,
+     "y": 220,
+     "color": "akzent",
+     "von": "j"
+    }
+   ]
+  },
+  {
+   "id": "tito",
+   "type": "buehne",
+   "at": "w:Doch",
+   "redbg": "schraffur",
+   "glitch": true,
+   "figuren": [
+    {
+     "img": "tito",
+     "x": 800,
+     "y": -70,
+     "w": 1100
+    }
+   ],
+   "cues": {
+    "t": "w:Tod"
+   },
+   "texts": [
+    {
+     "lines": [
+      "NACH",
+      "TITOS TOD"
+     ],
+     "w": 860,
+     "h": 560,
+     "x": 84,
+     "y": 260,
+     "color": "weiss",
+     "bis": "t"
+    },
+    {
+     "lines": [
+      "TITO",
+      "† 1980"
+     ],
+     "w": 860,
+     "h": 620,
+     "x": 84,
+     "y": 230,
+     "color": "weiss",
+     "von": "t"
+    }
+   ]
+  },
+  {
+   "id": "wirtschaft",
+   "type": "photo",
+   "at": "w:die",
+   "img": "dinar",
+   "glitch": true,
+   "cam": [
+    [
+     0.32,
+     0.5,
+     1.05
+    ],
+    [
+     0.38,
+     0.5,
+     1.2
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "WIRTSCHAFTSKRISE"
+     ],
+     "w": 1700,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ],
+   "hinweis": [
+    "5.000 DINAR, 1985",
+    84,
+    60
+   ],
+   "cuts": [
+    {
+     "at": "w:wirtschaftlichen",
+     "cam": [
+      [
+       0.56,
+       0.45,
+       1.7
+      ],
+      [
+       0.6,
+       0.45,
+       1.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spannung",
+   "type": "teile",
+   "at": "w:nationalen",
+   "glitch": true,
+   "matt": true,
+   "namen": false,
+   "sicht": [
+    [
+     600,
+     500,
+     0.95
+    ],
+    [
+     600,
+     500,
+     1.05
+    ]
+   ],
+   "x": 1340,
+   "note": "Grenzen der Teilrepubliken 1990, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
+   "texts": [
+    {
+     "lines": [
+      "NATIONALE",
+      "SPAN-",
+      "NUNGEN"
+     ],
+     "w": 640,
+     "h": 600,
+     "x": 84,
+     "y": 210
+    }
+   ]
+  },
+  {
+   "id": "verboten",
+   "type": "photo",
+   "at": "w:Die",
+   "img": "gesetz",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.13,
+     1.05
+    ],
+    [
+     0.5,
+     0.15,
+     1.2
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "DIE ABSTIMMUNG?"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ],
+   "cuts": [
+    {
+     "at": "w:erklärt",
+     "cam": [
+      [
+       0.5,
+       0.24,
+       1.35
+      ],
+      [
+       0.5,
+       0.26,
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "widrig",
+   "type": "photo",
+   "at": "w:für",
+   "img": "gesetz",
+   "cam": [
+    [
+     0.5,
+     0.17,
+     1.6
+    ],
+    [
+     0.5,
+     0.18,
+     1.75
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "VERFASSUNGSWIDRIG"
+     ],
+     "w": 1720,
+     "pos": "u"
+    }
+   ],
+   "linien": [
+    {
+     "d": "M150 620L1780 130",
+     "dauer": 9,
+     "w": 26
+    }
+   ],
+   "hinweis": [
+    "JUGOSLAWISCHE STAATSFÜHRUNG, 18.12.1990",
+    84,
+    60
+   ]
+  },
+  {
+   "id": "trotzdem",
+   "type": "photo",
+   "at": "w:Slowenien",
+   "img": "wahl",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1
+    ],
+    [
+     0.5,
+     0.32,
+     1.15
+    ]
+   ],
+   "shade": "unten",
+   "cues": {
+    "t": "w:trotzdem"
+   },
+   "texts": [
+    {
+     "lines": [
+      "SIE STIMMEN AB"
+     ],
+     "w": 1700,
+     "pos": "u",
+     "color": "weiss",
+     "bis": "t"
+    },
+    {
+     "lines": [
+      "TROTZDEM"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "color": "akzent",
+     "von": "t"
+    }
+   ],
+   "hinweis": [
+    "SYMBOLBILD, WAHL 2026",
+    84,
+    60
+   ],
+   "cuts": [
+    {
+     "at": "w:trotzdem",
+     "cam": [
+      [
+       0.42,
+       0.2,
+       1.6
+      ],
+      [
+       0.42,
+       0.21,
+       1.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dreitage",
+   "type": "strahl",
+   "at": "w:Drei",
+   "von": 23,
+   "bis": 26,
+   "note": "Dezember 1990",
+   "cues": {
+    "los": "w:Drei",
+    "da": "w:Ergebnis"
+   },
+   "links": "Abstimmung",
+   "rechts": "Ergebnis verkündet",
+   "texts": [
+    {
+     "lines": [
+      "DEZEMBER",
+      "1990"
+     ],
+     "w": 1500,
+     "h": 430,
+     "x": 170,
+     "y": 90,
+     "color": "weiss"
+    }
+   ]
+  },
+  {
+   "id": "nochnicht",
+   "type": "teile",
+   "at": "w:Unabhängig",
+   "glitch": true,
+   "hervor": [
+    "Slowenien"
+   ],
+   "umriss": "Slowenien",
+   "udauer": 50,
+   "namen": false,
+   "sicht": [
+    [
+     230,
+     190,
+     1.6
+    ],
+    [
+     190,
+     150,
+     2
+    ]
+   ],
+   "x": 1450,
+   "note": "Grenzen der Teilrepubliken 1990, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
+   "cues": {
+    "umriss": "w:Unabhängig",
+    "n": "w:damit"
+   },
+   "texts": [
+    {
+     "lines": [
+      "UNABHÄNGIG?"
+     ],
+     "w": 900,
+     "h": 300,
+     "x": 84,
+     "y": 380,
      "color": "weiss",
      "bis": "n"
     },
     {
      "lines": [
-      "SECHS",
-      "REPU-",
-      "BLIKEN"
+      "NOCH",
+      "NICHT"
      ],
-     "w": 640,
-     "h": 640,
+     "w": 800,
+     "h": 620,
      "x": 84,
-     "y": 170,
-     "color": "akzent",
+     "y": 220,
      "von": "n"
     }
    ]
   },
   {
-   "id": "achtundvierzig",
-   "type": "buehne",
-   "at": "w:Neunzehnhundertachtundvierzig",
-   "redbg": "schraffur",
+   "id": "juni",
+   "type": "teile",
+   "at": "s:30.9",
    "glitch": true,
-   "figuren": [
-    {
-     "img": "uniform",
-     "x": -20,
-     "y": -25,
-     "w": 980,
-     "dx": 26,
-     "grow": 0.02
-    },
-    {
-     "img": "stalin",
-     "x": 982,
-     "y": 16,
-     "w": 900,
-     "dx": -26,
-     "grow": 0.02
-    }
+   "weg": [
+    "Slowenien"
    ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "1948"
-     ],
-     "w": 1000,
-     "h": 300,
-     "y": 740,
-     "align": "center",
-     "color": "akzent"
-    }
-   ],
-   "zeichen": "MONTAGE",
-   "linien": [
-    {
-     "d": "M770 560H1130",
-     "dauer": 30,
-     "w": 16
-    }
-   ],
-   "nachweis": "stalin",
-   "cuts": [
-    {
-     "at": "b:80.5",
-     "figuren": [
-      {
-       "img": "uniform",
-       "x": -145,
-       "y": -82,
-       "w": 1150,
-       "grow": 0.03
-      },
-      {
-       "img": "stalin",
-       "x": 949,
-       "y": -34,
-       "w": 1060,
-       "grow": 0.03
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "bruch",
-   "type": "buehne",
-   "at": "w:widersetzt",
-   "redbg": "schraffur",
-   "glitch": true,
-   "figuren": [
-    {
-     "img": "uniform",
-     "x": -120,
-     "y": -65,
-     "w": 1080,
-     "dx": -34,
-     "grow": 0.03
-    },
-    {
-     "img": "stalin",
-     "x": 980,
-     "y": -20,
-     "w": 1000,
-     "dx": 34,
-     "grow": 0.03
-    }
-   ],
-   "shade": "unten",
-   "cues": {
-    "g": "w:sogar"
-   },
-   "texts": [
-    {
-     "lines": [
-      "DER BRUCH"
-     ],
-     "align": "center",
-     "w": 1640,
-     "h": 250,
-     "y": 780,
-     "color": "weiss",
-     "bis": "g"
-    },
-    {
-     "lines": [
-      "MIT STALIN"
-     ],
-     "align": "center",
-     "w": 1640,
-     "h": 250,
-     "y": 780,
-     "von": "g"
-    }
-   ],
-   "zeichen": "MONTAGE",
-   "linien": [
-    {
-     "d": "M1000 -40L925 210L1015 400L915 640L1005 860L945 1120",
-     "dauer": 8,
-     "w": 22
-    }
-   ],
-   "nachweis": "stalin"
-  },
-  {
-   "id": "weg",
-   "type": "photo",
-   "at": "w:Jugoslawien",
-   "img": "nehru",
-   "glitch": true,
-   "cam": [
+   "sicht": [
     [
-     0.5,
-     0.68,
-     1.15
-    ],
-    [
-     0.5,
-     0.66,
-     1.3
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "EIGENE WEGE"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "color": "weiss"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:eigene",
-     "cam": [
-      [
-       0.47,
-       0.6,
-       1.7
-      ],
-      [
-       0.47,
-       0.59,
-       1.9
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "blockfrei",
-   "type": "photo",
-   "at": "w:und",
-   "img": "konferenz",
-   "cam": [
-    [
-     0.5,
-     0.45,
+     430,
+     380,
      1.1
     ],
     [
-     0.5,
-     0.42,
-     1.3
-    ]
-   ],
-   "shade": "unten",
-   "cues": {
-    "b": "w:Blockfreien"
-   },
-   "texts": [
-    {
-     "lines": [
-      "BELGRAD 1961"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "color": "weiss",
-     "bis": "b"
-    },
-    {
-     "lines": [
-      "BLOCKFREIE"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "von": "b"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:Blockfreien",
-     "cam": [
-      [
-       0.5,
-       0.14,
-       2
-      ],
-      [
-       0.55,
-       0.14,
-       2.2
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "verehrt",
-   "type": "photo",
-   "at": "w:Viele",
-   "img": "slet",
-   "glitch": true,
-   "cam": [
-    [
-     0.5,
-     0.55,
-     1
-    ],
-    [
-     0.5,
-     0.62,
-     1.15
-    ]
-   ],
-   "shade": "oben",
-   "texts": [
-    {
-     "lines": [
-      "VIELE VEREHREN IHN"
-     ],
-     "w": 1700,
-     "y": 64,
-     "color": "weiss"
-    }
-   ],
-   "tag": "TAG DER JUGEND 1976",
-   "cuts": [
-    {
-     "at": "w:ihn",
-     "cam": [
-      [
-       0.5,
-       0.4,
-       1.5
-      ],
-      [
-       0.5,
-       0.42,
-       1.7
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "einheit",
-   "type": "photo",
-   "at": "w:Symbol",
-   "img": "fahne",
-   "cam": [
-    [
-     0.5,
-     0.78,
-     1
-    ],
-    [
-     0.52,
-     0.76,
-     1.15
-    ]
-   ],
-   "shade": "oben",
-   "cues": {
-    "u": "w:der"
-   },
-   "texts": [
-    {
-     "lines": [
-      "BRATSTVO I JEDINSTVO"
-     ],
-     "w": 1700,
-     "h": 230,
-     "y": 64,
-     "color": "weiss"
-    },
-    {
-     "lines": [
-      "BRÜDERLICHKEIT UND EINHEIT"
-     ],
-     "w": 1640,
-     "h": 130,
-     "y": 280,
-     "von": "u"
-    }
-   ]
-  },
-  {
-   "id": "doch",
-   "type": "photo",
-   "at": "w:Doch",
-   "img": "muetze",
-   "glitch": true,
-   "cam": [
-    [
-     0.5,
-     0.51,
-     1
-    ],
-    [
-     0.48,
-     0.5,
-     1.12
-    ]
-   ],
-   "shade": "unten",
-   "cues": {
-    "a": "w:autoritär"
-   },
-   "texts": [
-    {
-     "lines": [
-      "DOCH"
-     ],
-     "w": 1640,
-     "h": 330,
-     "pos": "u",
-     "color": "weiss",
-     "bis": "a"
-    },
-    {
-     "lines": [
-      "AUTORITÄR"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "von": "a"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:autoritär",
-     "cam": [
-      [
-       0.4,
-       0.47,
-       1.4
-      ],
-      [
-       0.38,
-       0.46,
-       1.55
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "gegner",
-   "type": "photo",
-   "at": "w:Tausende",
-   "img": "golihaus",
-   "cam": [
-    [
-     0.35,
-     0.55,
-     1.05
-    ],
-    [
-     0.42,
-     0.5,
-     1.3
-    ]
-   ],
-   "shade": "oben",
-   "texts": [
-    {
-     "lines": [
-      "TAUSENDE GEGNER"
-     ],
-     "w": 1640,
-     "y": 64,
-     "color": "weiss"
-    }
-   ],
-   "tag": "LAGERRUINE HEUTE",
-   "cuts": [
-    {
-     "at": "w:landen",
-     "cam": [
-      [
-       0.6,
-       0.5,
-       1.6
-      ],
-      [
-       0.66,
-       0.48,
-       1.8
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "goli",
-   "type": "photo",
-   "at": "w:Gefangeneninsel",
-   "img": "goliluft",
-   "glitch": true,
-   "cam": [
-    [
-     0.5,
-     0.5,
-     1
-    ],
-    [
-     0.5,
-     0.45,
-     1.25
-    ]
-   ],
-   "shade": "unten",
-   "cues": {
-    "g": "w:Goli"
-   },
-   "texts": [
-    {
-     "lines": [
-      "GEFANGENENINSEL"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "color": "weiss",
-     "bis": "g"
-    },
-    {
-     "lines": [
-      "GOLI OTOK"
-     ],
-     "w": 1640,
-     "pos": "u",
-     "von": "g"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:Goli",
-     "cam": [
-      [
-       0.55,
-       0.4,
-       1.7
-      ],
-      [
-       0.58,
-       0.38,
-       1.9
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "stirbt",
-   "type": "photo",
-   "at": "w:Tito",
-   "img": "sahrana2",
-   "glitch": true,
-   "ruhig": true,
-   "cam": [
-    [
-     0.35,
-     0.95,
-     1.35
-    ],
-    [
-     0.32,
-     0.95,
-     1.55
-    ]
-   ],
-   "shade": "oben",
-   "cues": {
-    "m": "w:mit"
-   },
-   "texts": [
-    {
-     "lines": [
-      "TITO STIRBT"
-     ],
-     "w": 1640,
-     "y": 64,
-     "color": "weiss",
-     "bis": "m"
-    },
-    {
-     "lines": [
-      "MIT 87 JAHREN"
-     ],
-     "w": 1640,
-     "y": 64,
-     "von": "m"
-    }
-   ],
-   "cuts": [
-    {
-     "at": "w:siebenundachtzig",
-     "img": "sahrana1",
-     "cam": [
-      [
-       0.55,
-       0.55,
-       1.1
-      ],
-      [
-       0.6,
-       0.52,
-       1.3
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "abbruch",
-   "type": "buehne",
-   "at": "w:Das",
-   "img": "poljudvoll",
-   "cam": [
-    [
-     0.5,
-     0.55,
-     1.2
-    ],
-    [
-     0.5,
-     0.52,
+     340,
+     300,
      1.35
     ]
    ],
-   "unscharf": 4,
-   "licht": 0.7,
-   "glut": 50,
-   "figuren": [
-    {
-     "img": "umarmung",
-     "x": -743,
-     "y": -337,
-     "w": 2600,
-     "licht": 1.35
-    }
-   ],
-   "shade": "unten",
-   "cues": {
-    "a": "w:abgebrochen"
-   },
-   "texts": [
-    {
-     "lines": [
-      "DAS SPIEL IN SPLIT"
-     ],
-     "align": "center",
-     "w": 1640,
-     "h": 220,
-     "y": 800,
-     "color": "weiss",
-     "bis": "a"
-    },
-    {
-     "lines": [
-      "ABGEBROCHEN"
-     ],
-     "align": "center",
-     "w": 1440,
-     "h": 230,
-     "y": 780,
-     "von": "a"
-    }
-   ],
-   "zeichen": "SYMBOLBILD",
-   "nachweis": "umarmung",
-   "cuts": [
-    {
-     "at": "w:abgebrochen",
-     "figuren": [
-      {
-       "img": "umarmung",
-       "x": -1267,
-       "y": -576,
-       "w": 3400,
-       "licht": 1.35
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "besteht",
-   "type": "teile",
-   "at": "w:Jugoslawien",
-   "glitch": true,
-   "sicht": [
-    [
-     600,
-     500,
-     0.92
-    ],
-    [
-     600,
-     500,
-     0.98
-    ]
-   ],
-   "x": 1340,
+   "x": 1390,
    "schrift": 40,
    "versatz": {
     "Montenegro": [
@@ -2664,142 +1600,313 @@
      12
     ]
    },
+   "note": "Am selben Tag erklärte auch Kroatien seine Unabhängigkeit",
    "cues": {
-    "b": "w:besteht"
+    "e": "w:erst",
+    "bruch": "w:fünfundzwanzigsten",
+    "j": "w:Juni"
    },
-   "note": "Grenzen der Teilrepubliken 1980, Autonome Provinzen nicht eingezeichnet. Grundkarte Natural Earth",
    "texts": [
     {
      "lines": [
-      "JUGO-",
-      "SLAWIEN"
+      "ERST"
      ],
-     "w": 680,
-     "h": 430,
+     "w": 700,
+     "h": 330,
+     "x": 84,
+     "y": 330,
+     "color": "weiss",
+     "bis": "bruch"
+    },
+    {
+     "lines": [
+      "25. JUNI",
+      "1991"
+     ],
+     "w": 660,
+     "h": 560,
      "x": 84,
      "y": 250,
+     "color": "akzent",
+     "von": "bruch"
+    }
+   ]
+  },
+  {
+   "id": "schild",
+   "type": "photo",
+   "at": "w:neunzehnhunderteinundneunzig",
+   "img": "schild",
+   "glitch": true,
+   "cam": [
+    [
+     0.3,
+     0.5,
+     1.1
+    ],
+    [
+     0.27,
+     0.46,
+     1.35
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "UNABHÄNGIG ERKLÄRT"
+     ],
+     "w": 1720,
+     "pos": "u",
+     "color": "weiss"
+    }
+   ],
+   "hinweis": [
+    "GRENZE, JUNI 1991",
+    84,
+    60
+   ],
+   "cuts": [
+    {
+     "at": "b:83.5",
+     "cam": [
+      [
+       0.17,
+       0.44,
+       2
+      ],
+      [
+       0.16,
+       0.43,
+       2.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kampf",
+   "type": "photo",
+   "at": "w:Zwei",
+   "img": "tankgrenze",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.55,
+     0.55,
+     1.25
+    ]
+   ],
+   "shade": "unten",
+   "cues": {
+    "b": "w:beginnen"
+   },
+   "texts": [
+    {
+     "lines": [
+      "ZWEI TAGE SPÄTER"
+     ],
+     "w": 1700,
+     "pos": "u",
      "color": "weiss",
      "bis": "b"
     },
     {
      "lines": [
-      "BESTEHT",
-      "WEITER"
+      "BEGINNEN KÄMPFE"
      ],
-     "w": 680,
-     "h": 430,
-     "x": 84,
-     "y": 250,
-     "color": "weiss",
+     "w": 1700,
+     "pos": "u",
      "von": "b"
+    }
+   ],
+   "cuts": [
+    {
+     "at": "w:beginnen",
+     "img": "barrikade",
+     "cam": [
+      [
+       0.55,
+       0.4,
+       1.1
+      ],
+      [
+       0.6,
+       0.36,
+       1.35
+      ]
+     ]
     }
    ]
   },
   {
-   "id": "elf",
-   "type": "strahl",
-   "at": "w:Elf",
-   "von": 1980,
-   "bis": 1991,
-   "img": "sahrana1",
-   "ruhig": true,
+   "id": "zehn",
+   "type": "photo",
+   "at": "w:Sie",
+   "img": "holmec",
+   "glitch": true,
    "cam": [
     [
+     0.4,
      0.5,
-     0.6,
      1.1
     ],
     [
-     0.5,
-     0.6,
-     1.2
+     0.34,
+     0.52,
+     1.3
     ]
    ],
+   "shade": "unten",
    "cues": {
-    "los": "w:Elf",
-    "da": "w:beginnt"
+    "z": "w:zehn"
    },
    "texts": [
     {
      "lines": [
-      "ELF JAHRE SPÄTER"
+      "DER ZEHN-TAGE-KRIEG"
      ],
-     "w": 1500,
-     "h": 300,
-     "x": 170,
-     "y": 230,
-     "color": "weiss"
+     "w": 1720,
+     "pos": "u",
+     "color": "weiss",
+     "bis": "z"
+    },
+    {
+     "lines": [
+      "10 TAGE"
+     ],
+     "w": 1640,
+     "pos": "u",
+     "von": "z"
+    }
+   ],
+   "cuts": [
+    {
+     "at": "w:zehn",
+     "img": "tanks",
+     "cam": [
+      [
+       0.5,
+       0.5,
+       1.05
+      ],
+      [
+       0.45,
+       0.5,
+       1.2
+      ]
+     ]
     }
    ]
   },
   {
-   "id": "zerfall",
-   "type": "teile",
-   "at": "w:zu",
+   "id": "tag",
+   "type": "photo",
+   "at": "w:Und",
+   "img": "unterschrift",
    "glitch": true,
-   "sicht": [
+   "cam": [
     [
-     600,
-     500,
-     0.95
+     0.5,
+     0.5,
+     1.05
     ],
     [
-     570,
-     480,
-     1.06
+     0.5,
+     0.5,
+     1.2
     ]
    ],
-   "x": 1340,
-   "schrift": 42,
-   "versatz": {
-    "Montenegro": [
-     -6,
-     14
-    ],
-    "Slowenien": [
-     0,
-     8
-    ],
-    "Kroatien": [
-     36,
-     -52
-    ],
-    "Mazedonien": [
-     4,
-     12
-    ]
-   },
-   "weg": [
-    "Slowenien",
-    "Kroatien"
-   ],
+   "shade": "unten",
    "cues": {
-    "bruch": "w:zerbrechen",
-    "t": "w:den"
+    "e": "w:Ergebnis"
    },
-   "note": "Juni 1991: Slowenien und Kroatien erklären ihre Unabhängigkeit",
    "texts": [
     {
      "lines": [
-      "1991"
+      "DER 26. DEZEMBER"
      ],
-     "w": 700,
-     "h": 330,
-     "x": 84,
-     "y": 170,
+     "w": 1700,
+     "pos": "u",
      "color": "akzent"
+    }
+   ],
+   "cuts": [
+    {
+     "at": "w:Ergebnis",
+     "img": "stimmzettel",
+     "cam": [
+      [
+       0.5,
+       0.24,
+       1.05
+      ],
+      [
+       0.5,
+       0.27,
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feiertag",
+   "type": "teile",
+   "at": "w:ist",
+   "glitch": true,
+   "hervor": [
+    "Slowenien"
+   ],
+   "umriss": "Slowenien",
+   "udauer": 30,
+   "namen": false,
+   "sicht": [
+    [
+     175,
+     125,
+     1.9
+    ],
+    [
+     165,
+     118,
+     2.3
+    ]
+   ],
+   "x": 1480,
+   "y": 520,
+   "note": "Slowenisch: Dan samostojnosti in enotnosti. Grundkarte Natural Earth",
+   "cues": {
+    "umriss": "w:bis",
+    "f": "w:ein"
+   },
+   "texts": [
+    {
+     "lines": [
+      "BIS HEUTE",
+      "FEIERTAG"
+     ],
+     "w": 860,
+     "h": 440,
+     "x": 84,
+     "y": 150,
+     "color": "weiss"
     },
     {
      "lines": [
-      "DER STAAT",
-      "ZERBRICHT"
+      "TAG DER UNABHÄNGIGKEIT",
+      "UND EINHEIT"
      ],
-     "w": 720,
-     "h": 330,
-     "x": 84,
-     "y": 570,
-     "color": "weiss",
-     "von": "t"
+     "w": 880,
+     "h": 230,
+     "x": 88,
+     "y": 690,
+     "von": "f"
     }
    ]
   }
@@ -2873,68 +1980,37 @@
   }
  },
  "stil": {
-  "format": "doku",
+  "format": "story",
   "akzent": "#FFD600",
-  "linie": true
+  "linie": true,
+  "klar": 5
  },
  "media": {
-  "umarmung": {
-   "motiv": "Symbolbild: Umarmung im Fußball, Niederlande",
-   "datum": "1975",
-   "urheber": "Hans Peters / Anefo",
-   "lizenz": "CC0",
-   "h": 1248,
-   "w": 1900
-  },
-  "poljudvoll": {
-   "motiv": "Stadion Poljud, Split",
-   "datum": "2000er-Jahre",
-   "urheber": "Ballota",
-   "lizenz": "CC BY-SA 3.0",
-   "h": 1272,
-   "w": 1900
-  },
-  "hajduk67": {
-   "motiv": "Hajduk Split im Pokalfinale",
-   "datum": "24.05.1967",
-   "urheber": "unbekannt",
+  "stimmzettel": {
+   "motiv": "Stimmzettel der Volksabstimmung",
+   "datum": "23.12.1990",
+   "urheber": "Republik Slowenien",
    "lizenz": "Public domain",
-   "h": 998,
-   "w": 1800
-  },
-  "zvezda64": {
-   "motiv": "Roter Stern Belgrad, Pokalsieger",
-   "datum": "1964",
-   "urheber": "unbekannt",
-   "lizenz": "Public domain",
-   "h": 1046,
+   "h": 2411,
    "w": 1700
   },
-  "liga66": {
-   "motiv": "Ligaspiel Olimpija gegen Roter Stern, Ljubljana",
-   "datum": "April 1966",
-   "urheber": "Marjan Ciglič",
+  "gesetz": {
+   "motiv": "Bekanntmachung zur Volksabstimmung, Ljubljana",
+   "datum": "06.12.1990",
+   "urheber": "Republik Slowenien",
    "lizenz": "Public domain",
-   "h": 1170,
-   "w": 1800
-  },
-  "schiri": {
-   "motiv": "Symbolbild: Schiedsrichter, Rotterdam",
-   "datum": "20.10.1971",
-   "urheber": "Anefo",
-   "lizenz": "CC0",
-   "h": 1258,
+   "h": 2688,
    "w": 1900
   },
-  "fbis": {
-   "motiv": "CIA-Fernschreiben mit der Todesmeldung",
-   "datum": "04.05.1980",
-   "urheber": "CIA / FBIS",
+  "unterschrift": {
+   "motiv": "Unterschrift des Parlamentspräsidenten France Bučar",
+   "datum": "1991",
+   "urheber": "France Bučar",
    "lizenz": "Public domain",
-   "h": 1477,
-   "w": 1920
+   "h": 660,
+   "w": 1700
   },
-  "uniform": {
+  "tito": {
    "motiv": "Josip Broz Tito",
    "datum": "1961",
    "urheber": "Digitale Bibliothek Sloweniens",
@@ -2942,125 +2018,69 @@
    "h": 2364,
    "w": 1700
   },
-  "muetze": {
-   "motiv": "Josip Broz Tito",
-   "datum": "vor 1980",
-   "urheber": "Stevan Kragujević",
-   "lizenz": "CC BY-SA 3.0 rs",
-   "h": 2256,
-   "w": 1700
-  },
-  "skrigin": {
-   "motiv": "Tito als Partisanenführer",
-   "datum": "1942",
-   "urheber": "Žorž Skrigin",
+  "dinar": {
+   "motiv": "Jugoslawischer 5000-Dinar-Schein mit Tito",
+   "datum": "1985",
+   "urheber": "Nationalbank Jugoslawiens",
    "lizenz": "Public domain",
-   "h": 2296,
-   "w": 1700
-  },
-  "kompanie": {
-   "motiv": "Tito mit seiner Begleitkompanie, Bosnien",
-   "datum": "September 1942",
-   "urheber": "Savo Orović",
-   "lizenz": "Public domain",
-   "h": 1179,
+   "h": 850,
    "w": 1920
   },
-  "foca": {
-   "motiv": "Tito spricht zu Partisanen, Foča",
-   "datum": "1942",
-   "urheber": "unbekannt",
-   "lizenz": "CC0",
-   "h": 1208,
-   "w": 1920
-  },
-  "fahne": {
-   "motiv": "Tito mit der Fahne der Ersten Proletarischen Brigade",
-   "datum": "07.11.1942",
-   "urheber": "unbekannt",
-   "lizenz": "CC0",
-   "h": 1426,
-   "w": 1700
-  },
-  "steckbrief": {
-   "motiv": "Deutsches Fahndungsplakat",
-   "datum": "1943",
-   "urheber": "deutscher Militärbefehlshaber in Serbien",
-   "lizenz": "Public domain",
-   "h": 2378,
-   "w": 1700
-  },
-  "jajce45": {
-   "motiv": "Marschall Tito in Jajce",
-   "datum": "November 1945",
-   "urheber": "unbekannt",
-   "lizenz": "Public domain",
-   "h": 1269,
-   "w": 1920
-  },
-  "stalin": {
-   "motiv": "Josef Stalin",
-   "datum": "1948",
-   "urheber": "W. Kowrigin / TASS",
-   "lizenz": "Public domain",
-   "h": 2549,
-   "w": 1700
-  },
-  "konferenz": {
-   "motiv": "Belgrader Konferenz der Blockfreien",
-   "datum": "September 1961",
-   "urheber": "unbekannt",
-   "lizenz": "Public domain",
-   "h": 1429,
-   "w": 1920
-  },
-  "nehru": {
-   "motiv": "Nasser, Tito und Nehru",
-   "datum": "laut Archiv 1961",
-   "urheber": "Nehru Memorial Museum",
-   "lizenz": "Public domain",
-   "h": 978,
-   "w": 1700
-  },
-  "slet": {
-   "motiv": "Tag der Jugend, Negotin",
-   "datum": "Mai 1976",
-   "urheber": "Historisches Archiv Negotin",
-   "lizenz": "CC BY-SA 3.0",
-   "h": 2279,
-   "w": 1700
-  },
-  "goliluft": {
-   "motiv": "Gefangeneninsel Goli Otok",
-   "datum": "2025",
-   "urheber": "Carsten Steger",
+  "wahl": {
+   "motiv": "Symbolbild: Wahlurne in Kranj, Slowenien",
+   "datum": "2026",
+   "urheber": "VidicK01",
    "lizenz": "CC BY-SA 4.0",
-   "h": 1344,
-   "w": 1920
+   "h": 1587,
+   "w": 1700
   },
-  "golihaus": {
-   "motiv": "Ruine des Lagers auf Goli Otok",
-   "datum": "2010er-Jahre",
-   "urheber": "Zoran Kurelić Rabko",
+  "schild": {
+   "motiv": "Grenzübergang Vrtojba, Slowenien",
+   "datum": "Juni 1991",
+   "urheber": "Miško Kranjec",
    "lizenz": "CC BY-SA 3.0",
-   "h": 1350,
+   "h": 1199,
    "w": 1800
   },
-  "sahrana1": {
-   "motiv": "Staatsbegräbnis in Belgrad",
-   "datum": "08.05.1980",
-   "urheber": "Museum Jugoslawiens",
-   "lizenz": "CC BY-SA 3.0 rs",
-   "h": 1248,
-   "w": 1700
+  "tankgrenze": {
+   "motiv": "Panzer der Volksarmee, Grenzübergang Rožna Dolina",
+   "datum": "Juni 1991",
+   "urheber": "Patriot1711",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 1140,
+   "w": 1800
   },
-  "sahrana2": {
-   "motiv": "Trauerzug in Belgrad",
-   "datum": "08.05.1980",
-   "urheber": "Museum Jugoslawiens",
-   "lizenz": "CC BY-SA 3.0 rs",
-   "h": 1248,
-   "w": 1700
+  "barrikade": {
+   "motiv": "Panzer vor einer Barrikade, Pesnica",
+   "datum": "27.06.1991",
+   "urheber": "Egon Skamlec / Večer",
+   "lizenz": "CC BY 4.0",
+   "h": 1176,
+   "w": 1800
+  },
+  "tanks": {
+   "motiv": "Erbeutete Panzer der Volksarmee, Šentilj",
+   "datum": "29.06.1991",
+   "urheber": "Egon Skamlec / Večer",
+   "lizenz": "CC BY-SA 4.0",
+   "h": 1274,
+   "w": 1800
+  },
+  "holmec": {
+   "motiv": "Zerstörter Grenzübergang Holmec",
+   "datum": "1991",
+   "urheber": "Slowenische Streitkräfte",
+   "lizenz": "CC BY 3.0",
+   "h": 1087,
+   "w": 1800
+  },
+  "karte": {
+   "motiv": "Eigene Karte Jugoslawiens mit Slowenien",
+   "datum": "Grenzen von 1990",
+   "urheber": "Redline Studio nach Natural Earth",
+   "lizenz": "Public domain",
+   "h": 1650,
+   "w": 1950
   }
  }
 }
