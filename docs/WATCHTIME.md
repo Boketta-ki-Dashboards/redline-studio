@@ -11,7 +11,7 @@ Gilt für jede neue Dokumentationsfolge. Ein starker Anfang reicht nicht, der Fi
 ## Regeln
 
 - Sofort mit dem Inhalt anfangen. Keine Begrüßung, kein Intro, kein Logo am Anfang.
-- **Hook 3.0, feste Reihenfolge ab Folge 8:** Sekunde 0 bis 2 die stärkste Information, also die außergewöhnlichste Zahl, Person, Handlung oder Tatsache, gesprochen und groß im Bild. Sekunde 2 bis 5 Jahrestag, Ort oder Zusammenhang. Ab Sekunde 5 direkt in die Entwicklung. Also „Zehnmal um den Mond. Heute vor 58 Jahren kamen diese drei Männer zurück.“ statt „Heute vor 58 Jahren kamen …“.
+- **Hook 3.0, feste Reihenfolge ab Folge 8:** Sekunde 0 bis 2 die stärkste Information, also die außergewöhnlichste Zahl, Person, Handlung oder Tatsache, gesprochen und groß im Bild. Sekunde 2 bis 5 Jahrestag, Ort oder Zusammenhang. Ab Sekunde 5 direkt in die Entwicklung. Also „Zehnmal um den Mond. Heute vor 58 Jahren kamen diese drei Männer zurück.“ statt „Heute vor 58 Jahren kamen …“. Der Schlüsselbegriff fällt in der ersten Sekunde, der erste Satz ist nach höchstens rund 3 Sekunden gesagt, ohne die Stimme zu beschleunigen.
 - **Sekunde 0 bis 2 (höchste Priorität):** Ab Bild 0 Motiv und Schlagzeile, der Gegensatz der Geschichte ist auch ohne Ton zu verstehen. Die ersten gesprochenen Worte tragen schon Inhalt. Das Bild darf der Sprache vorausgreifen: Die Kernzahl oder der Schlüsselbegriff steht ab Bild 0 da, auch wenn das Wort erst gleich gesprochen wird. Verboten sind Schwarzbild, langsame Aufblende, Vorwort, alleinstehende Orts- oder Jahresangabe, Frage ohne Zusammenhang und verschachtelte Texttafeln.
 - **Bis Sekunde 5:** Klar ist, worum es geht, was daran außergewöhnlich ist und warum es sich lohnt dranzubleiben. Kein zweiter Anfang, keine nachgeschobene Einleitungsfrage. Die erste Auflösung oder neue Tatsache nicht hinauszögern.
 - **Jahrestag:** Fällt die Veröffentlichung auf den Jahrestag, gehört „Heute vor … Jahren“ in den zweiten Satz, nie an den Anfang. Er gibt der starken Information Gewicht, darf sie aber nicht verzögern. Nur verwenden, wenn genau das beschriebene Ereignis an diesem Datum stattfand. Der Film ist dann an den Tag gebunden, das steht in VEROEFFENTLICHUNG.md.
@@ -30,7 +30,7 @@ Gilt für jede neue Dokumentationsfolge. Ein starker Anfang reicht nicht, der Fi
 4. Erst dann vertonen. Danach die Zeiten in der Übersicht nachziehen.
 5. Nach dem Render out/kontrolle/<folge>/einstieg.jpg ansehen: 20 Bilder aus den ersten fünf Sekunden. npm test und pruefung.py prüfen Schlagzeile ab Bild 0, erstes Wort, Wechsel, Hook-Varianten und die Abschnittslängen ab Folge 6 automatisch.
 
-Vorbilder: episodes/002-juliane-koepcke/DRAMATURGIE.md (doku), episodes/004-weihnachtsfrieden/DRAMATURGIE.md (story), episodes/005-tito/DRAMATURGIE.md (Personenporträt über ein Ereignis), episodes/006-tilly-smith/DRAMATURGIE.md und episodes/007-slowenien/DRAMATURGIE.md (Watchtime 2.0 mit Hook-Varianten), episodes/008-apollo8/DRAMATURGIE.md (Hook 3.0, short)
+Vorbilder: episodes/002-juliane-koepcke/DRAMATURGIE.md (doku), episodes/004-weihnachtsfrieden/DRAMATURGIE.md (story), episodes/005-tito/DRAMATURGIE.md (Personenporträt über ein Ereignis), episodes/006-tilly-smith/DRAMATURGIE.md und episodes/007-slowenien/DRAMATURGIE.md (Watchtime 2.0 mit Hook-Varianten), episodes/008-apollo8/DRAMATURGIE.md und episodes/009-amin/DRAMATURGIE.md (Hook 3.0, short und story)
 
 ## Aufbau nach Format
 

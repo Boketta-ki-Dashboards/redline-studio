@@ -1,0 +1,211 @@
+{
+ "amin": {
+  "motiv": "Hafizullah Amin",
+  "datum": "1979",
+  "urheber": "Associated Press",
+  "urheberOriginal": "The Associated Press",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Hafizulla_Amin_(cropped).jpg",
+  "datei": "Hafizulla Amin (cropped).jpg",
+  "credit": "[1], [2]",
+  "file": "amincrop",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.1,
+   "width": 1400,
+   "mask": "amincrop.png",
+   "local": 0.3
+  }
+ },
+ "taraki": {
+  "motiv": "Nur Muhammad Taraki, offizielles Porträt",
+  "datum": "1970er-Jahre",
+  "urheber": "Regierung Afghanistans",
+  "urheberOriginal": "Government of the Democratic Republic of Afghanistan",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Nur_Muhammad_Taraki_Official_Portrait.png",
+  "datei": "Nur Muhammad Taraki Official Portrait.png",
+  "credit": "Published anonymously in the 1970s in Zhwandoon magazine [1]. Published in the Kabul New Times during announcement of the PDPA takeover in April 1978 [2] [3]. Published in The New York Times on May 7,",
+  "file": "taraki",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.25,
+   "width": 1300,
+   "mask": "taraki.png",
+   "maskClip": [
+    0.45,
+    0.9
+   ]
+  }
+ },
+ "karmal": {
+  "motiv": "Babrak Karmal, Pressekonferenz in Kabul",
+  "datum": "22.01.1980",
+  "urheber": "United Press International",
+  "urheberOriginal": "United Press International",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1980_Press_Photo_Afghanistan%27s_President_Babrak_Karmal_at_Kabul_press_conference.jpg",
+  "datei": "1980 Press Photo Afghanistan's President Babrak Karmal at Kabul press conference.jpg",
+  "credit": "Press Photo Afghanistan's President Babrak Karmal at Kabul Press Conference",
+  "file": "karmalpk",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "width": 1900,
+   "local": 0.2
+  }
+ },
+ "palast": {
+  "motiv": "Tajbeg-Palast nach dem Sturm",
+  "datum": "laut Archiv 27.12.1979",
+  "urheber": "Andrei Abramow",
+  "urheberOriginal": "Абрамов Андрей",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Dvorec_27_12_79.jpg",
+  "datei": "Dvorec 27 12 79.jpg",
+  "credit": "мой личный архив",
+  "file": "palast1",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.35,
+   "gamma": 1.25,
+   "width": 2100,
+   "crop": [
+    0,
+    0.02,
+    1,
+    0.985
+   ]
+  }
+ },
+ "brand": {
+  "motiv": "Tajbeg-Palast nach dem Sturm",
+  "datum": "laut Archiv 27.12.1979",
+  "urheber": "Andrei Abramow",
+  "urheberOriginal": "Абрамов Андрей",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Dvorec_27_12_79.jpg",
+  "datei": "Dvorec 27 12 79.jpg",
+  "credit": "мой личный архив",
+  "file": "palast1",
+  "grade": {
+   "pal": "rot",
+   "contrast": 1.35,
+   "gamma": 1.1,
+   "width": 2000,
+   "crop": [
+    0.5,
+    0.27,
+    0.9,
+    0.6
+   ]
+  }
+ },
+ "soldaten": {
+  "motiv": "Sowjetische Soldaten vor dem Tajbeg-Palast nach dem Sturm",
+  "datum": "laut Archiv 27.12.1979",
+  "urheber": "Andrei Abramow",
+  "urheberOriginal": "Абрамов Андрей",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BA%D1%80%D1%8B%D0%BB%D0%B0_27_12_79.jpg",
+  "datei": "Дворец со стороны правого крыла 27 12 79.jpg",
+  "credit": "Own work",
+  "file": "palast2",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.35,
+   "gamma": 1.45,
+   "width": 2100,
+   "crop": [
+    0.03,
+    0.2,
+    0.985,
+    0.985
+   ]
+  }
+ },
+ "kolonne": {
+  "motiv": "Sowjetische Kolonne in Afghanistan",
+  "datum": "20.10.1986",
+  "urheber": "RIA Novosti / Juri Somow",
+  "urheberOriginal": "Yuriy Somov / Юрий Сомов",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #644461 / Yuriy Somov / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:RIAN_archive_644461_First_stage_in_the_Soviet_troop_withdrawal_from_Afghanistan.jpg",
+  "datei": "RIAN archive 644461 First stage in the Soviet troop withdrawal from Afghanistan.jpg",
+  "credit": "RIA Novosti archive, image #644461, http://visualrian.ru/ru/site/gallery/#644461 35 mm slide / 35 мм слайд",
+  "file": "abzug2",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.3,
+   "gamma": 0.85,
+   "width": 1920
+  }
+ },
+ "soldat": {
+  "motiv": "Sowjetischer Soldat in Afghanistan",
+  "datum": "1988",
+  "urheber": "Michail Jewstafjew",
+  "urheberOriginal": "Photo: Mikhail Evstafiev",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "nennung": "Mikhail Evstafiev",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Evstafiev-Soviet-soldier-Afghanistan.jpg",
+  "datei": "Evstafiev-Soviet-soldier-Afghanistan.jpg",
+  "credit": "Mikhail Evstafiev",
+  "file": "soldat",
+  "grade": {
+   "pal": "glut",
+   "contrast": 1.1,
+   "gamma": 0.62,
+   "width": 1800
+  }
+ },
+ "abzug": {
+  "motiv": "Letzte sowjetische Kolonne verlässt Afghanistan",
+  "datum": "15.02.1989",
+  "urheber": "RIA Novosti / A. Solomonow",
+  "urheberOriginal": "A. Solomonov / А. Соломонов",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "RIA Novosti archive, image #58833 / A. Solomonov / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:RIAN_archive_58833_Withdrawal_of_Soviet_troops_from_Afghanistan.jpg",
+  "datei": "RIAN archive 58833 Withdrawal of Soviet troops from Afghanistan.jpg",
+  "credit": "RIA Novosti archive, image #58833, http://visualrian.ru/ru/site/gallery/#58833 35 mm film / 35 мм негатив",
+  "file": "abzug1",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "width": 1700
+  }
+ },
+ "titel": {
+  "motiv": "Montage: Hafizullah Amin vor dem Tajbeg-Palast",
+  "datum": "1979",
+  "urheber": "Associated Press und Andrei Abramow",
+  "urheberOriginal": "",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Dvorec_27_12_79.jpg",
+  "datei": "Dvorec 27 12 79.jpg, Hafizulla Amin (cropped).jpg",
+  "credit": "Montage"
+ }
+}

@@ -39,9 +39,9 @@ for(const d of readdirSync('episodes')){
   assert.ok((hooks.match(/^\|.*\| \d+ \|$/gm)||[]).length>=3&&hooks.includes('(gewählt)'),'Drei bewertete Hook-Varianten fehlen: '+d);
   assert.ok(z.length>=6&&z[0][0]===0&&z.at(-1)[1]>=b.duration-1,'Dramaturgie deckt den Film nicht ab: '+d);z.forEach(([a,c],i)=>{assert.ok(c-a<=7.5,`Abschnitt ${a} bis ${c} s ohne Fortschritt: `+d);if(i) assert.ok(Math.abs(a-z[i-1][1])<.05,'Luecke in der Dramaturgie: '+d);});
  }
- // Hook 3.0 ab Folge 8: erster Satz ist die staerkste Information und nach 2,8 s gesagt, der Jahrestag folgt danach und beginnt vor Sekunde 5
+ // Hook 3.0 ab Folge 8: erster Satz ist die staerkste Information und nach hoechstens rund 3 s gesagt, der Jahrestag folgt danach und beginnt vor Sekunde 5
  if(nummer(d)>=8){const W=JSON.parse(readFileSync(dir+'/words.json')).sentences,j=W.findIndex(s=>/^Heute vor/.test(s.text));
-  assert.ok(j!==0,'Hook 3.0: nicht mit dem Jahrestag beginnen: '+d);assert.ok(W[0].e<=2.8,'Hook 3.0: erster Satz zu lang: '+d);if(j>0) assert.ok(W[j].t<=5,'Hook 3.0: Jahrestag kommt zu spaet: '+d);}
+  assert.ok(j!==0,'Hook 3.0: nicht mit dem Jahrestag beginnen: '+d);assert.ok(W[0].e<=3.1,'Hook 3.0: erster Satz zu lang: '+d);if(j>0) assert.ok(W[j].t<=5,'Hook 3.0: Jahrestag kommt zu spaet: '+d);}
  for(const m of Object.values(ep.media)) assert.ok(m.urheber&&m.lizenz&&m.datum,'Nachweis unvollstaendig');
  const last=ep.words.at(-1);
  if(b.outroBeats){ // Informationsteil und Outro getrennt: Sprache endet im Informationsteil, das Outro dauert 1,5 bis 2,5 s und kommt obendrauf

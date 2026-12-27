@@ -1,0 +1,79 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Der KGB sollte diesen Präsidenten töten.",
+   "spoken": "Der KGB sollte diesen Präsidenten töten.",
+   "a": 0.0,
+   "b": 2.925,
+   "gap": 0.1
+  },
+  {
+   "text": "Heute vor 47 Jahren stürmten sowjetische Spezialeinheiten seinen Palast bei Kabul.",
+   "spoken": "Heute vor siebenundvierzig Jahren stürmten sowjetische Spezialeinheiten seinen Palast bei Kabul.",
+   "a": 4.23,
+   "b": 9.875,
+   "gap": 0.2
+  },
+  {
+   "text": "Hafizullah Amin regiert Afghanistan. Er ist Kommunist, genau wie die Führung in Moskau.",
+   "spoken": "Hafisullah Amin regiert Afghanistan. Er ist Kommunist, genau wie die Führung in Moskau.",
+   "a": 10.445,
+   "b": 16.4,
+   "gap": 0.34,
+   "snap": 0.5
+  },
+  {
+   "text": "Doch er hat seinen Vorgänger gestürzt. Seitdem misstraut ihm der Kreml.",
+   "spoken": "Doch er hat seinen Vorgänger gestürzt. Seitdem misstraut ihm der Kreml.",
+   "a": 16.9,
+   "b": 21.475,
+   "gap": 0.24
+  },
+  {
+   "text": "Am 25. Dezember 1979 rücken sowjetische Truppen ein.",
+   "spoken": "Am fünfundzwanzigsten Dezember neunzehnhundertneunundsiebzig rücken sowjetische Truppen ein.",
+   "a": 22.435,
+   "b": 27.42,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "Amin glaubt, sie kommen, um ihm zu helfen.",
+   "spoken": "Amin glaubt, sie kommen, um ihm zu helfen.",
+   "a": 27.895,
+   "b": 30.415,
+   "gap": 0.22
+  },
+  {
+   "text": "Zwei Tage später greifen sie ihn an. Amin wird getötet.",
+   "spoken": "Zwei Tage später greifen sie ihn an. Amin wird getötet.",
+   "a": 30.96,
+   "b": 35.055,
+   "gap": 0.36,
+   "snap": 0.5
+  },
+  {
+   "text": "An seine Stelle tritt Babrak Karmal, eingesetzt von Moskau.",
+   "spoken": "An seine Stelle tritt Babrak Karmal, eingesetzt von Moskau.",
+   "a": 35.555,
+   "b": 39.4,
+   "gap": 0.3
+  },
+  {
+   "text": "Der Krieg dauert mehr als neun Jahre.",
+   "spoken": "Der Krieg dauert mehr als neun Jahre.",
+   "a": 42.455,
+   "b": 45.125,
+   "gap": 0.34,
+   "snap": 0.5
+  },
+  {
+   "text": "Erst im Februar 1989 verlassen die letzten sowjetischen Soldaten das Land.",
+   "spoken": "Erst im Februar neunzehnhundertneunundachtzig verlassen die letzten sowjetischen Soldaten das Land.",
+   "a": 45.6,
+   "b": 51.01,
+   "gap": 0.24
+  }
+ ]
+}
