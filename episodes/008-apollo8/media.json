@@ -1,0 +1,315 @@
+{
+ "mond": {
+  "motiv": "NASA: Mond, Foto der Besatzung von Apollo 8",
+  "datum": "Dezember 1968",
+  "urheber": "NASA / Besatzung von Apollo 8",
+  "urheberOriginal": "NASA / Besatzung von Apollo 8",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/as08-14-2506",
+  "datei": "as08-14-2506",
+  "credit": "NASA / Besatzung von Apollo 8",
+  "file": "as08-14-2506",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "width": 1700,
+   "mask": "mond.png",
+   "crop": [
+    0.2081,
+    0.276,
+    0.9405,
+    1.0084
+   ],
+   "clip": [
+    2,
+    99.6
+   ]
+  }
+ },
+ "erde": {
+  "motiv": "NASA: Erde, Foto der Besatzung von Apollo 8",
+  "datum": "Dezember 1968",
+  "urheber": "NASA / Besatzung von Apollo 8",
+  "urheberOriginal": "NASA / Besatzung von Apollo 8",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/AS08-16-2593",
+  "datei": "AS08-16-2593",
+  "credit": "NASA / Besatzung von Apollo 8",
+  "file": "AS08-16-2593",
+  "grade": {
+   "pal": "natur",
+   "width": 1100,
+   "mask": "erde.png",
+   "crop": [
+    0.2147,
+    0.3927,
+    0.801,
+    0.918
+   ],
+   "contrast": 1.12,
+   "farbe": 1.2
+  }
+ },
+ "crew": {
+  "motiv": "NASA: Anders, Lovell und Borman beim Training",
+  "datum": "01.11.1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/S68-53187",
+  "datei": "S68-53187",
+  "credit": "NASA",
+  "file": "S68-53187",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.15,
+   "width": 1900,
+   "mask": "S68-53187.png",
+   "crop": [
+    0.14,
+    0.12,
+    0.86,
+    0.92
+   ],
+   "local": 0.35
+  }
+ },
+ "anders": {
+  "motiv": "NASA: William Anders beim Training",
+  "datum": "01.11.1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/S68-53187",
+  "datei": "S68-53187",
+  "credit": "NASA",
+  "file": "S68-53187",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.0,
+   "width": 2100,
+   "crop": [
+    0.135,
+    0.15,
+    0.445,
+    0.325
+   ],
+   "local": 0.4
+  }
+ },
+ "heli": {
+  "motiv": "NASA: Borman, Lovell und Anders auf der USS Yorktown",
+  "datum": "27.12.1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/S69-15737",
+  "datei": "S69-15737",
+  "credit": "NASA",
+  "file": "S69-15737",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.1,
+   "width": 2200,
+   "local": 0.3
+  }
+ },
+ "start1": {
+  "motiv": "NASA: Start von Apollo 8, Kennedy Space Center",
+  "datum": "21.12.1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/6871798",
+  "datei": "6871798",
+  "credit": "NASA",
+  "file": "6871798",
+  "grade": {
+   "pal": "glut",
+   "contrast": 1.2,
+   "gamma": 0.85,
+   "width": 1920
+  }
+ },
+ "start2": {
+  "motiv": "NASA: Start von Apollo 8, Kennedy Space Center",
+  "datum": "21.12.1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/S68-56050",
+  "datei": "S68-56050",
+  "credit": "NASA",
+  "file": "S68-56050",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.25,
+   "gamma": 0.9,
+   "width": 1920
+  }
+ },
+ "rueck": {
+  "motiv": "NASA: Rückseite des Mondes mit Krater Ziolkowski, Apollo 8",
+  "datum": "Dezember 1968",
+  "urheber": "NASA / Besatzung von Apollo 8",
+  "urheberOriginal": "NASA / Besatzung von Apollo 8",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/as08-12-2196",
+  "datei": "as08-12-2196",
+  "credit": "NASA / Besatzung von Apollo 8",
+  "file": "as08-12-2196",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.35,
+   "gamma": 0.95,
+   "width": 2200
+  }
+ },
+ "krater": {
+  "motiv": "NASA: Rückseite des Mondes, Apollo 8",
+  "datum": "Dezember 1968",
+  "urheber": "NASA / Besatzung von Apollo 8",
+  "urheberOriginal": "NASA / Besatzung von Apollo 8",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/as08-17-2670",
+  "datei": "as08-17-2670",
+  "credit": "NASA / Besatzung von Apollo 8",
+  "file": "as08-17-2670",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 2200
+  }
+ },
+ "earthrise": {
+  "motiv": "NASA: Earthrise, Foto von William Anders",
+  "datum": "24.12.1968",
+  "urheber": "NASA / William Anders",
+  "urheberOriginal": "NASA / William Anders",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/as08-14-2383",
+  "datei": "as08-14-2383",
+  "credit": "NASA / William Anders",
+  "file": "as08-14-2383",
+  "grade": {
+   "pal": "natur",
+   "width": 3000,
+   "contrast": 1.05,
+   "farbe": 1.15,
+   "grain": 0.01
+  }
+ },
+ "taucher": {
+  "motiv": "NASA: Bergung der Kapsel im Pazifik",
+  "datum": "27.12.1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/S69-15732",
+  "datei": "S69-15732",
+  "credit": "NASA",
+  "file": "S69-15732",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.1,
+   "width": 2200
+  }
+ },
+ "kapsel": {
+  "motiv": "NASA: Kapsel von Apollo 8 wird an Bord geholt",
+  "datum": "27.12.1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/S68-56304",
+  "datei": "S68-56304",
+  "credit": "NASA",
+  "file": "S68-56304",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.05,
+   "width": 2000
+  }
+ },
+ "spur": {
+  "motiv": "NASA: Fußabdruck auf dem Mond, Apollo 11",
+  "datum": "Juli 1969",
+  "urheber": "NASA / Buzz Aldrin",
+  "urheberOriginal": "NASA / Buzz Aldrin",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/as11-40-5878",
+  "datei": "as11-40-5878",
+  "credit": "NASA / Buzz Aldrin",
+  "file": "as11-40-5878",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 2100
+  }
+ },
+ "aldrin": {
+  "motiv": "NASA: Buzz Aldrin auf dem Mond, Apollo 11",
+  "datum": "Juli 1969",
+  "urheber": "NASA / Neil Armstrong",
+  "urheberOriginal": "NASA / Neil Armstrong",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/as11-40-5875",
+  "datei": "as11-40-5875",
+  "credit": "NASA / Neil Armstrong",
+  "file": "as11-40-5875",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 0.9,
+   "width": 2200
+  }
+ },
+ "titel": {
+  "motiv": "Montage: Besatzung von Apollo 8 vor Mond und Erde",
+  "datum": "1968",
+  "urheber": "NASA",
+  "urheberOriginal": "NASA",
+  "lizenz": "Public domain",
+  "lizenzUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nennung": "",
+  "quelle": "https://images.nasa.gov/details/S68-53187",
+  "datei": "S68-53187, as08-14-2506, AS08-16-2593",
+  "credit": "NASA"
+ }
+}

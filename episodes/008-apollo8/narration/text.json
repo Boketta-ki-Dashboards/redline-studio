@@ -1,0 +1,10 @@
+[
+ {"text": "Zehnmal um den Mond.", "spoken": "Zehnmal um den Mond.", "gap": 0.1},
+ {"text": "Heute vor 58 Jahren kamen diese drei Männer zurück.", "spoken": "Heute vor achtundfünfzig Jahren kamen diese drei Männer zurück.", "gap": 0.18},
+ {"text": "Im Dezember 1968 startet Apollo 8.", "spoken": "Im Dezember neunzehnhundertachtundsechzig startet Apollo acht.", "gap": 0.3, "snap": 0.5},
+ {"text": "Als erste Menschen umkreisen sie den Mond und sehen seine Rückseite mit eigenen Augen.", "spoken": "Als erste Menschen umkreisen sie den Mond und sehen seine Rückseite mit eigenen Augen.", "gap": 0.2},
+ {"text": "An Heiligabend macht William Anders dieses Foto: Die Erde geht über dem Mond auf.", "spoken": "An Heiligabend macht William Anders dieses Foto: Die Erde geht über dem Mond auf.", "gap": 0.28, "snap": 0.5},
+ {"text": "Drei Tage später landet die Kapsel im Pazifik.", "spoken": "Drei Tage später landet die Kapsel im Pazifik.", "gap": 0.3, "snap": 0.5},
+ {"text": "Betreten haben sie den Mond nie.", "spoken": "Betreten haben sie den Mond nie.", "gap": 0.2},
+ {"text": "Das gelingt erst Apollo 11, fast sieben Monate später.", "spoken": "Das gelingt erst Apollo elf, fast sieben Monate später.", "gap": 0.16}
+]

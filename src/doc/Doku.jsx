@@ -6,10 +6,11 @@ import {Finish,Glitch,Stil,Takt} from './look.jsx';
 import {Linien} from './RedLine.jsx';
 import * as T from './scenes.jsx';
 import * as G from './grafik.jsx';
+import * as R from './raum.jsx';
 import {BrandOutro} from './BrandOutro.jsx';
 // Schildchen im Bild: [Text, x, y, Marke fuer das Ende]
 const Hinweis=({s})=>{const f=useCurrentFrame(),[t,x,y,bis]=s.hinweis;return bis&&f>=s.cues[bis]?null:<G.Zeichen t={t} style={{left:x,top:y}}/>;};
-const types={photo:T.Photo,doc:T.Doc,dates:T.Dates,card:T.Card,list:T.List,map:T.MapScene,quote:T.Quote,cloth:T.ClothClose,portrait:T.Portrait,flag:T.Flag,split:T.Split,montage:T.Montage,end:T.End,route:G.Route,fall:G.Fall,bruch:G.Bruch,lauf:G.Lauf,tage:G.Tage,wochen:G.Wochen,punkte:G.Punkte,drei:G.Drei,datum:G.Datum,tv:G.Tv,dach:G.Dach,gericht:G.Gericht,bilanz:G.Bilanz,gegen:G.Gegen,front:G.Front,strahl:G.Strahl,buehne:G.Buehne,teile:G.Teile,region:G.Region,tafel:G.Tafel,kette:G.Kette,anteil:G.Anteil};
+const types={photo:T.Photo,doc:T.Doc,dates:T.Dates,card:T.Card,list:T.List,map:T.MapScene,quote:T.Quote,cloth:T.ClothClose,portrait:T.Portrait,flag:T.Flag,split:T.Split,montage:T.Montage,end:T.End,route:G.Route,fall:G.Fall,bruch:G.Bruch,lauf:G.Lauf,tage:G.Tage,wochen:G.Wochen,punkte:G.Punkte,drei:G.Drei,datum:G.Datum,tv:G.Tv,dach:G.Dach,gericht:G.Gericht,bilanz:G.Bilanz,gegen:G.Gegen,front:G.Front,strahl:G.Strahl,buehne:G.Buehne,teile:G.Teile,region:G.Region,tafel:G.Tafel,kette:G.Kette,anteil:G.Anteil,orbit:R.Orbit,flug:R.Flug};
 const scenes=resolve(ep);
 for(const s of scenes) if(s.shots) s.shots.forEach((q,i)=>{q.f=i?Math.round(cue(q[1],ep)*ep.beatmap.fps)-s.from:0;});
 // Informationsteil und Outro sind getrennt gemessen. Ohne outroBeats (Folge 1) endet der Film mit der letzten Szene.

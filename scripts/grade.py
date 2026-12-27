@@ -30,7 +30,9 @@ def one(a):
         g = tone(im, q); 
         if q.get('dimBg') and mk is not None: g = g * (q['dimBg'] + (1 - q['dimBg']) * np.asarray(mk.resize(im.size), np.float32) / 255)   # Himmel abdunkeln
         rng = np.random.default_rng(7); g = np.clip(g + rng.normal(0, q.get('grain', .018), g.shape), 0, 1)
-        rgb = lut(q.get('pal', 'dunkel'))[(g * 1023).astype(int)].astype(np.uint8)
+        rgb = lut('dunkel' if q.get('pal') == 'natur' else q.get('pal', 'dunkel'))[(g * 1023).astype(int)].astype(np.uint8)
+        if q.get('pal') == 'natur':   # Originalfarben, nur Kontrast und Korn (z. B. Earthrise in Folge 8)
+            c = np.asarray(im, np.float32) / 255; c = np.clip((c - .5) * q.get('contrast', 1.06) + .5 + q.get('lift', 0), 0, 1); m0 = c.mean(2, keepdims=True); c = np.clip(m0 + (c - m0) * q.get('farbe', 1.12) + rng.normal(0, q.get('grain', .018), c.shape[:2])[..., None], 0, 1); rgb = (c * 255).astype(np.uint8)
         if q.get('spot'):   # einzelne rote Flaeche (Flagge) leuchten lassen
             x0, y0, x1, y1 = [int(v * n) for v, n in zip(q['spot'], [im.width, im.height] * 2)]; c = np.asarray(im, np.float32)[y0:y1, x0:x1]; k0 = np.clip((c[..., 0] / (c[..., 1:].max(2) + 1) - 1.35) / .5, 0, 1)[..., None]; k0 = k0 * np.clip(c[..., :1] / 150, .55, 1.1)
             rgb[y0:y1, x0:x1] = np.clip(rgb[y0:y1, x0:x1] * (1 - np.minimum(k0, 1)) + np.array([255, 46, 34]) * k0, 0, 255).astype(np.uint8)

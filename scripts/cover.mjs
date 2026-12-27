@@ -15,7 +15,7 @@ mkdirSync(`public/${name}/media`,{recursive:true});mkdirSync(pruef,{recursive:tr
 const {w,h}=jpegSize(`${dir}/media/${c.bild}.jpg`);
 for(const x of c.extra||[]) if(!M[x.bild]?.urheber||!M[x.bild].lizenz) throw Error(x.bild+' hat keinen vollstaendigen Nachweis');
 const zusatz=(c.extra||[]).filter(x=>M[x.bild].lizenz!=='Public domain').map(x=>`${x.name||x.bild}: ${M[x.bild].urheber}, ${M[x.bild].lizenz}, bearbeitet`);
-const inputProps={nr,...(c.extra?{extra:c.extra.map(x=>({...x,bild:`${name}/media/${x.bild}.cut.webp`}))}:{}),...(c.akzent!==undefined&&st.akzent?{akzent:{zeile:c.akzent,farbe:st.akzent}}:{}),titel:c.titel,figur:{...c.figur,hw:h/w},bild:`${name}/media/${c.bild}${cut?'.cut.webp':'.jpg'}`,nachweis:m.lizenz==='Public domain'?['Bild gemeinfrei',...zusatz].join('. '):`${c.zusatz?c.zusatz+' ':''}Foto: ${m.urheber}, ${m.lizenz}, bearbeitet`};
+const inputProps={nr,...(c.extra?{extra:c.extra.map(x=>({...x,bild:`${name}/media/${x.bild}.cut.webp`}))}:{}),...(c.akzent!==undefined&&st.akzent?{akzent:{zeile:c.akzent,farbe:st.akzent}}:{}),titel:c.titel,figur:{...c.figur,hw:h/w},bild:`${name}/media/${c.bild}${cut?'.cut.webp':'.jpg'}`,nachweis:c.nachweis?c.nachweis:m.lizenz==='Public domain'?['Bild gemeinfrei',...zusatz].join('. '):`${c.zusatz?c.zusatz+' ':''}Foto: ${m.urheber}, ${m.lizenz}, bearbeitet`};
 const browserExecutable=process.env.REMOTION_BROWSER||null,entryPoint=resolve('src/index.jsx');
 const still=async(id,props,output)=>{const serveUrl=await bundle({entryPoint}),composition=await selectComposition({serveUrl,id,inputProps:props,browserExecutable});await renderStill({serveUrl,composition,inputProps:props,output,browserExecutable});};
 await still('Cover',inputProps,ziel);

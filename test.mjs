@@ -26,7 +26,7 @@ for(const d of readdirSync('episodes')){
  S.slice(1).forEach((s,i)=>assert.ok(!(s.type==='card'&&S[i].type==='card'&&!!s.dark===!!S[i].dark),'Zwei gleiche Schriftkarten hintereinander: '+s.id));
  for(const s of S) for(const c of s.cuts) if(c.img) assert.ok(ep.media[c.img],s.id+': '+c.img+' ohne Nachweis');
  // Tempo: hoechstens 1,5 s ohne Schnitt, neues Wort oder Hintergrundwechsel (Karten wechseln alle zwei Beats selbst)
- for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz','gegen','front','strahl','teile','region','tafel','kette','anteil'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
+ for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz','gegen','front','strahl','teile','region','tafel','kette','anteil','orbit','flug'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
   e.slice(1).forEach((x,i)=>assert.ok(x-e[i]<=1.5*b.fps,s.id+': '+((x-e[i])/b.fps).toFixed(2)+' s ohne Wechsel'));}
  // Format: Laenge passt zum gewaehlten Format, das Outro ist nie mitgezaehlt. Ab Folge 4 steht ab Bild 1 ein Motiv, und in den ersten zwei Sekunden passiert etwas
  const st=stil(dir);assert.ok(b.duration>=st.vorgabe.von&&b.duration<=st.vorgabe.bis,`${d}: ${b.duration} s passt nicht zu ${st.vorgabe.name}`);
@@ -39,6 +39,9 @@ for(const d of readdirSync('episodes')){
   assert.ok((hooks.match(/^\|.*\| \d+ \|$/gm)||[]).length>=3&&hooks.includes('(gewählt)'),'Drei bewertete Hook-Varianten fehlen: '+d);
   assert.ok(z.length>=6&&z[0][0]===0&&z.at(-1)[1]>=b.duration-1,'Dramaturgie deckt den Film nicht ab: '+d);z.forEach(([a,c],i)=>{assert.ok(c-a<=7.5,`Abschnitt ${a} bis ${c} s ohne Fortschritt: `+d);if(i) assert.ok(Math.abs(a-z[i-1][1])<.05,'Luecke in der Dramaturgie: '+d);});
  }
+ // Hook 3.0 ab Folge 8: erster Satz ist die staerkste Information und nach 2,8 s gesagt, der Jahrestag folgt danach und beginnt vor Sekunde 5
+ if(nummer(d)>=8){const W=JSON.parse(readFileSync(dir+'/words.json')).sentences,j=W.findIndex(s=>/^Heute vor/.test(s.text));
+  assert.ok(j!==0,'Hook 3.0: nicht mit dem Jahrestag beginnen: '+d);assert.ok(W[0].e<=2.8,'Hook 3.0: erster Satz zu lang: '+d);if(j>0) assert.ok(W[j].t<=5,'Hook 3.0: Jahrestag kommt zu spaet: '+d);}
  for(const m of Object.values(ep.media)) assert.ok(m.urheber&&m.lizenz&&m.datum,'Nachweis unvollstaendig');
  const last=ep.words.at(-1);
  if(b.outroBeats){ // Informationsteil und Outro getrennt: Sprache endet im Informationsteil, das Outro dauert 1,5 bis 2,5 s und kommt obendrauf
