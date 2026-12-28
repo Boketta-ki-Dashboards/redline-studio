@@ -13,12 +13,14 @@ export function take(s,f){let c=s,a=0,n=s.frames;s.cuts.forEach((q,i)=>{if(f>=q.
 export const Texte=({s,f,hinten})=>(s.texts||[]).filter(t=>!!t.hinten===!!hinten).map((t,i)=>{const a=t.von?s.cues[t.von]:0,b=t.bis?s.cues[t.bis]:1e9;return f>=a&&f<b?<Big key={i} {...t} ab={a}/>:null;});
 // Regen als Grafik ueber einem Foto
 export const Regen=({f,n=150})=><svg width="1920" height="1080" style={fill}>{Array.from({length:n},(_,i)=>{const v=34+random('rv'+i)*26,L=60+random('rl'+i)*90,y=(random('ry'+i)*1300+f*v)%1300-150,x=random('rx'+i)*2100-60-y*.12;return <line key={i} x1={x} y1={y} x2={x-L*.12} y2={y+L} stroke={C.weiss} strokeWidth={1.5+random('rw'+i)*2} opacity={.14+random('ro'+i)*.3}/>;})}</svg>;
+// gitter (ab Folge 12): gezeichnete Gefaengnisstaebe an den x-Positionen, immer als Montage beschriftet. weg laesst sie nach unten fallen.
+export const Gitter=({x,weg,f})=>{const y=weg?Math.pow(Math.min(1,f/14),2)*1180:0,a=Math.min(...x)-70,b=Math.max(...x)+70;return <svg width="1920" height="1080" style={{...fill,transform:`translateY(${y}px)`}}>{[150,905].map(h=><rect key={h} x={a} y={h} width={b-a} height="30" fill="#0a0304" stroke="#7a1a17" strokeWidth="3"/>)}{x.map(q=><g key={q}><rect x={q-20} y="-20" width="40" height="1120" rx="18" fill="#0a0304"/><rect x={q-11} y="-20" width="7" height="1120" fill="#7a1a17" opacity=".75"/></g>)}</svg>;};
 export function Photo({s,ep}){
  const f=useCurrentFrame(),{e}=usePuls(),c=take(s,f),m=ep.media[c.img],z=1+PULS.foto*e;
  if(s.solo){const p=c.place,k=(1+(p.grow||.07)*c.p)*z;return <div style={fill}><Bg kind={s.redbg||'linien'} dark={!s.redbg}/><Texte s={s} f={f} hinten/><Img src={src(ep,c.img,true)} style={{position:'absolute',left:p.x,top:p.y,width:p.w,maxWidth:'none',transform:`scale(${k})`,transformOrigin:'45% 40%',filter:c.schwarz?'brightness(0)':'drop-shadow(0 0 34px #0a0304)'}}/><Shade/><Texte s={s} f={f}/>{s.tag&&<Tag t={s.tag}/>}<Credit m={m}/></div>;}
  const q=mixCam(c.cam[0],c.cam[1],c.p),st=place(m.w,m.h,[q[0],q[1],q[2]*z]),cut=(s.texts||[]).some(t=>t.hinten);
  return <div style={{...fill,background:C.schwarz}}><Img src={src(ep,c.img)} style={{...st,...(c.unscharf||c.licht?{filter:`${c.unscharf?`blur(${c.unscharf}px) `:''}brightness(${c.licht||1})`}:{})}}/>{c.regen&&<Regen f={f}/>}<Texte s={s} f={f} hinten/>{cut&&<Img src={src(ep,c.img,true)} style={st}/>}
- <Shade k={s.shade}/><Texte s={s} f={f}/>{s.tag&&<Tag t={s.tag}/>}<Credit m={m}/></div>;
+ {c.gitter&&<Gitter x={c.gitter} weg={c.gitterWeg} f={f}/>}<Shade k={s.shade}/><Texte s={s} f={f}/>{s.tag&&<Tag t={s.tag}/>}<Credit m={m}/></div>;
 }
 export function Doc({s,ep}){
  const f=useCurrentFrame(),{e}=usePuls(),m=ep.media[s.img],q=mixCam(s.cam[0],s.cam[1],f/s.frames),st=place(m.w,m.h,[q[0],q[1],q[2]*(1+PULS.foto*e)]);

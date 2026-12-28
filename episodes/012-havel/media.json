@@ -1,0 +1,174 @@
+{
+ "portrait": {
+  "motiv": "Václav Havel, Prager Burg",
+  "datum": "Juli 1990",
+  "urheber": "Fortepan / Zoltán Szalay",
+  "urheberOriginal": "Fortepan/Szalay Zoltán",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg",
+  "datei": "Václav Havel in 1990 portrait.jpg",
+  "credit": "FOTO:Fortepan — ID 138489: Adományozó/Donor: Szalay Zoltán.",
+  "file": "h90",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.15,
+   "width": 1280,
+   "mask": "h90.png",
+   "local": 0.3,
+   "maskClip": [
+    0.4,
+    0.9
+   ]
+  }
+ },
+ "burg": {
+  "motiv": "Václav Havel, Prager Burg",
+  "datum": "Juli 1990",
+  "urheber": "Fortepan / Zoltán Szalay",
+  "urheberOriginal": "Fortepan/Szalay Zoltán",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg",
+  "datei": "Václav Havel in 1990 portrait.jpg",
+  "credit": "FOTO:Fortepan — ID 138489: Adományozó/Donor: Szalay Zoltán.",
+  "file": "h90",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.15,
+   "width": 1280,
+   "local": 0.3
+  }
+ },
+ "blumen": {
+  "motiv": "Gedenken in Prag während der Samtenen Revolution",
+  "datum": "November 1989",
+  "urheber": "MD",
+  "urheberOriginal": "MD",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Havla_1989.jpg",
+  "datei": "Havla 1989.jpg",
+  "credit": "Own work",
+  "file": "h89",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.1,
+   "width": 1280
+  }
+ },
+ "dissident": {
+  "motiv": "Václav Havel",
+  "datum": "1989",
+  "urheber": "Jaroslav Krejčí",
+  "urheberOriginal": "Jaroslav Krejčí",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vaclav_Havel_1989.jpg",
+  "datei": "Vaclav Havel 1989.jpg",
+  "credit": "Jaroslav Krejčí heirs",
+  "file": "h89b",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 960,
+   "local": 0.3
+  }
+ },
+ "menge": {
+  "motiv": "Kundgebung in Prag",
+  "datum": "November 1989",
+  "urheber": "Robbie Ian Morrison",
+  "urheberOriginal": "RobbieIanMorrison",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_protester_crowd_fingers_in_air_general_shot.jpg",
+  "datei": "1989 November Prague Velvet Revolution protester crowd fingers in air general shot.jpg",
+  "credit": "Own work",
+  "file": "fing",
+  "grade": {
+   "pal": "rot",
+   "contrast": 1.2,
+   "gamma": 0.95,
+   "width": 1920
+  }
+ },
+ "fahnen": {
+  "motiv": "Demonstranten mit Fahnen in Prag",
+  "datum": "November 1989",
+  "urheber": "Robbie Ian Morrison",
+  "urheberOriginal": "RobbieIanMorrison",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_two_individuals_waving_flags.jpg",
+  "datei": "1989 November Prague Velvet Revolution two individuals waving flags.jpg",
+  "credit": "Own work",
+  "file": "flags",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.3,
+   "gamma": 0.85,
+   "width": 1280
+  }
+ },
+ "masse": {
+  "motiv": "Kundgebung in Prag",
+  "datum": "November 1989",
+  "urheber": "Robbie Ian Morrison",
+  "urheberOriginal": "RobbieIanMorrison",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_protest_crowd.jpg",
+  "datei": "1989 November Prague Velvet Revolution protest crowd.jpg",
+  "credit": "Own work",
+  "file": "crowd",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.2,
+   "width": 1920
+  }
+ },
+ "flugblatt": {
+  "motiv": "Flugblatt des Bürgerforums zum Generalstreik",
+  "datum": "22.11.1989",
+  "urheber": "Alpatron",
+  "urheberOriginal": "Alpatron",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Samet-vyzva-obcanske-forum.jpg",
+  "datei": "Samet-vyzva-obcanske-forum.jpg",
+  "credit": "Own work",
+  "file": "of",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1280
+  }
+ },
+ "titel": {
+  "motiv": "Montage: Václav Havel vor Kundgebung in Prag",
+  "datum": "1989/1990",
+  "urheber": "Fortepan / Zoltán Szalay, Robbie Ian Morrison",
+  "urheberOriginal": "",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg",
+  "datei": "Václav Havel in 1990 portrait.jpg",
+  "credit": "Montage"
+ }
+}

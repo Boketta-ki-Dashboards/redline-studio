@@ -1,0 +1,10 @@
+[
+ {"text": "Im Januar saß er im Gefängnis.", "spoken": "Im Januar saß er im Gefängnis.", "gap": 0.1},
+ {"text": "Im Dezember war er Präsident.", "spoken": "Im Dezember war er Präsident.", "gap": 0.12},
+ {"text": "Heute vor 37 Jahren wurde Václav Havel in Prag gewählt.", "spoken": "Heute vor siebenunddreißig Jahren wurde Václav Havel in Prag gewählt.", "gap": 0.22},
+ {"text": "Er war Schriftsteller und Regimekritiker, und das kommunistische Regime hatte ihn eingesperrt.", "spoken": "Er war Schriftsteller und Regimekritiker, und das kommunistische Regime hatte ihn eingesperrt.", "gap": 0.36, "snap": 0.5},
+ {"text": "Doch dann gingen Hunderttausende auf die Straße.", "spoken": "Doch dann gingen Hunderttausende auf die Straße.", "gap": 0.3, "snap": 0.5},
+ {"text": "Die Samtene Revolution beendete die Alleinherrschaft der Kommunisten.", "spoken": "Die Samtene Revolution beendete die Alleinherrschaft der Kommunisten.", "gap": 0.22},
+ {"text": "Und ausgerechnet der Mann, den der Staat zum Schweigen bringen wollte, stand nun an seiner Spitze.", "spoken": "Und ausgerechnet der Mann, den der Staat zum Schweigen bringen wollte, stand nun an seiner Spitze.", "gap": 0.32, "snap": 0.5},
+ {"text": "Einstimmig gewählt.", "spoken": "Einstimmig gewählt.", "gap": 0.26}
+]

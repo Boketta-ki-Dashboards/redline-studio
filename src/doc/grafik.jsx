@@ -1,7 +1,7 @@
 import React,{useContext} from 'react';
 import {Img,random,staticFile,useCurrentFrame} from 'remotion';
 import {Bg,Big,C,Credit,HEAD,PULS,Sub,Takt,ease,fill,lin,mixCam,place,usePuls,useStil} from './look.jsx';
-import {Regen,Shade,Texte,note,src,take} from './scenes.jsx';
+import {Gitter,Regen,Shade,Texte,note,src,take} from './scenes.jsx';
 import {RedLine,drehlinie} from './RedLine.jsx';
 // Sachliche Grafikszenen. Alles hier ist gezeichnet und im Bild als Grafik gekennzeichnet, nichts davon gibt sich als Archivbild aus.
 const NB='#1d0609',LAND='#c81613';
@@ -153,7 +153,7 @@ export function Buehne({s,ep}){
  return <div style={{...fill,background:C.schwarz}}>{b?<Img src={src(ep,c.img)} style={{...place(b.w,b.h,[q[0],q[1],q[2]*z]),filter:`blur(${c.unscharf||0}px) brightness(${c.licht||.7})`}}/>:<Bg kind={s.redbg||'linien'} dark={!s.redbg}/>}
  {c.glut&&<div style={{...fill,background:`radial-gradient(ellipse 46% 62% at ${c.glut}% 46%,#ff2a20cc,#b0140f66 48%,transparent 74%)`,mixBlendMode:'screen'}}/>}<Texte s={s} f={f} hinten/>
  {c.figuren.map((g,i)=>{const a=g.von?s.cues[g.von]:0;if(f<a) return null;const p=(f-a)/Math.max(1,s.frames-a),rein=Math.exp(-(f-a)/3.4);return <Img key={i} src={src(ep,g.img,true)} style={{position:'absolute',left:g.x+(g.dx||0)*p+(g.von?(g.seite||0)*rein*160:0),top:g.y,width:g.w,maxWidth:'none',transform:`scale(${(1+(g.grow??.07)*p)*(1+PULS.foto*1.3*e)})`,transformOrigin:'50% 40%',filter:`drop-shadow(0 0 30px #0a0304) brightness(${g.licht||1})`}}/>;})}
- <Shade k={s.shade}/><Texte s={s} f={f}/>{s.zeichen&&<Zeichen t={s.zeichen} style={{right:70,bottom:32}}/>}<Credit m={ep.media[(c.nachweis||c.figuren[0]?.img)??c.img]}/></div>;
+ {c.gitter&&<Gitter x={c.gitter} weg={c.gitterWeg} f={f}/>}<Shade k={s.shade}/><Texte s={s} f={f}/>{s.zeichen&&<Zeichen t={s.zeichen} style={{right:70,bottom:32}}/>}<Credit m={ep.media[(c.nachweis||c.figuren[0]?.img)??c.img]}/></div>;
 }
 // teile: Bundesstaat aus scripts/map-teile.py. sicht [[x,y,zoom],[x,y,zoom]] in Kartenmass. teile {Name: cue} baut auf, ohne Angabe sind alle da. strecke [Ort,Ort] mit cues los und da. weg [Namen] loest sich ab cue bruch.
 export function Teile({s,ep}){
