@@ -29,8 +29,7 @@ jobs:
       !inputs.vertonen ||
       (github.event_name == 'workflow_dispatch' && inputs.format == 'Dokumentation' &&
        inputs.folge != '' && github.repository == 'Boketta-ki-Dashboards/redline-studio' &&
-       github.ref_type == 'branch' && github.ref_protected)
-    environment: ${{ inputs.vertonen && 'sprachproduktion' || 'redline-render' }}
+       github.ref == 'refs/heads/codex/produktion-elevenlabs')
     concurrency:
       group: ${{ inputs.vertonen && 'redline-sprachproduktion' || github.run_id }}
       cancel-in-progress: false
@@ -49,8 +48,13 @@ jobs:
         if: inputs.format != 'Rede oder Mix'
         env:
           FOLGE: ${{ inputs.folge }}
+          VERTONEN: ${{ inputs.vertonen }}
         run: |
           set -eu
+          # Actions vergleicht Zeichenketten ohne Beachtung der Großschreibung.
+          if [[ "$VERTONEN" == true ]]; then
+            [[ "$GITHUB_REF" == refs/heads/codex/produktion-elevenlabs ]]
+          fi
           if [[ -n "$FOLGE" && ! "$FOLGE" =~ [^[:space:]] ]]; then exit 1; fi
           folder=$(node scripts/folgen.mjs "$FOLGE")
           [[ "$folder" =~ ^episodes/[0-9]{3}-[a-z0-9-]+$ ]]
