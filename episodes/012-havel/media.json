@@ -1,0 +1,176 @@
+{
+ "havel": {
+  "motiv": "Václav Havel, Prag",
+  "datum": "12.07.1990",
+  "urheber": "Fortepan/Szalay Zoltán",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg",
+  "file": "h9017",
+  "grade": {
+   "pal": "papier",
+   "width": 1593,
+   "local": 0.21,
+   "contrast": 1.09,
+   "mask": "havel.png",
+   "gamma": 0.9
+  }
+ },
+ "plakat": {
+  "motiv": "Aushänge in Prag",
+  "datum": "1989",
+  "urheber": "Pavel L.",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Praha_1989.jpg",
+  "file": "h896",
+  "grade": {
+   "pal": "papier",
+   "width": 2048,
+   "local": 0.38,
+   "contrast": 1.08,
+   "gamma": 0.91
+  }
+ },
+ "zug": {
+  "motiv": "Prag, auf dem Weg zur Letná",
+  "datum": "25.11.1989",
+  "urheber": "ŠJů",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Praha_1989-11-25%2C_Hrad%C4%8Dansk%C3%A1%2C_dav_se_val%C3%AD_na_Letnou.jpg",
+  "file": "rev17",
+  "grade": {
+   "pal": "papier",
+   "width": 2048,
+   "local": 0.21,
+   "contrast": 1.08,
+   "gamma": 0.93
+  }
+ },
+ "platzweit": {
+  "motiv": "Wenzelsplatz, Prag",
+  "datum": "Nov. 1989",
+  "urheber": "ŠJů",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Praha_1989%2C_V%C3%A1clavsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_dav.jpg",
+  "file": "rev15",
+  "grade": {
+   "pal": "glut",
+   "width": 2048,
+   "local": 0.21,
+   "contrast": 1.08,
+   "gamma": 0.78
+  }
+ },
+ "letna": {
+  "motiv": "Kundgebung, Prag-Letná",
+  "datum": "25.11.1989",
+  "urheber": "ŠJů",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Praha_1989-11-25%2C_Letn%C3%A1%2C_dav_%2801%29.jpg",
+  "file": "rev0",
+  "grade": {
+   "pal": "glut",
+   "width": 2048,
+   "local": 0.21,
+   "contrast": 1
+  }
+ },
+ "schluessel": {
+  "motiv": "Demonstration in Prag",
+  "datum": "Nov. 1989",
+  "urheber": "RobbieIanMorrison",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_protest_crowd_fingers_in_air_tight_shot.jpg",
+  "file": "revc1",
+  "grade": {
+   "pal": "papier",
+   "width": 2048,
+   "local": 0.21,
+   "contrast": 1.08,
+   "gamma": 0.95
+  }
+ },
+ "fahne": {
+  "motiv": "Demonstration in Prag",
+  "datum": "Nov. 1989",
+  "urheber": "RobbieIanMorrison",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_two_individuals_waving_flags.jpg",
+  "file": "revc9",
+  "grade": {
+   "pal": "glut",
+   "width": 1520,
+   "local": 0.21,
+   "contrast": 1.08
+  }
+ },
+ "dubcek": {
+  "motiv": "Havel und Dubček, Prag",
+  "datum": "24.11.1989",
+  "urheber": "Jaroslav Kučera",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Havel_a_Dub%C4%8Dek%2C_Laterna_Magica_24.listopad_1989.jpg",
+  "file": "h891",
+  "grade": {
+   "pal": "papier",
+   "width": 1100,
+   "local": 0.13,
+   "contrast": 1.01
+  }
+ },
+ "saal": {
+  "motiv": "Vladislav-Saal, Prager Burg",
+  "datum": "09.08.2016",
+  "urheber": "DXR",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vladislav_Hall%2C_Prague_Castle_20160809_1.jpg",
+  "file": "prague2",
+  "grade": {
+   "pal": "dunkel",
+   "width": 2048,
+   "local": 0.21,
+   "contrast": 1.08
+  }
+ },
+ "gitter": {
+  "motiv": "Gittermontage · Havel, Prag",
+  "datum": "12.07.1990",
+  "urheber": "Fortepan/Szalay Zoltán",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg"
+ },
+ "amt": {
+  "motiv": "Porträtmontage · Havel, Prag",
+  "datum": "1990 und 1989",
+  "urheber": "Fortepan/Szalay Zoltán und ŠJů",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg",
+  "quelle2": "https://commons.wikimedia.org/wiki/File:Praha_1989-11-25%2C_Letn%C3%A1%2C_dav_%2801%29.jpg"
+ },
+ "titel": {
+  "motiv": "Titelmontage · Havel, Prag",
+  "datum": "1990 und 1989",
+  "urheber": "Fortepan/Szalay Zoltán und ŠJů",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg",
+  "quelle2": "https://commons.wikimedia.org/wiki/File:Praha_1989-11-25%2C_Letn%C3%A1%2C_dav_%2801%29.jpg"
+ },
+ "protokoll": {
+  "motiv": "Wahlprotokoll, Bundesversammlung der ČSSR",
+  "datum": "29.12.1989",
+  "urheber": "Federální shromáždění ČSSR",
+  "lizenz": "Public domain",
+  "quelle": "https://www.psp.cz/eknih/1986fs/slsn/stenprot/021schuz/s021001.htm"
+ }
+}
