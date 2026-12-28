@@ -1,0 +1,174 @@
+{
+ "stalin": {
+  "motiv": "Josef Stalin in Teheran",
+  "datum": "28.11.1943",
+  "urheber": "U.S. Signal Corps",
+  "urheberOriginal": "U.S. Signal Corps photo.",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:CroppedStalin1943.jpg",
+  "datei": "CroppedStalin1943.jpg",
+  "credit": "http://hdl.loc.gov/loc.pnp/cph.3a33351",
+  "file": "stalin",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.15,
+   "width": 1600,
+   "mask": "stalin.png",
+   "local": 0.3,
+   "maskClip": [
+    0.45,
+    0.9
+   ]
+  }
+ },
+ "general": {
+  "motiv": "General Oka Gorodowikow, Kalmücke in der Roten Armee",
+  "datum": "vor 1937",
+  "urheber": "unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Oka_Gorodovikov.jpg",
+  "datei": "Oka Gorodovikov.jpg",
+  "credit": "published in Krasnogvardeyskaya Pravda 12 June 1940; current image source [1]",
+  "file": "general",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.0,
+   "width": 1400,
+   "mask": "general.png",
+   "local": 0.2
+  }
+ },
+ "frauen": {
+  "motiv": "Einheimische Frauen mit Kindern, Südrussland",
+  "datum": "Sommer 1942",
+  "urheber": "Bundesarchiv, Bild 101I-218-0513-09A / o. Ang.",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC BY-SA 3.0 DE",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.de",
+  "nennung": "Bundesarchiv, Bild 101I-218-0513-09A / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-218-0513-09A,_Russland-S%C3%BCd,_einheimische_Frauen_mit_Kindern.jpg",
+  "datei": "Bundesarchiv Bild 101I-218-0513-09A, Russland-Süd, einheimische Frauen mit Kindern.jpg",
+  "credit": "This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project. The German Federal Archive guarantees an authentic representation ",
+  "file": "frauen",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.2,
+   "width": 1900
+  }
+ },
+ "kind": {
+  "motiv": "Einheimische mit Kind, Südrussland",
+  "datum": "Sommer 1942",
+  "urheber": "Bundesarchiv, Bild 101I-218-0513-08A / o. Ang.",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC BY-SA 3.0 DE",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.de",
+  "nennung": "Bundesarchiv, Bild 101I-218-0513-08A / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-218-0513-08A,_Russland-S%C3%BCd,_Einheimische_mit_Kind.jpg",
+  "datei": "Bundesarchiv Bild 101I-218-0513-08A, Russland-Süd, Einheimische mit Kind.jpg",
+  "credit": "This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project. The German Federal Archive guarantees an authentic representation ",
+  "file": "kind",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.25,
+   "width": 1800
+  }
+ },
+ "reiter": {
+  "motiv": "Freiwillige zu Pferd auf deutscher Seite, Südrussland",
+  "datum": "Sommer 1942",
+  "urheber": "Bundesarchiv, Bild 101I-218-0506-09A / o. Ang.",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC BY-SA 3.0 DE",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.de",
+  "nennung": "Bundesarchiv, Bild 101I-218-0506-09A / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-218-0506-09A,_Russland-S%C3%BCd,_Freiwillige_zu_Pferd.jpg",
+  "datei": "Bundesarchiv Bild 101I-218-0506-09A, Russland-Süd, Freiwillige zu Pferd.jpg",
+  "credit": "This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project. The German Federal Archive guarantees an authentic representation ",
+  "file": "reiter",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.3,
+   "gamma": 0.8,
+   "width": 1900
+  }
+ },
+ "erlass1": {
+  "motiv": "Erlass zur Auflösung der Kalmückischen ASSR",
+  "datum": "27.12.1943",
+  "urheber": "Oberster Sowjet der UdSSR",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Decree_Deportation_Kalmyks_(1943-12-27)_01.jpg",
+  "datei": "Decree Deportation Kalmyks (1943-12-27) 01.jpg",
+  "credit": "dzen.ru",
+  "file": "erlass1",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.1,
+   "width": 1900
+  }
+ },
+ "erlass2": {
+  "motiv": "Erlass zur Auflösung der Kalmückischen ASSR, Seite 2",
+  "datum": "27.12.1943",
+  "urheber": "Oberster Sowjet der UdSSR",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Decree_Deportation_Kalmyks_(1943-12-27)_02.jpg",
+  "datei": "Decree Deportation Kalmyks (1943-12-27) 02.jpg",
+  "credit": "dzen.ru",
+  "file": "erlass2",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.25,
+   "gamma": 1.1,
+   "width": 1900
+  }
+ },
+ "denkmal": {
+  "motiv": "Mahnmal Exodus und Rückkehr, Elista",
+  "datum": "2010",
+  "urheber": "Rartat",
+  "urheberOriginal": "Rartat",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Isxodiwozwr1.jpg",
+  "datei": "Isxodiwozwr1.jpg",
+  "credit": "Own work",
+  "file": "denkmal",
+  "grade": {
+   "pal": "dunkel",
+   "contrast": 1.3,
+   "gamma": 0.85,
+   "width": 2200
+  }
+ },
+ "titel": {
+  "motiv": "Montage: Stalin vor gezeichnetem Güterzug",
+  "datum": "1943",
+  "urheber": "U.S. Signal Corps und Redline Studio",
+  "urheberOriginal": "U.S. Signal Corps",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:CroppedStalin1943.jpg",
+  "datei": "CroppedStalin1943.jpg",
+  "credit": "Montage"
+ }
+}

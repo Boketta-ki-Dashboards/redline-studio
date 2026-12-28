@@ -26,7 +26,7 @@ for(const d of readdirSync('episodes')){
  S.slice(1).forEach((s,i)=>assert.ok(!(s.type==='card'&&S[i].type==='card'&&!!s.dark===!!S[i].dark),'Zwei gleiche Schriftkarten hintereinander: '+s.id));
  for(const s of S) for(const c of s.cuts) if(c.img) assert.ok(ep.media[c.img],s.id+': '+c.img+' ohne Nachweis');
  // Tempo: hoechstens 1,5 s ohne Schnitt, neues Wort oder Hintergrundwechsel (Karten wechseln alle zwei Beats selbst)
- for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz','gegen','front','strahl','teile','region','tafel','kette','anteil','orbit','flug'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
+ for(const s of S.slice(0,-1)) if(!['card','map','list','flag','route','fall','bruch','lauf','tage','wochen','punkte','drei','datum','tv','dach','gericht','bilanz','gegen','front','strahl','teile','region','tafel','kette','anteil','orbit','flug','zug'].includes(s.type)){const e=[0,...s.cuts.map(c=>c.f),...Object.values(s.cues),...(s.shots||[]).slice(1).map(q=>Math.round(cue(q[1],ep)*b.fps)-s.from),s.frames].sort((x,y)=>x-y);
   e.slice(1).forEach((x,i)=>assert.ok(x-e[i]<=1.5*b.fps,s.id+': '+((x-e[i])/b.fps).toFixed(2)+' s ohne Wechsel'));}
  // Format: Laenge passt zum gewaehlten Format, das Outro ist nie mitgezaehlt. Ab Folge 4 steht ab Bild 1 ein Motiv, und in den ersten zwei Sekunden passiert etwas
  const st=stil(dir);assert.ok(b.duration>=st.vorgabe.von&&b.duration<=st.vorgabe.bis,`${d}: ${b.duration} s passt nicht zu ${st.vorgabe.name}`);
