@@ -3,6 +3,7 @@
 Alle Abrufe am 28. Dezember 2026.
 
 - DIGIFEMA (italienische Untersuchungsstelle für Seeunfälle): [Final investigation report M/V Norman Atlantic](https://hbmci.gov.gr/js/investigation%20report/Final%20as%20Interested%20Authority/2014-NORMAN%20ATLANTIC.pdf)
+- Irish Times, 29. Dezember 2014: [Helicopter crews work through night to rescue ferry passengers](https://www.irishtimes.com/news/world/europe/helicopter-crews-work-through-night-to-rescue-ferry-passengers-1.2049948)
 - Wikipedia zum Abgleich: [Norman Atlantic (italienisch)](https://it.wikipedia.org/wiki/Norman_Atlantic)
 
 | Aussage | Beleg |
@@ -13,6 +14,7 @@ Alle Abrufe am 28. Dezember 2026.
 | Meterhohe Wellen, Flucht übers Meer fast unmöglich | Bericht: Seegang 6, Wind um 45 Knoten, später schlechter; die an Bord Verbliebenen konnten nur aus der Luft gerettet werden |
 | Hubschrauber retteten die meisten | Bericht: 452 Gerettete, davon 88 durch Schiffe, die übrigen durch Hubschrauber und Patrouillenboote, 16 Hubschrauber im Einsatz |
 | Bis zum nächsten Nachmittag | Bericht: der Kapitän verließ das Schiff am 29. Dezember um 14:49 Uhr |
+| Rettungskorb und Winde, Nachtflüge, Windschutz durch andere Schiffe (Film: Winde; Rest nur Beschreibung) | Irish Times: Paare im Rettungskorb, Flüge die Nacht hindurch, Schiffe versuchten einen Windschutz zu bilden |
 | Mehr als 450 überlebten | Bericht: 452 Gerettete |
 | Mindestens elf starben | Bericht: elf geborgene Tote; weitere Menschen gelten als vermisst, die Angaben dazu weichen im Bericht voneinander ab |
 
