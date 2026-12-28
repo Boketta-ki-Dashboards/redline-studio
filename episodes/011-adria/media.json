@@ -1,0 +1,122 @@
+{
+ "schiff": {
+  "motiv": "Die Fähre 2013, damals als Scintu",
+  "datum": "2013",
+  "urheber": "Eustace Bagge",
+  "urheberOriginal": "Eustace Bagge",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Scintu_(16-08-2013)_(5).JPG",
+  "datei": "Scintu (16-08-2013) (5).JPG",
+  "credit": "Opera propria",
+  "file": "schiff",
+  "w": 1800,
+  "h": 479
+ },
+ "heli": {
+  "motiv": "Rettungshubschrauber HH-139 der italienischen Luftwaffe",
+  "datum": "2015",
+  "urheber": "Antonio Stellato",
+  "urheberOriginal": "Antonio Stellato",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Italian_Helicopter_HH139,_Trident_Juncture_15_(cropped).jpg",
+  "datei": "Italian Helicopter HH139, Trident Juncture 15 (cropped).jpg",
+  "credit": "commons file",
+  "file": "heli_it",
+  "w": 1200,
+  "h": 494
+ },
+ "wrack": {
+  "motiv": "Das Wrack der Norman Atlantic in Bari",
+  "datum": "August 2015",
+  "urheber": "Renano",
+  "urheberOriginal": "Renano",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Norman_Atlantic_Port_of_Bari_August_2015.jpg",
+  "datei": "Norman Atlantic Port of Bari August 2015.jpg",
+  "credit": "Own work",
+  "file": "bari",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1920
+  }
+ },
+ "wrack2": {
+  "motiv": "Das ausgebrannte Schiff in Bari",
+  "datum": "Mai 2015",
+  "urheber": "Dodos2013",
+  "urheberOriginal": "Dodos2013",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Norman_Atlantic,_Bari,_6-5-2015_A.JPG",
+  "datei": "Norman Atlantic, Bari, 6-5-2015 A.JPG",
+  "credit": "Own work",
+  "file": "bari2",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1920
+  }
+ },
+ "deck": {
+  "motiv": "Heck und Fahrzeugdecks des Wracks in Bari",
+  "datum": "2016",
+  "urheber": "Robert Schediwy",
+  "urheberOriginal": "Robert Schediwy",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Anek_Bari.jpg",
+  "datei": "Anek Bari.jpg",
+  "credit": "Own work",
+  "file": "deck",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.6,
+   "width": 1280
+  }
+ },
+ "winde": {
+  "motiv": "Symbolbild: Windenrettung mit HH-139, italienische Luftwaffe",
+  "datum": "2023",
+  "urheber": "Airwolfhound",
+  "urheberOriginal": "Airwolfhound from Hertfordshire, UK",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:HH-139_(53372901638).jpg",
+  "datei": "HH-139 (53372901638).jpg",
+  "credit": "HH-139",
+  "file": "winde",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.2,
+   "gamma": 1.05,
+   "width": 1920
+  }
+ },
+ "titel": {
+  "motiv": "Montage: brennende Fähre mit Rettungshubschrauber",
+  "datum": "2013/2015",
+  "urheber": "Eustace Bagge, Antonio Stellato",
+  "urheberOriginal": "",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Scintu_(16-08-2013)_(5).JPG",
+  "datei": "Scintu (16-08-2013) (5).JPG",
+  "credit": "Montage",
+  "w": 1500,
+  "h": 1500
+ }
+}

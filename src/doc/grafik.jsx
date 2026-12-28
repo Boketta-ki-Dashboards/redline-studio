@@ -173,7 +173,7 @@ export function Region({s,ep}){
  return <div style={{...fill,background:'#0b0405'}}><svg width="1920" height="1080" style={fill}>
  {r&&f>=ra&&Array.from({length:r.n||6},(_,i)=>{const R=((f-ra)*(r.tempo||9)-i*(r.abstand||120))*(z/ (r.bezug||z));return R>4&&<g key={i}><circle cx={c[0]} cy={c[1]} r={R} fill="none" stroke="#0a0304" strokeWidth="16" opacity=".5"/><circle cx={c[0]} cy={c[1]} r={R} fill="none" stroke={C.hell} strokeWidth={Math.max(3,11-i*1.2)} opacity={Math.max(.12,1-R/(r.weit||1500))}/></g>;})}
  <g transform={`translate(${X-q[0]*z} ${Y-q[1]*z}) scale(${z})`}><path d={k.land} fill="#6d0d10" stroke="#e98b78" strokeWidth={2/z}/></g>
- {s.strecke&&f>=(s.cues.los??0)&&(()=>{const [a,b]=s.strecke.map(o=>T(k.orte[o]));return <RedLine d={`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`} p={ease(lin(f,s.cues.los??0,s.cues.da,0,1))} w={14}/>;})()}
+ {s.strecke&&f>=(s.cues.los??0)&&(()=>{const P=s.strecke.map(o=>T(k.orte[o]));return <RedLine d={'M'+P.map(a=>a[0]+' '+a[1]).join('L')} p={ease(lin(f,s.cues.los??0,s.cues.da,0,1))} w={14}/>;})()}
  {(s.orte||[]).map(([n,von,li])=>{if(von&&f<s.cues[von]) return null;const o=T(k.orte[n]),l=li==='links';return <g key={n}><circle cx={o[0]} cy={o[1]} r={15*(1+.14*e)} fill={C.weiss} stroke={C.schwarz} strokeWidth="6"/><text x={o[0]+(l?-30:30)} y={o[1]+22} textAnchor={l?'end':'start'} fontFamily={HEAD} fontWeight="900" fontSize={s.schrift||76} fill={C.weiss} stroke="#0a0304" strokeWidth="11" paintOrder="stroke">{n.toUpperCase()}</text></g>;})}</svg>
  {s.schatten&&<div style={{...fill,background:s.schatten==='unten'?'linear-gradient(0deg,#0a0304ee,#0a030488 26%,transparent 46%)':'linear-gradient(90deg,#0a0304e0,#0a030466 36%,transparent 54%)'}}/>}<Texte s={s} f={f}/><div style={note}>{s.note}</div></div>;
 }

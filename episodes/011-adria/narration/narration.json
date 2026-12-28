@@ -1,0 +1,68 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Unter ihnen brannte das Schiff.",
+   "spoken": "Unter ihnen brannte das Schiff.",
+   "a": 0.0,
+   "b": 1.965,
+   "gap": 0.1
+  },
+  {
+   "text": "Über ihnen tobte ein Sturm.",
+   "spoken": "Über ihnen tobte ein Sturm.",
+   "a": 2.415,
+   "b": 4.37,
+   "gap": 0.14
+  },
+  {
+   "text": "Heute vor 12 Jahren fing die Norman Atlantic auf der Adria Feuer.",
+   "spoken": "Heute vor zwölf Jahren fing die Norman Atlantic auf der Adria Feuer.",
+   "a": 5.305,
+   "b": 9.565,
+   "gap": 0.3
+  },
+  {
+   "text": "Die Fähre war von Griechenland nach Ancona unterwegs.",
+   "spoken": "Die Fähre war von Griechenland nach Ancona unterwegs.",
+   "a": 10.095,
+   "b": 13.02,
+   "gap": 0.2
+  },
+  {
+   "text": "Noch vor dem Morgengrauen stand ein Fahrzeugdeck in Flammen.",
+   "spoken": "Noch vor dem Morgengrauen stand ein Fahrzeugdeck in Flammen.",
+   "a": 13.56,
+   "b": 16.655,
+   "gap": 0.2
+  },
+  {
+   "text": "Meterhohe Wellen machten die Flucht übers Meer fast unmöglich.",
+   "spoken": "Meterhohe Wellen machten die Flucht übers Meer fast unmöglich.",
+   "a": 17.16,
+   "b": 20.925,
+   "gap": 0.22
+  },
+  {
+   "text": "Hubschrauber retteten die meisten aus der Luft, bis zum nächsten Nachmittag.",
+   "spoken": "Hubschrauber retteten die meisten aus der Luft, bis zum nächsten Nachmittag.",
+   "a": 21.385,
+   "b": 25.54,
+   "gap": 0.2
+  },
+  {
+   "text": "Mehr als 450 Menschen überlebten.",
+   "spoken": "Mehr als vierhundertfünfzig Menschen überlebten.",
+   "a": 26.04,
+   "b": 28.755,
+   "gap": 0.25
+  },
+  {
+   "text": "Mindestens 11 starben.",
+   "spoken": "Mindestens elf starben.",
+   "a": 29.22,
+   "b": 30.835,
+   "gap": 0.2
+  }
+ ]
+}
