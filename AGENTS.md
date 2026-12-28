@@ -10,3 +10,5 @@ Die vollständigen und verbindlichen Regeln stehen in [CLAUDE.md](CLAUDE.md) und
 6. **Fakten vor Vertonung:** QUELLEN.md und DRAMATURGIE.md zuerst. Kein Bild ohne vollständigen Nachweis in media.json.
 7. **Prüfen:** npm test, dann out/kontrolle/<folge> selbst ansehen, zuerst einstieg.jpg. Ein grüner Lauf genügt nicht.
 8. **Unantastbar:** veröffentlichte Folgen, das Logo assets/brand/redline-logo.png, das Outro assets/brand/outro. Keine Schlüssel oder privaten Dateien ins Repository, es ist öffentlich.
+
+**GitHub Actions für neue Dokus:** Vor dem ersten Render Abschnitt „Sprachproduktion in Actions“ in CLAUDE.md lesen. Nur mit ausdrücklicher Kostenfreigabe vertonen. Vorhandene Takes und Zeitmarken erhalten. Offline-Test mit `python3 scripts/test_sprachlauf.py`.

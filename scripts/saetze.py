@@ -6,15 +6,20 @@ narration/text.json: Liste aus text (sichtbar), spoken (gesprochen), gap (Pause 
 Sonst werden die Satzgrenzen an den echten Pausen im Take gesucht und narration.json geschrieben.
 """
 import json, pathlib, subprocess, sys
-import numpy as np
+
+def sprechertext(T):
+    P = []
+    for t in T:
+        if t.get('snap') or not P: P.append([])
+        P[-1].append(t['spoken'])
+    return '\n\n'.join(' '.join(p) for p in P)
+
+
 def main(ep, *opt):
     d = pathlib.Path(ep) / 'narration'; T = json.loads((d / 'text.json').read_text())
     if '--text' in opt:
-        P = []
-        for t in T:
-            if t.get('snap') or not P: P.append([])
-            P[-1].append(t['spoken'])
-        s = '\n\n'.join(' '.join(p) for p in P); (d / 'spoken.txt').write_text(s); return print(len(s), 'Zeichen gesprochen')
+        s = sprechertext(T); (d / 'spoken.txt').write_text(s); return print(len(s), 'Zeichen gesprochen')
+    import numpy as np
     al = json.loads((d / 'alignment.json').read_text()); txt = ''.join(al['characters']); st = al['character_start_times_seconds']; en = al['character_end_times_seconds']
     y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(d / 'take.mp3'), '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], stdout=subprocess.PIPE, check=True).stdout, np.float32)
     r = np.sqrt(np.convolve(y ** 2, np.ones(320) / 320, 'same'))[::80]; q = 20 * np.log10(r / np.percentile(r, 98) + 1e-9) < -42; S = []; i = 0

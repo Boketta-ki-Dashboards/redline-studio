@@ -13,6 +13,10 @@ on:
       folge:
         description: Folgennummer oder Ordner, z. B. 2 (leer = neueste Folge, nur Dokumentation)
         default: ""
+      vertonen:
+        description: Fehlende Dokumentationsstimme einmal kostenpflichtig erzeugen (nur freigegebene Folge)
+        type: boolean
+        default: false
       captions:
         description: Rede automatisch transkribieren
         type: boolean
@@ -21,6 +25,15 @@ permissions:
   contents: read
 jobs:
   render:
+    if: >-
+      !inputs.vertonen ||
+      (github.event_name == 'workflow_dispatch' && inputs.format == 'Dokumentation' &&
+       inputs.folge != '' && github.repository == 'Boketta-ki-Dashboards/redline-studio' &&
+       github.ref_type == 'branch' && github.ref_protected)
+    environment: ${{ inputs.vertonen && 'sprachproduktion' || 'redline-render' }}
+    concurrency:
+      group: ${{ inputs.vertonen && 'redline-sprachproduktion' || github.run_id }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -32,18 +45,77 @@ jobs:
           node-version: 22
           cache: npm
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: npm ci && npm test
       - id: folge
         if: inputs.format != 'Rede oder Mix'
         env:
           FOLGE: ${{ inputs.folge }}
-        run: echo "name=$(basename "$(node scripts/folgen.mjs "$FOLGE")")" >> "$GITHUB_OUTPUT"
+        run: |
+          set -eu
+          if [[ -n "$FOLGE" && ! "$FOLGE" =~ [^[:space:]] ]]; then exit 1; fi
+          folder=$(node scripts/folgen.mjs "$FOLGE")
+          [[ "$folder" =~ ^episodes/[0-9]{3}-[a-z0-9-]+$ ]]
+          echo "name=${folder#episodes/}" >> "$GITHUB_OUTPUT"
+          python3 scripts/sprachlauf.py plan "$folder"
+      - id: cache
+        if: steps.folge.outputs.key != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: out/stimme
+          key: redline-voice-v1-${{ steps.folge.outputs.key }}
+      - id: sprache
+        if: >-
+          inputs.vertonen && github.run_attempt == '1' && steps.folge.outputs.key != '' &&
+          steps.cache.outputs.cache-matched-key == ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FOLGE: ${{ steps.folge.outputs.name }}
+        run: python3 scripts/sprachlauf.py generate "episodes/$FOLGE"
+      - if: steps.sprache.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: out/stimme
+          key: redline-voice-v1-${{ steps.folge.outputs.key }}
+      - if: steps.folge.outputs.key != ''
+        run: |
+          test -f out/stimme/take-info.json || {
+            echo "::error::Kein Take. Spracharchiv einspielen oder Vertonung ausdrücklich freigeben."
+            exit 1
+          }
+      - if: steps.folge.outputs.key != ''
+        uses: actions/upload-artifact@v6
+        with:
+          name: stimme-${{ steps.folge.outputs.name }}-${{ github.run_attempt }}
+          path: |
+            out/stimme/take.mp3
+            out/stimme/alignment.json
+            out/stimme/take-info.json
+          retention-days: 30
+          if-no-files-found: error
+      - run: npm ci
       - if: inputs.format != 'Rede oder Mix'
         env:
           FOLGE: ${{ steps.folge.outputs.name }}
         run: |
           pip install numpy
-          npm run folge -- "$FOLGE"
+          python3 scripts/sprachlauf.py prepare "episodes/$FOLGE"
+          npm run folge -- "$FOLGE" --nur=ton
+      - if: steps.folge.outputs.key != ''
+        uses: actions/upload-artifact@v6
+        with:
+          name: zeitmarken-${{ steps.folge.outputs.name }}-${{ github.run_attempt }}
+          path: |
+            episodes/${{ steps.folge.outputs.name }}/narration/narration.json
+            episodes/${{ steps.folge.outputs.name }}/narration/spoken.txt
+            episodes/${{ steps.folge.outputs.name }}/words.json
+            episodes/${{ steps.folge.outputs.name }}/beatmap.json
+          retention-days: 30
+          if-no-files-found: error
+      - run: npm test
+      - if: inputs.format != 'Rede oder Mix'
+        env:
+          FOLGE: ${{ steps.folge.outputs.name }}
+        run: |
+          npm run folge -- "$FOLGE" --nur=szenen,film,cover,caption,pruefung,paket
           cat "out/kontrolle/$FOLGE/pruefung.md" >> "$GITHUB_STEP_SUMMARY"
       - if: inputs.format != 'Rede oder Mix'
         uses: actions/upload-artifact@v6
