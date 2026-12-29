@@ -3,6 +3,7 @@
 //   "w:die#2"   das zweite Vorkommen nach der vorigen Marke
 //   "b:132.5"   Beat laut Beat-Map (halbe Beats erlaubt)
 //   "s:12.3"    Sekunde        zusaetzlich "+0.1" oder "-0.1" am Ende als Versatz
+import {direct} from './cinema.mjs';
 export const beatTime=(bm,b)=>b*60/bm.bpm;
 export function cue(mark,ctx,after=-1){
  const m=/^([wbs]):(.+?)(?:#(\d))?([+-]\d*\.?\d+)?$/.exec(mark);
@@ -28,5 +29,5 @@ export function resolve(ep){
   let a=x.t-.05;
   x.cues=Object.fromEntries(Object.entries(x.cues||{}).map(([k,v])=>{const t=cue(v,ep,v[0]==='w'?a:-1);if(v[0]==='w')a=t;const f=fr(t)-x.from;if(f<0||f>=x.frames) throw Error('Marke '+k+' liegt ausserhalb von '+x.id);return [k,f];}));
  });
- return s;
+ return ep.stil?.cinematic?s.map(direct):s;
 }

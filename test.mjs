@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync,readdirSync,existsSync} from 'node:fs';
 import {at,beatAt} from './src/grid.mjs';
 import {cue,resolve} from './src/doc/timeline.mjs';
+import {checkCinema,checkCover} from './src/doc/cinema-check.mjs';
 import {load} from './scripts/build-episode.mjs';
 import {alle,naechste,nummer,waehle} from './scripts/folgen.mjs';
 import {caption,pruefe} from './scripts/caption.mjs';
@@ -18,6 +19,7 @@ console.log('1000 Beats geprüft');
 // Dokumentationsformat: jede Folge muss sich vollstaendig aufloesen lassen
 for(const d of readdirSync('episodes')){
  const dir='episodes/'+d,ep=load(dir),b=ep.beatmap,S=resolve(ep);
+ if(ep.stil?.cinematic)checkCinema(ep,S);
  b.times.forEach((t,k)=>assert.ok(Math.abs(t-k*60/b.bpm)<1e-4&&Math.abs(b.frames[k]-t*b.fps)<=.51,'Beat '+k));
  assert.ok(Math.abs(b.musicOffset-b.firstBeat-b.startBeat*60/b.bpm)<1e-5,'Offset genau einmal');
  assert.equal(S[0].from,0);assert.equal(S.at(-1).to,b.durationInFrames);
@@ -56,6 +58,7 @@ for(const d of readdirSync('episodes')){
 assert.equal(new Set(alle().map(nummer)).size,readdirSync('episodes').length,'Folgennummern muessen eindeutig sein und dem Muster 002-kurzname folgen');
 for(const d of alle()){
  const c=JSON.parse(readFileSync(`episodes/${d}/cover.json`)),m=JSON.parse(readFileSync(`episodes/${d}/media.json`));
+ if(stil("episodes/"+d).cinematic)checkCover(c,m);
  assert.ok(c.titel.length&&m[c.bild]?.urheber,'cover.json '+d);assert.ok(existsSync(`episodes/${d}/cover.png`),'Titelbild fehlt: '+d);
  // Sicherheitszonen: Titel frei von Aufrufanzeige, Rand und Band
  const T=titelblock(c.titel,nummer(d)),band=c.figur.band??T.band;
@@ -74,3 +77,4 @@ assert.ok(!JSON.parse(readFileSync('voices/erzaehler-doku.json')).name.includes(
 assert.deepEqual(Object.values(FORMATE).map(f=>f.sekunden),[30,45,60]);for(const f of Object.values(FORMATE)) assert.ok(Math.abs(f.beats*60/145.02-f.sekunden)<.5,f.name);
 for(const n of [1,2,3]){const s=stil(waehle(String(n)));assert.equal(s.format,'doku');assert.equal(s.akzent,null);assert.equal(s.linie,false);assert.equal(titelblock(['A'],n).unten,1470);}
 assert.equal(stil(waehle('4')).format,'story');assert.equal(titelblock(['A'],4).unten,1380);
+await import('./tests/cinema.mjs');

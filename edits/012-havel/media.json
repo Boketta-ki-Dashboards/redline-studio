@@ -1,0 +1,79 @@
+{
+  "dissident": {
+    "motiv": "Václav Havel",
+    "datum": "1989",
+    "urheber": "Jaroslav Krejčí",
+    "urheberOriginal": "Jaroslav Krejčí",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "nennung": "",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Vaclav_Havel_1989.jpg",
+    "datei": "Vaclav Havel 1989.jpg",
+    "credit": "Jaroslav Krejčí heirs",
+    "file": "h89b",
+    "grade": {
+      "pal": "papier",
+      "contrast": 1.3,
+      "gamma": 1.1,
+      "width": 960,
+      "local": 0.3
+    }
+  },
+  "menge": {
+    "motiv": "Kundgebung in Prag",
+    "datum": "November 1989",
+    "urheber": "Robbie Ian Morrison",
+    "urheberOriginal": "RobbieIanMorrison",
+    "lizenz": "CC BY 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+    "nennung": "",
+    "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_protester_crowd_fingers_in_air_general_shot.jpg",
+    "datei": "1989 November Prague Velvet Revolution protester crowd fingers in air general shot.jpg",
+    "credit": "Own work",
+    "file": "fing",
+    "grade": {
+      "pal": "rot",
+      "contrast": 1.2,
+      "gamma": 0.95,
+      "width": 1920
+    }
+  },
+  "flugblatt": {
+    "motiv": "Flugblatt des Bürgerforums zum Generalstreik",
+    "datum": "22.11.1989",
+    "urheber": "Alpatron",
+    "urheberOriginal": "Alpatron",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "nennung": "",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Samet-vyzva-obcanske-forum.jpg",
+    "datei": "Samet-vyzva-obcanske-forum.jpg",
+    "credit": "Own work",
+    "file": "of",
+    "grade": {
+      "pal": "papier",
+      "contrast": 1.3,
+      "gamma": 1.1,
+      "width": 1280
+    }
+  },
+  "masse": {
+    "motiv": "Kundgebung in Prag",
+    "datum": "November 1989",
+    "urheber": "Robbie Ian Morrison",
+    "urheberOriginal": "RobbieIanMorrison",
+    "lizenz": "CC BY 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+    "nennung": "",
+    "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_protest_crowd.jpg",
+    "datei": "1989 November Prague Velvet Revolution protest crowd.jpg",
+    "credit": "Own work",
+    "file": "crowd",
+    "grade": {
+      "pal": "papier",
+      "contrast": 1.3,
+      "gamma": 1.2,
+      "width": 1920
+    }
+  }
+}

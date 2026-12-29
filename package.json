@@ -9,6 +9,7 @@
     "postinstall": "node scripts/restore-audio.mjs",
     "audio": "node scripts/restore-audio.mjs",
     "folge": "node scripts/folge.mjs",
+    "vergleich": "node scripts/vergleich.mjs",
     "pruefung": "node scripts/folge.mjs --nur=pruefung",
     "caption": "node scripts/caption.mjs",
     "bilder": "node scripts/stills.mjs src/index.jsx out/bilder",
