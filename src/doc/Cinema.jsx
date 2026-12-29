@@ -2,6 +2,8 @@ import React from 'react';
 import {Img,useCurrentFrame} from 'remotion';
 import {fill,place,HEAD,MONO,PULS,Glitch,usePuls} from './look.jsx';
 import {Texte,src} from './scenes.jsx';
+import {breite} from './satz.mjs';
+import {hub} from './textblock.mjs';
 import {camera,ink,progress,shot} from './cinema.mjs';
 
 const shades={
@@ -11,6 +13,23 @@ const shades={
  top:'linear-gradient(180deg,#0b0205f5,#0b0205aa 28%,transparent 61%)',
  none:'none'
 };
+// Den Verlauf an der längsten sichtbaren Zeile ausrichten. Die Reserve für
+// den Puls bleibt konstant, damit das Licht beim Textaufbau nicht springt.
+function shadeFor(s){
+ const shade=s.shade||'bottom';
+ const rows=s.texts.filter(t=>t.origin!=null);
+ if(!rows.length)return shades[shade];
+ if(shade==='left'){
+  const edge=Math.max(...rows.map(t=>t.x+Math.max(...t.lines.map(breite))*t.size*hub));
+  const stop=Math.min(68,100*edge/1920);
+  return `linear-gradient(90deg,#090306fc,#0a0306c9 ${stop-6}%,#09030699 ${stop}%,transparent ${stop+14}%)`;
+ }
+ if(shade==='bottom'){
+  const stop=(1080-rows[0].origin)/10.8;
+  return `linear-gradient(0deg,#090305 1%,#0b0205d9 ${stop-8}%,#0b02058f ${stop}%,transparent ${stop+17}%)`;
+ }
+ return shades[shade];
+}
 const Photo=({ep,img,cam,p,style})=>{
  const m=ep.media[img];
  return <Img src={src(ep,img)} style={{...place(m.w,m.h,camera(cam,p)),...style}}/>;
@@ -86,9 +105,11 @@ export function Cinema({s,ep}){
     <Visual s={c} ep={ep} f={f}/>
    </div>
   </Glitch>
-  <div style={{...fill,background:shades[c.shade||'bottom']}}/>
+  <div style={{...fill,background:shadeFor(c)}}/>
   <div style={{...fill,background:`radial-gradient(ellipse at ${46+10*c.p}% 38%, transparent 32%,#0c020485 95%)`,opacity:.90-.09*e}}/>
   <div style={{...fill,background:'linear-gradient(0deg,#070206f5,transparent 15%)'}}/>
+  {c.label&&<div style={{position:'absolute',top:64,left:80,background:'#100508ed',color:ink.info,
+   fontFamily:MONO,fontWeight:500,fontSize:32,padding:'10px 19px'}}>{c.label}</div>}
   <Texte s={s} f={f}/>
   <div style={{position:'absolute',left:85,bottom:28,color:ink.info,fontFamily:MONO,fontSize:21,fontWeight:500,opacity:.88,lineHeight:1.26}}>
    {notes.map(t=><div key={t}>{t}</div>)}

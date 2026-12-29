@@ -1,0 +1,448 @@
+{
+ "sentences": [
+  {
+   "text": "Heute vor 35 Jahren bekamen Menschen in Deutschland ein Recht, das lange undenkbar war.",
+   "t": 0.1,
+   "e": 6.135,
+   "beat": 0.24
+  },
+  {
+   "text": "In der DDR hatte die Stasi Menschen überwacht, Berichte gesammelt und geheime Akten angelegt.",
+   "t": 6.62,
+   "e": 12.55,
+   "beat": 16.0
+  },
+  {
+   "text": "Als die Diktatur zusammenbrach, retteten Bürgerrechtler Akten vor der Vernichtung.",
+   "t": 13.033,
+   "e": 17.703,
+   "beat": 31.5
+  },
+  {
+   "text": "Am 29. Dezember 1991 trat das Stasi-Unterlagen-Gesetz in Kraft.",
+   "t": 18.204,
+   "e": 24.209,
+   "beat": 44.0
+  },
+  {
+   "text": "Am 2. Januar 1992 begannen die ersten persönlichen Akteneinsichten.",
+   "t": 24.617,
+   "e": 30.122,
+   "beat": 59.5
+  },
+  {
+   "text": "Betroffene konnten erfahren, was in ihrer Akte stand – und wer sie bespitzelt hatte.",
+   "t": 30.616,
+   "e": 36.031,
+   "beat": 74.0
+  },
+  {
+   "text": "Bis heute wurden rund dreieinhalb Millionen Anträge auf Akteneinsicht gestellt.",
+   "t": 36.409,
+   "e": 41.019,
+   "beat": 88.0
+  }
+ ],
+ "words": [
+  {
+   "w": "Heute",
+   "t": 0.1,
+   "e": 0.42
+  },
+  {
+   "w": "vor",
+   "t": 0.5,
+   "e": 0.66
+  },
+  {
+   "w": "fünfunddreißig",
+   "t": 0.74,
+   "e": 1.38
+  },
+  {
+   "w": "Jahren",
+   "t": 1.54,
+   "e": 1.94
+  },
+  {
+   "w": "bekamen",
+   "t": 2.02,
+   "e": 2.42
+  },
+  {
+   "w": "Menschen",
+   "t": 2.5,
+   "e": 2.82
+  },
+  {
+   "w": "in",
+   "t": 2.9,
+   "e": 2.98
+  },
+  {
+   "w": "Deutschland",
+   "t": 3.02,
+   "e": 3.46
+  },
+  {
+   "w": "ein",
+   "t": 3.54,
+   "e": 3.62
+  },
+  {
+   "w": "Recht,",
+   "t": 3.7,
+   "e": 4.26
+  },
+  {
+   "w": "das",
+   "t": 4.38,
+   "e": 4.5
+  },
+  {
+   "w": "lange",
+   "t": 4.58,
+   "e": 4.9
+  },
+  {
+   "w": "undenkbar",
+   "t": 5.06,
+   "e": 5.7
+  },
+  {
+   "w": "war.",
+   "t": 5.78,
+   "e": 6.135
+  },
+  {
+   "w": "In",
+   "t": 6.62,
+   "e": 6.675
+  },
+  {
+   "w": "der",
+   "t": 6.755,
+   "e": 6.835
+  },
+  {
+   "w": "DDR",
+   "t": 6.915,
+   "e": 7.395
+  },
+  {
+   "w": "hatte",
+   "t": 7.475,
+   "e": 7.715
+  },
+  {
+   "w": "die",
+   "t": 7.755,
+   "e": 7.795
+  },
+  {
+   "w": "Stasi",
+   "t": 7.875,
+   "e": 8.355
+  },
+  {
+   "w": "Menschen",
+   "t": 8.435,
+   "e": 8.755
+  },
+  {
+   "w": "überwacht,",
+   "t": 8.835,
+   "e": 9.635
+  },
+  {
+   "w": "Berichte",
+   "t": 9.715,
+   "e": 10.115
+  },
+  {
+   "w": "gesammelt",
+   "t": 10.235,
+   "e": 10.675
+  },
+  {
+   "w": "und",
+   "t": 10.835,
+   "e": 10.995
+  },
+  {
+   "w": "geheime",
+   "t": 11.075,
+   "e": 11.395
+  },
+  {
+   "w": "Akten",
+   "t": 11.475,
+   "e": 11.795
+  },
+  {
+   "w": "angelegt.",
+   "t": 11.875,
+   "e": 12.55
+  },
+  {
+   "w": "Als",
+   "t": 13.033,
+   "e": 13.178
+  },
+  {
+   "w": "die",
+   "t": 13.258,
+   "e": 13.338
+  },
+  {
+   "w": "Diktatur",
+   "t": 13.391,
+   "e": 13.818
+  },
+  {
+   "w": "zusammenbrach,",
+   "t": 13.898,
+   "e": 14.938
+  },
+  {
+   "w": "retteten",
+   "t": 15.018,
+   "e": 15.418
+  },
+  {
+   "w": "Bürgerrechtler",
+   "t": 15.498,
+   "e": 16.218
+  },
+  {
+   "w": "Akten",
+   "t": 16.298,
+   "e": 16.698
+  },
+  {
+   "w": "vor",
+   "t": 16.778,
+   "e": 16.858
+  },
+  {
+   "w": "der",
+   "t": 16.938,
+   "e": 17.018
+  },
+  {
+   "w": "Vernichtung.",
+   "t": 17.058,
+   "e": 17.703
+  },
+  {
+   "w": "Am",
+   "t": 18.204,
+   "e": 18.334
+  },
+  {
+   "w": "neunundzwanzigsten",
+   "t": 18.414,
+   "e": 19.214
+  },
+  {
+   "w": "Dezember",
+   "t": 19.294,
+   "e": 19.774
+  },
+  {
+   "w": "neunzehnhunderteinundneunzig",
+   "t": 19.854,
+   "e": 21.294
+  },
+  {
+   "w": "trat",
+   "t": 21.614,
+   "e": 21.854
+  },
+  {
+   "w": "das",
+   "t": 21.934,
+   "e": 22.014
+  },
+  {
+   "w": "Stasi-Unterlagen-Gesetz",
+   "t": 22.094,
+   "e": 23.534
+  },
+  {
+   "w": "in",
+   "t": 23.614,
+   "e": 23.694
+  },
+  {
+   "w": "Kraft.",
+   "t": 23.774,
+   "e": 24.209
+  },
+  {
+   "w": "Am",
+   "t": 24.617,
+   "e": 24.732
+  },
+  {
+   "w": "zweiten",
+   "t": 24.812,
+   "e": 25.132
+  },
+  {
+   "w": "Januar",
+   "t": 25.292,
+   "e": 25.612
+  },
+  {
+   "w": "neunzehnhundertzweiundneunzig",
+   "t": 25.692,
+   "e": 27.052
+  },
+  {
+   "w": "begannen",
+   "t": 27.372,
+   "e": 27.692
+  },
+  {
+   "w": "die",
+   "t": 27.772,
+   "e": 27.932
+  },
+  {
+   "w": "ersten",
+   "t": 28.012,
+   "e": 28.332
+  },
+  {
+   "w": "persönlichen",
+   "t": 28.412,
+   "e": 29.052
+  },
+  {
+   "w": "Akteneinsichten.",
+   "t": 29.132,
+   "e": 30.122
+  },
+  {
+   "w": "Betroffene",
+   "t": 30.616,
+   "e": 31.146
+  },
+  {
+   "w": "konnten",
+   "t": 31.186,
+   "e": 31.466
+  },
+  {
+   "w": "erfahren,",
+   "t": 31.546,
+   "e": 32.106
+  },
+  {
+   "w": "was",
+   "t": 32.226,
+   "e": 32.346
+  },
+  {
+   "w": "in",
+   "t": 32.426,
+   "e": 32.506
+  },
+  {
+   "w": "ihrer",
+   "t": 32.546,
+   "e": 32.746
+  },
+  {
+   "w": "Akte",
+   "t": 32.826,
+   "e": 33.066
+  },
+  {
+   "w": "stand",
+   "t": 33.146,
+   "e": 33.466
+  },
+  {
+   "w": "–",
+   "t": 33.946,
+   "e": 33.986
+  },
+  {
+   "w": "und",
+   "t": 34.026,
+   "e": 34.266
+  },
+  {
+   "w": "wer",
+   "t": 34.586,
+   "e": 34.826
+  },
+  {
+   "w": "sie",
+   "t": 34.906,
+   "e": 35.066
+  },
+  {
+   "w": "bespitzelt",
+   "t": 35.186,
+   "e": 35.626
+  },
+  {
+   "w": "hatte.",
+   "t": 35.706,
+   "e": 36.031
+  },
+  {
+   "w": "Bis",
+   "t": 36.409,
+   "e": 36.584
+  },
+  {
+   "w": "heute",
+   "t": 36.664,
+   "e": 36.984
+  },
+  {
+   "w": "wurden",
+   "t": 37.064,
+   "e": 37.304
+  },
+  {
+   "w": "rund",
+   "t": 37.384,
+   "e": 37.624
+  },
+  {
+   "w": "dreieinhalb",
+   "t": 37.704,
+   "e": 38.344
+  },
+  {
+   "w": "Millionen",
+   "t": 38.424,
+   "e": 38.824
+  },
+  {
+   "w": "Anträge",
+   "t": 38.904,
+   "e": 39.464
+  },
+  {
+   "w": "auf",
+   "t": 39.544,
+   "e": 39.624
+  },
+  {
+   "w": "Akteneinsicht",
+   "t": 39.704,
+   "e": 40.424
+  },
+  {
+   "w": "gestellt.",
+   "t": 40.504,
+   "e": 41.019
+  }
+ ]
+}
