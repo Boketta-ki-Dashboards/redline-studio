@@ -1,0 +1,82 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Ganz London schien zu brennen.",
+   "spoken": "Ganz London schien zu brennen.",
+   "a": 0.0,
+   "b": 1.91,
+   "gap": 0.12
+  },
+  {
+   "text": "Doch mitten im Feuer stand noch diese Kathedrale.",
+   "spoken": "Doch mitten im Feuer stand noch diese Kathedrale.",
+   "a": 2.335,
+   "b": 5.1,
+   "gap": 0.25
+  },
+  {
+   "text": "Heute vor 86 Jahren startete die deutsche Luftwaffe einen verheerenden Angriff auf London.",
+   "spoken": "Heute vor sechsundachtzig Jahren startete die deutsche Luftwaffe einen verheerenden Angriff auf London.",
+   "a": 5.745,
+   "b": 11.535,
+   "gap": 0.2
+  },
+  {
+   "text": "Zehntausende Brandbomben trafen das Herz der britischen Hauptstadt.",
+   "spoken": "Zehntausende Brandbomben trafen das Herz der britischen Hauptstadt.",
+   "a": 12.12,
+   "b": 15.98,
+   "gap": 0.2
+  },
+  {
+   "text": "Straßen verwandelten sich in ein Flammenmeer.",
+   "spoken": "Straßen verwandelten sich in ein Flammenmeer.",
+   "a": 16.37,
+   "b": 18.93,
+   "gap": 0.2
+  },
+  {
+   "text": "Mitten darin stand die St.-Pauls-Kathedrale.",
+   "spoken": "Mitten darin stand die Sankt-Pauls-Kathedrale.",
+   "a": 19.445,
+   "b": 21.975,
+   "gap": 0.18
+  },
+  {
+   "text": "Auch auf ihr Dach fielen Brandbomben.",
+   "spoken": "Auch auf ihr Dach fielen Brandbomben.",
+   "a": 22.42,
+   "b": 24.425,
+   "gap": 0.2
+  },
+  {
+   "text": "Doch freiwillige Helfer kämpften darum, das Gebäude vor dem Feuer zu retten.",
+   "spoken": "Doch freiwillige Helfer kämpften darum, das Gebäude vor dem Feuer zu retten.",
+   "a": 24.9,
+   "b": 29.08,
+   "gap": 0.22
+  },
+  {
+   "text": "Während ringsherum Häuser abbrannten, blieb die gewaltige Kuppel sichtbar.",
+   "spoken": "Während ringsherum Häuser abbrannten, blieb die gewaltige Kuppel sichtbar.",
+   "a": 29.645,
+   "b": 33.93,
+   "gap": 0.25
+  },
+  {
+   "text": "Ein Fotograf namens Herbert Mason hielt diesen Moment für die Ewigkeit fest.",
+   "spoken": "Ein Fotograf namens Herbert Mason hielt diesen Moment für die Ewigkeit fest.",
+   "a": 34.445,
+   "b": 39.065,
+   "gap": 0.18
+  },
+  {
+   "text": "Seine Aufnahme wurde zu einem Symbol des britischen Durchhaltewillens.",
+   "spoken": "Seine Aufnahme wurde zu einem Symbol des britischen Durchhaltewillens.",
+   "a": 39.535,
+   "b": 43.485,
+   "gap": 0.2
+  }
+ ]
+}
