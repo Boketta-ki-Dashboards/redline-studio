@@ -1,0 +1,61 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "An diesem Silvester verschwand ein ganzes Land.",
+   "spoken": "An diesem Silvester verschwand ein ganzes Land.",
+   "a": 0.0,
+   "b": 3.175,
+   "gap": 0.02
+  },
+  {
+   "text": "Heute vor 34 Jahren erlebte die Tschechoslowakei ihren letzten Tag.",
+   "spoken": "Heute vor vierunddreißig Jahren erlebte die Tschechoslowakei ihren letzten Tag.",
+   "a": 3.81,
+   "b": 8.69,
+   "gap": 0.05
+  },
+  {
+   "text": "Nach dem Ende der kommunistischen Herrschaft konnten sich die Politiker beider Landesteile nicht einigen.",
+   "spoken": "Nach dem Ende der kommunistischen Herrschaft konnten sich die Politiker beider Landesteile nicht einigen.",
+   "a": 9.355,
+   "b": 14.62,
+   "gap": 0.2
+  },
+  {
+   "text": "Also beschlossen sie die Trennung.",
+   "spoken": "Also beschlossen sie die Trennung.",
+   "a": 15.01,
+   "b": 16.695,
+   "gap": 0.15
+  },
+  {
+   "text": "Um Mitternacht hörte die Tschechoslowakei auf zu existieren.",
+   "spoken": "Um Mitternacht hörte die Tschechoslowakei auf zu existieren.",
+   "a": 17.23,
+   "b": 20.82,
+   "gap": 0.2
+  },
+  {
+   "text": "Aus einem Land wurden zwei.",
+   "spoken": "Aus einem Land wurden zwei.",
+   "a": 21.245,
+   "b": 23.005,
+   "gap": 0.2
+  },
+  {
+   "text": "Tschechien und die Slowakei.",
+   "spoken": "Tschechien und die Slowakei.",
+   "a": 23.435,
+   "b": 25.23,
+   "gap": 0.15
+  },
+  {
+   "text": "Und das Bemerkenswerte daran: Diese Trennung verlief friedlich.",
+   "spoken": "Und das Bemerkenswerte daran: Diese Trennung verlief friedlich.",
+   "a": 25.725,
+   "b": 29.465,
+   "gap": 0.2
+  }
+ ]
+}
