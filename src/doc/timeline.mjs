@@ -29,5 +29,5 @@ export function resolve(ep){
   let a=x.t-.05;
   x.cues=Object.fromEntries(Object.entries(x.cues||{}).map(([k,v])=>{const t=cue(v,ep,v[0]==='w'?a:-1);if(v[0]==='w')a=t;const f=fr(t)-x.from;if(f<0||f>=x.frames) throw Error('Marke '+k+' liegt ausserhalb von '+x.id);return [k,f];}));
  });
- return ep.stil?.cinematic?s.map(direct):s;
+ return ep.stil?.cinematic?s.map(x=>direct(x,ep.stil.beatLayout)):s;
 }

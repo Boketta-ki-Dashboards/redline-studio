@@ -1,3 +1,4 @@
+import {hub} from './textblock.mjs';
 import {breite,satz} from './satz.mjs';
 import {filmTypes,ink,textColor} from './cinema.mjs';
 
@@ -41,7 +42,10 @@ export function checkCinema(ep,scenes){
    const x=t.align==='center'?(1920-W)/2:t.x??80;
    const y=t.y??(t.pos==='u'?988-H:t.pos==='m'?(1080-H)/2:74);
    require(x>=48&&x+W<=1872&&y>=32&&y+H<=988,id,'Schlagzeile verlässt den Satzspiegel');
-   weights[t.color]+=W*H*(end-start);
+   if(t.origin!=null)require(x+W*hub<=1872&&t.origin+(y+H-t.origin)*hub<=947,id,'Beatspitze verlässt den Satzspiegel');
+   const accent=t.accent?breite(t.accent)*q:W;
+   weights[t.color]+=accent*H*(end-start);
+   weights[ink.info]+=(W-accent)*H*(end-start);
   }
  }
  const total=Object.values(weights).reduce((a,b)=>a+b,0);

@@ -1,3 +1,4 @@
+import {setzeBloecke} from './textblock.mjs';
 // Die Ausgaben bis einschließlich 012 behalten ihren historischen Satz und Schnitt.
 export const cinematic=(nr,style={})=>nr>12 || style.cinematic===true;
 export const ink={info:'#EFE6D4',detail:'#FFD500',turn:'#F51C20'};
@@ -12,11 +13,12 @@ export function textColor(role='info',red=false){
 }
 export const filmTypes=['cinePortrait','closeup','archive','geography','document','crowd','contrast','payoff'];
 const functional=new Set(['route','border','timeline','connection','front']);
-export function direct(s){
+export function direct(s,beatLayout=false){
  const type=((s.type==='photo'&&!s.solo)||(s.type==='card'&&s.img))?'archive':s.type;
  if(type==='card') throw Error(s.id+': Archivmotiv für die Textkarte wählen');
  const shade=({oben:'top',unten:'bottom'})[s.shade]||s.shade;
- const texts=(s.texts||[]).map(t=>({...t,hinten:false,color:textColor(t.role,s.redField||!!s.redbg)}));
+ let texts=(s.texts||[]).map(t=>({...t,hinten:false,color:textColor(t.role,s.redField||!!s.redbg)}));
+ if(beatLayout)texts=setzeBloecke({...s,shade},texts,ink.info);
  const linien=(s.linien||[]).filter(l=>l.d&&!l.unter&&functional.has(l.purpose));
  return {...s,type,...(filmTypes.includes(type)?{shade}:{}),texts,linien,ruhig:true,klar:true,glitch:s.glitch===true&&s.turn===true&&s.from>0};
 }

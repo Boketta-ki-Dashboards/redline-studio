@@ -1,5 +1,7 @@
 import React,{createContext,useContext} from 'react';
 import {ink as cinemaInk} from './cinema.mjs';
+import {PULS,puls,VOR} from './puls.mjs';
+export {PULS};
 import {satz} from './satz.mjs';
 export {satz};
 import {continueRender,delayRender,interpolate,random,staticFile,useCurrentFrame} from 'remotion';
@@ -16,16 +18,13 @@ if(typeof document!=='undefined'){
 }
 // Der Beat im Bild. Kurve an der Hauptreferenz gemessen: Sprung zwei Frames vor dem Schlag, danach in rund 150 ms
 // zurueck auf die laufende Kamerafahrt. Die Eins jedes Taktes schlaegt staerker. PULS = Hub in Anteilen der Groesse.
-export const PULS={karte:.055,titel:.036,foto:.014};
-const VOR=2,TAU=4.2;
 // Stil der Folge aus episodes/<folge>/stil.json: akzent (z. B. #FFD600 oder null) und linie. color "akzent" faellt ohne Akzentfarbe auf Rot zurueck.
 export const Stil=createContext({akzent:null,linie:false});
 export const useStil=()=>useContext(Stil);
 export const Takt=createContext({from:0,frames:[0],masse:1});
 export function usePuls(){
- const c=useContext(Takt),a=c.from+useCurrentFrame();let k=0;
- while(k+1<c.frames.length&&c.frames[k+1]-VOR<=a) k++;
- return {k,e:Math.exp(-(a-c.frames[k]+VOR)/TAU)*(k%4===0?1.35:1)*c.masse};
+ const c=useContext(Takt);
+ return puls(c.frames,c.from+useCurrentFrame(),c.masse);
 }
 // Anzahl der Zweierschlaege seit Szenenbeginn, fuer Hintergrundwechsel auf dem Beat
 export function useWechsel(){const c=useContext(Takt),{k}=usePuls();let a=0;while(a+1<c.frames.length&&c.frames[a+1]-VOR<=c.from+8) a++;return Math.floor(k/2)-Math.floor(a/2);}
@@ -38,12 +37,12 @@ export function place(w,h,[cx,cy,z]){
 }
 export const mixCam=(a,b,p)=>a.map((v,i)=>i===2?v*Math.pow(b[2]/v,p):v+(b[i]-v)*p);
 // Schlagzeile. pos: o = oben, m = Mitte, u = unten. Groesse passt sich an w und h an, size ist nur die Obergrenze.
-export function Big({lines,size,w,h,x=80,y,pos='o',align='left',color='rot',puls='titel',ab=0,style}){
+export function Big({lines,size,w,h,x=80,y,pos='o',align='left',color='rot',puls='titel',ab=0,style,origin,accent}){
  const f=useCurrentFrame(),{e}=usePuls(),st=useStil(),{q,H,base}=satz({lines,size,w,h}),c=align==='center',top=y??(pos==='u'?1080-92-H:pos==='m'?(1080-H)/2:74);
- const g=st.cinematic?1:(1+.03*(f-ab)/60)*(1+PULS[puls]*e)*(1+.07*Math.exp(-(f-ab)/3.2));
- return <div style={{position:'absolute',left:0,top,width:1920,height:H,transform:`scale(${g})`,transformOrigin:c?'50% 50%':`${x+320}px 50%`,fontFamily:HEAD,fontWeight:900,fontSize:q,lineHeight:1,letterSpacing:-q*.012,color:color==='akzent'?(st.akzent||C.hell):C[color]||color,whiteSpace:'pre',...style,...(st.cinematic?{color:Object.values(cinemaInk).includes(color)?color:cinemaInk.info,textShadow:'0 4px 14px #08030599'}:{})}}>{lines.map((l,i)=><div key={i} style={{position:'absolute',left:c?0:x,width:c?1920:undefined,textAlign:align,top:base[i]-q*.8}}>{l}</div>)}</div>;
+ const g=origin!=null?1+PULS.titel*e:st.cinematic?1:(1+.03*(f-ab)/60)*(1+PULS[puls]*e)*(1+.07*Math.exp(-(f-ab)/3.2));
+ return <div style={{position:'absolute',left:0,top,width:1920,height:H,transform:`scale(${g})`,transformOrigin:origin!=null?`${x}px ${origin-top}px`:c?'50% 50%':`${x+320}px 50%`,fontFamily:HEAD,fontWeight:900,fontSize:q,lineHeight:1,letterSpacing:-q*.012,color:color==='akzent'?(st.akzent||C.hell):C[color]||color,whiteSpace:'pre',...style,...(st.cinematic?{color:Object.values(cinemaInk).includes(color)?color:cinemaInk.info,textShadow:origin!=null?'none':'0 4px 14px #08030599'}:{})}}>{lines.map((l,i)=><div key={i} style={{position:'absolute',left:c?0:x,width:c?1920:undefined,textAlign:align,top:base[i]-q*.8}}>{accent?<>{accent}<span style={{color:cinemaInk.info}}>{l.slice(accent.length)}</span></>:l}</div>)}</div>;
 }
-export const Sub=({t,x=96,y,size=66,color='weiss',style})=><div style={{position:'absolute',left:x,top:y,fontFamily:HEAD,fontWeight:700,fontSize:size,letterSpacing:.6,lineHeight:1,color:C[color]||color,whiteSpace:'pre',...style,...(st.cinematic?{color:Object.values(cinemaInk).includes(color)?color:cinemaInk.info,textShadow:'0 4px 14px #08030599'}:{})}}>{t}</div>;
+export const Sub=({t,x=96,y,size=66,color='weiss',style})=>{const st=useStil();return <div style={{position:'absolute',left:x,top:y,fontFamily:HEAD,fontWeight:700,fontSize:size,letterSpacing:.6,lineHeight:1,color:C[color]||color,whiteSpace:'pre',...style,...(st.cinematic?{color:Object.values(cinemaInk).includes(color)?color:cinemaInk.info,textShadow:'0 4px 14px #08030599'}:{})}}>{t}</div>;};
 // Bildnachweis direkt im Bild. Erfuellt die Namensnennung der CC-Lizenzen auch ohne Beschreibungstext.
 export const Credit=({m,dark})=>m?<div style={{position:'absolute',left:92,bottom:34,fontFamily:MONO,fontWeight:500,fontSize:21,letterSpacing:.2,color:dark?C.schwarz:C.weiss,opacity:dark?.8:.72,textShadow:dark?'none':'0 0 8px #0009'}}>{m.motiv}, {m.datum}. {m.lizenz==='Public domain'?'Gemeinfrei':`Foto: ${m.urheber}, ${m.lizenz}, bearbeitet`}</div>:null;
 export const Tag=({t,frames})=>t?<div style={{position:'absolute',left:90,bottom:80,background:C.schwarz,color:C.hell,fontFamily:HEAD,fontWeight:700,fontSize:74,lineHeight:1,padding:'9px 22px 13px'}}>{t}</div>:null;

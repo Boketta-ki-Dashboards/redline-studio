@@ -1,6 +1,6 @@
 import React from 'react';
 import {Img,useCurrentFrame} from 'remotion';
-import {fill,place,HEAD,MONO,Glitch,usePuls} from './look.jsx';
+import {fill,place,HEAD,MONO,PULS,Glitch,usePuls} from './look.jsx';
 import {Texte,src} from './scenes.jsx';
 import {camera,ink,progress,shot} from './cinema.mjs';
 
@@ -28,7 +28,7 @@ function Portrait({s,ep,f,p}){
   <Photo ep={ep} {...s} p={p}/>
   <div style={{...fill,background:'radial-gradient(ellipse at 74% 40%,#fa231827,#3504088c 56%,#080205dc)'}}/>
   <div style={{...fill,background:shades[s.shade||'left']}}/>
-  <Img src={src(ep,s.subject,true)} style={{position:'absolute',left:x,top:y,width:w,maxWidth:'none',
+  <Img src={src(ep,s.subject,true)} style={{position:'absolute',left:x,top:y,width:w,transform:s.figure.angle?`rotate(${s.figure.angle}deg)`:'none',maxWidth:'none',
    filter:'brightness('+(s.light??1)+') drop-shadow(-8px 0 3px #ffd4b328) drop-shadow(-26px 0 34px #090203bd)'}}/>
   {s.bars&&<Bars positions={s.bars} open={lift}/>}
  </>;
@@ -82,7 +82,9 @@ export function Cinema({s,ep}){
  if(c.note)notes.push(c.note);
  return <div style={{...fill,background:'radial-gradient(ellipse at 67% 46%,#681018,#130407 70%)'}}>
   <Glitch on={s.glitch&&!rear} ruhig id={s.id} frames={s.frames}>
-   <Visual s={c} ep={ep} f={f}/>
+   <div style={{...fill,transform:ep.stil.beatLayout?`scale(${1+PULS.foto*e})`:'none'}}>
+    <Visual s={c} ep={ep} f={f}/>
+   </div>
   </Glitch>
   <div style={{...fill,background:shades[c.shade||'bottom']}}/>
   <div style={{...fill,background:`radial-gradient(ellipse at ${46+10*c.p}% 38%, transparent 32%,#0c020485 95%)`,opacity:.90-.09*e}}/>

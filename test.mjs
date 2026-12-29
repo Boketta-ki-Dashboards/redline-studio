@@ -43,7 +43,12 @@ for(const d of readdirSync('episodes')){
  }
  // Hook 3.0 ab Folge 8: erster Satz ist die staerkste Information und nach hoechstens rund 3 s gesagt, der Jahrestag folgt danach und beginnt vor Sekunde 5
  if(nummer(d)>=8){const W=JSON.parse(readFileSync(dir+'/words.json')).sentences,j=W.findIndex(s=>/^Heute vor/.test(s.text));
-  assert.ok(j!==0,'Hook 3.0: nicht mit dem Jahrestag beginnen: '+d);assert.ok(W[0].e<=3.1,'Hook 3.0: erster Satz zu lang: '+d);if(j>0) assert.ok(W[j].t<=5,'Hook 3.0: Jahrestag kommt zu spaet: '+d);}
+  if(st.einstieg==='jahrestag'){
+   assert.equal(j,0,'Jahrestag im ersten Satz erwartet');
+   assert.ok(ep.words.slice(0,5).some(w=>/^Jahren/.test(w.w)&&w.e<=3.1),'Jahrestag zu spät');
+   assert.ok(S[0].texts.some(t=>!t.von&&t.lines.some(l=>/\d+ JAHREN/.test(l))),'Zahl ab Bild null einblenden');
+  }else{
+  assert.ok(j!==0,'Hook 3.0: nicht mit dem Jahrestag beginnen: '+d);assert.ok(W[0].e<=3.1,'Hook 3.0: erster Satz zu lang: '+d);if(j>0) assert.ok(W[j].t<=5,'Hook 3.0: Jahrestag kommt zu spaet: '+d);}}
  for(const m of Object.values(ep.media)) assert.ok(m.urheber&&m.lizenz&&m.datum,'Nachweis unvollstaendig');
  const last=ep.words.at(-1);
  if(b.outroBeats){ // Informationsteil und Outro getrennt: Sprache endet im Informationsteil, das Outro dauert 1,5 bis 2,5 s und kommt obendrauf

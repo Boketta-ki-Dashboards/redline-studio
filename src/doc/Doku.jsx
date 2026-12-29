@@ -26,7 +26,7 @@ function Scene({s}){
  const film=filmTypes.includes(s.type),S=types[s.type];
  const split=klar(s);
  const visuals=split?{...s,texts:(s.texts||[]).filter(t=>t.hinten)}:s;
- const mass=stil.cinematic ? 0.18 : s.type==='end' ? 0.3 : 1;
+ const mass=stil.cinematic&&!stil.beatLayout ? 0.18 : s.type==='end' ? 0.3 : 1;
  return <Takt.Provider value={{from:s.from,frames:ep.beatmap.frames,masse:mass}}>
   {film?<Cinema s={s} ep={ep}/>:<Glitch on={s.glitch&&!stil.cinematic} ruhig={s.ruhig||s.type==='end'} id={s.id} frames={s.frames}>
    <S s={visuals} ep={ep}/>

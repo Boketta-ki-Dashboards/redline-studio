@@ -17,6 +17,10 @@ on:
         description: Fehlende Dokumentationsstimme einmal kostenpflichtig erzeugen (nur freigegebene Folge)
         type: boolean
         default: false
+      nur_ton:
+        description: Nach Aufnahme und Zeitmarken für den Feinschnitt stoppen (Dokumentation)
+        type: boolean
+        default: false
       captions:
         description: Rede automatisch transkribieren
         type: boolean
@@ -114,14 +118,15 @@ jobs:
             episodes/${{ steps.folge.outputs.name }}/beatmap.json
           retention-days: 30
           if-no-files-found: error
-      - run: npm test
-      - if: inputs.format != 'Rede oder Mix'
+      - if: "!inputs.nur_ton || inputs.format == 'Rede oder Mix'"
+        run: npm test
+      - if: inputs.format != 'Rede oder Mix' && !inputs.nur_ton
         env:
           FOLGE: ${{ steps.folge.outputs.name }}
         run: |
           npm run folge -- "$FOLGE" --nur=szenen,film,cover,caption,pruefung,paket
           cat "out/kontrolle/$FOLGE/pruefung.md" >> "$GITHUB_STEP_SUMMARY"
-      - if: inputs.format != 'Rede oder Mix'
+      - if: inputs.format != 'Rede oder Mix' && !inputs.nur_ton
         uses: actions/upload-artifact@v6
         with:
           name: redline-${{ steps.folge.outputs.name }}
@@ -129,7 +134,7 @@ jobs:
           retention-days: 7
           compression-level: 0
           if-no-files-found: error
-      - if: ${{ !cancelled() && inputs.format != 'Rede oder Mix' }}
+      - if: ${{ !cancelled() && inputs.format != 'Rede oder Mix' && !inputs.nur_ton }}
         uses: actions/upload-artifact@v6
         with:
           name: kontrolle-${{ steps.folge.outputs.name }}

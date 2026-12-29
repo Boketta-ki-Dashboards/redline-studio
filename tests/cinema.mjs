@@ -80,3 +80,29 @@ try{
  assert.equal(resolve(future)[0].texts[0].color,ink.info);
  checkCinema(future,resolve(future));
 }finally{rmSync(tmp,{recursive:true,force:true});}
+
+// Gewichtung der Eins, Phasenvorlauf, Abklingen und kontinuierliches Raster.
+const {puls,VOR,PULS}=await import('../src/doc/puls.mjs');
+const beats=original.beatmap.frames;
+assert.deepEqual(PULS,{karte:.055,titel:.036,foto:.014});
+assert.equal(VOR,2);
+for(let k=1;k<beats.length;k++){
+ const f=beats[k]-2,peak=puls(beats,f);
+ assert.deepEqual(peak,{k,e:k%4===0?1.35:1});
+ assert.equal(puls(beats,f-1).k,k-1);
+ assert.ok(Math.abs(puls(beats,f+8).e-peak.e*Math.exp(-8/4.2))<1e-8);
+}
+const block={type:'archive',frames:180,shade:'bottom',cues:{next:30,turn:90},texts:[
+ {lines:['erste'],bis:'turn'},{lines:['zweite'],role:'number',von:'next',bis:'turn'},
+ {lines:['Auflösung'],role:'decision',von:'turn',align:'center',x:700}
+]};
+const [a,b,c2]=direct(block,true).texts;
+assert.equal(a.x,c2.x);
+assert.equal(a.y,c2.y);
+assert.equal(a.origin,b.origin);
+assert.ok(a.y<b.y&&a.size===b.size);
+assert.equal(c2.align,'left');
+assert.deepEqual(c2.lines,['AUFLÖSUNG']);
+assert.throws(()=>direct({...block,texts:[{lines:['A'],role:'number'},{lines:['B'],role:'decision'}]},true),/Akzent/);
+assert.throws(()=>direct({...block,texts:[{lines:['A','B','C','D']}]},true),/drei/);
+assert.throws(()=>direct({...block,texts:block.texts.slice().reverse()},true),/Leserichtung/);
