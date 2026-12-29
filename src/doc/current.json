@@ -1,15 +1,15 @@
 {
- "name": "013-london",
+ "name": "014-udssr",
  "beatmap": {
   "source": "assets/audio/matryoshka-ii.wav",
   "bpm": 145.02,
   "firstBeat": 0.0576,
   "startBeat": 0,
-  "beats": 105,
+  "beats": 111,
   "fps": 60,
   "musicOffset": 0.0576,
-  "duration": 43.442284,
-  "durationInFrames": 2607,
+  "duration": 45.9247,
+  "durationInFrames": 2755,
   "times": [
    0,
    0.41374,
@@ -122,7 +122,13 @@
    44.68349,
    45.09723,
    45.51096,
-   45.9247
+   45.9247,
+   46.33844,
+   46.75217,
+   47.16591,
+   47.57964,
+   47.99338,
+   48.40712
   ],
   "frames": [
    0,
@@ -236,829 +242,610 @@
    2681,
    2706,
    2731,
-   2755
+   2755,
+   2780,
+   2805,
+   2830,
+   2855,
+   2880,
+   2904
   ],
   "outroBeats": 6,
-  "totalDuration": 45.9247,
-  "totalFrames": 2755
+  "totalDuration": 48.407116,
+  "totalFrames": 2904
  },
  "words": [
   {
-   "w": "Ganz",
+   "w": "Die",
    "t": 0.12,
-   "e": 0.52
+   "e": 0.28
   },
   {
-   "w": "London",
-   "t": 0.6,
-   "e": 1.08
+   "w": "Ukraine",
+   "t": 0.32,
+   "e": 0.84
   },
   {
-   "w": "schien",
-   "t": 1.12,
-   "e": 1.32
+   "w": "hat",
+   "t": 1,
+   "e": 1.16
   },
   {
-   "w": "zu",
-   "t": 1.4,
-   "e": 1.48
+   "w": "die",
+   "t": 1.2,
+   "e": 1.24
   },
   {
-   "w": "brennen.",
-   "t": 1.52,
-   "e": 2.03
+   "w": "Sowjetunion",
+   "t": 1.32,
+   "e": 2.12
   },
   {
-   "w": "Doch",
-   "t": 2.11,
-   "e": 2.255
-  },
-  {
-   "w": "mitten",
-   "t": 2.335,
-   "e": 2.575
-  },
-  {
-   "w": "im",
-   "t": 2.655,
-   "e": 2.735
-  },
-  {
-   "w": "Feuer",
-   "t": 2.815,
-   "e": 3.135
-  },
-  {
-   "w": "stand",
-   "t": 3.215,
-   "e": 3.455
-  },
-  {
-   "w": "noch",
-   "t": 3.575,
-   "e": 3.695
-  },
-  {
-   "w": "diese",
-   "t": 3.775,
-   "e": 4.015
-  },
-  {
-   "w": "Kathedrale.",
-   "t": 4.095,
-   "e": 4.875
+   "w": "mitgegründet.",
+   "t": 2.24,
+   "e": 3.045
   },
   {
    "w": "Heute",
-   "t": 4.975,
-   "e": 5.23
+   "t": 3.165,
+   "e": 3.505
   },
   {
    "w": "vor",
-   "t": 5.31,
-   "e": 5.47
+   "t": 3.585,
+   "e": 3.745
   },
   {
-   "w": "sechsundachtzig",
-   "t": 5.55,
-   "e": 6.19
+   "w": "hundertvier",
+   "t": 3.825,
+   "e": 4.385
   },
   {
    "w": "Jahren",
-   "t": 6.27,
-   "e": 6.67
+   "t": 4.465,
+   "e": 4.865
   },
   {
-   "w": "startete",
-   "t": 6.83,
-   "e": 7.31
-  },
-  {
-   "w": "die",
-   "t": 7.39,
-   "e": 7.47
-  },
-  {
-   "w": "deutsche",
-   "t": 7.55,
-   "e": 7.87
-  },
-  {
-   "w": "Luftwaffe",
-   "t": 7.91,
-   "e": 8.51
-  },
-  {
-   "w": "einen",
-   "t": 8.55,
-   "e": 8.83
-  },
-  {
-   "w": "verheerenden",
-   "t": 8.95,
-   "e": 9.55
-  },
-  {
-   "w": "Angriff",
-   "t": 9.63,
-   "e": 10.03
-  },
-  {
-   "w": "auf",
-   "t": 10.11,
-   "e": 10.19
-  },
-  {
-   "w": "London.",
-   "t": 10.27,
-   "e": 10.765
-  },
-  {
-   "w": "Zehntausende",
-   "t": 10.965,
-   "e": 11.805
-  },
-  {
-   "w": "Brandbomben",
-   "t": 11.885,
-   "e": 12.525
-  },
-  {
-   "w": "trafen",
-   "t": 12.605,
-   "e": 13.005
-  },
-  {
-   "w": "das",
-   "t": 13.085,
-   "e": 13.165
-  },
-  {
-   "w": "Herz",
-   "t": 13.245,
-   "e": 13.565
-  },
-  {
-   "w": "der",
-   "t": 13.645,
-   "e": 13.725
-  },
-  {
-   "w": "britischen",
-   "t": 13.845,
-   "e": 14.125
-  },
-  {
-   "w": "Hauptstadt.",
-   "t": 14.205,
-   "e": 14.825
-  },
-  {
-   "w": "Straßen",
-   "t": 15.025,
-   "e": 15.615
-  },
-  {
-   "w": "verwandelten",
-   "t": 15.695,
-   "e": 16.255
-  },
-  {
-   "w": "sich",
-   "t": 16.295,
-   "e": 16.415
+   "w": "entstand",
+   "t": 5.025,
+   "e": 5.425
   },
   {
    "w": "in",
-   "t": 16.495,
-   "e": 16.575
+   "t": 5.505,
+   "e": 5.585
+  },
+  {
+   "w": "Moskau",
+   "t": 5.705,
+   "e": 5.985
   },
   {
    "w": "ein",
-   "t": 16.655,
-   "e": 16.735
+   "t": 6.065,
+   "e": 6.145
   },
   {
-   "w": "Flammenmeer.",
-   "t": 16.815,
-   "e": 17.585
+   "w": "Staat,",
+   "t": 6.225,
+   "e": 6.785
   },
   {
-   "w": "Mitten",
-   "t": 17.765,
-   "e": 18
-  },
-  {
-   "w": "darin",
-   "t": 18.08,
-   "e": 18.48
-  },
-  {
-   "w": "stand",
-   "t": 18.56,
-   "e": 18.8
+   "w": "der",
+   "t": 6.825,
+   "e": 6.865
   },
   {
    "w": "die",
-   "t": 18.84,
-   "e": 18.88
+   "t": 6.945,
+   "e": 7.025
   },
   {
-   "w": "Sankt-Pauls-Kathedrale.",
-   "t": 18.96,
-   "e": 20.295
+   "w": "Welt",
+   "t": 7.105,
+   "e": 7.345
   },
   {
-   "w": "Auch",
-   "t": 20.495,
-   "e": 20.635
+   "w": "verändern",
+   "t": 7.425,
+   "e": 7.785
   },
   {
-   "w": "auf",
-   "t": 20.715,
-   "e": 20.875
+   "w": "sollte.",
+   "t": 7.825,
+   "e": 8.29
   },
   {
-   "w": "ihr",
-   "t": 20.915,
-   "e": 21.035
+   "w": "Nach",
+   "t": 8.49,
+   "e": 8.68
   },
   {
-   "w": "Dach",
-   "t": 21.115,
-   "e": 21.355
+   "w": "der",
+   "t": 8.76,
+   "e": 8.84
   },
   {
-   "w": "fielen",
-   "t": 21.435,
-   "e": 21.675
+   "w": "Revolution",
+   "t": 8.92,
+   "e": 9.64
   },
   {
-   "w": "Brandbomben.",
-   "t": 21.755,
-   "e": 22.5
-  },
-  {
-   "w": "Doch",
-   "t": 22.72,
-   "e": 22.86
-  },
-  {
-   "w": "freiwillige",
-   "t": 22.98,
-   "e": 23.42
-  },
-  {
-   "w": "Helfer",
-   "t": 23.5,
-   "e": 23.9
-  },
-  {
-   "w": "kämpften",
-   "t": 23.94,
-   "e": 24.38
-  },
-  {
-   "w": "darum,",
-   "t": 24.46,
-   "e": 24.94
-  },
-  {
-   "w": "das",
-   "t": 25.02,
-   "e": 25.1
-  },
-  {
-   "w": "Gebäude",
-   "t": 25.18,
-   "e": 25.58
-  },
-  {
-   "w": "vor",
-   "t": 25.66,
-   "e": 25.74
-  },
-  {
-   "w": "dem",
-   "t": 25.82,
-   "e": 25.9
-  },
-  {
-   "w": "Feuer",
-   "t": 25.98,
-   "e": 26.3
-  },
-  {
-   "w": "zu",
-   "t": 26.38,
-   "e": 26.46
-  },
-  {
-   "w": "retten.",
-   "t": 26.54,
-   "e": 26.9
-  },
-  {
-   "w": "Während",
-   "t": 27.15,
-   "e": 27.425
-  },
-  {
-   "w": "ringsherum",
-   "t": 27.465,
-   "e": 28.065
-  },
-  {
-   "w": "Häuser",
-   "t": 28.145,
-   "e": 28.465
-  },
-  {
-   "w": "abbrannten,",
-   "t": 28.545,
-   "e": 29.345
-  },
-  {
-   "w": "blieb",
-   "t": 29.425,
-   "e": 29.585
-  },
-  {
-   "w": "die",
-   "t": 29.625,
-   "e": 29.665
-  },
-  {
-   "w": "gewaltige",
-   "t": 29.745,
-   "e": 30.305
-  },
-  {
-   "w": "Kuppel",
-   "t": 30.465,
-   "e": 30.785
-  },
-  {
-   "w": "sichtbar.",
-   "t": 30.865,
-   "e": 31.435
-  },
-  {
-   "w": "Ein",
-   "t": 31.615,
-   "e": 31.73
-  },
-  {
-   "w": "Fotograf",
-   "t": 31.77,
-   "e": 32.37
-  },
-  {
-   "w": "namens",
-   "t": 32.45,
-   "e": 32.85
-  },
-  {
-   "w": "Herbert",
-   "t": 32.93,
-   "e": 33.25
-  },
-  {
-   "w": "Mason",
-   "t": 33.33,
-   "e": 33.81
-  },
-  {
-   "w": "hielt",
-   "t": 33.89,
-   "e": 34.13
-  },
-  {
-   "w": "diesen",
-   "t": 34.17,
-   "e": 34.45
-  },
-  {
-   "w": "Moment",
-   "t": 34.65,
-   "e": 34.85
-  },
-  {
-   "w": "für",
-   "t": 34.93,
-   "e": 35.01
-  },
-  {
-   "w": "die",
-   "t": 35.09,
-   "e": 35.17
-  },
-  {
-   "w": "Ewigkeit",
-   "t": 35.25,
-   "e": 35.81
-  },
-  {
-   "w": "fest.",
-   "t": 36.01,
-   "e": 36.235
-  },
-  {
-   "w": "Seine",
-   "t": 36.435,
-   "e": 36.66
-  },
-  {
-   "w": "Aufnahme",
-   "t": 36.74,
-   "e": 37.22
-  },
-  {
-   "w": "wurde",
-   "t": 37.38,
-   "e": 37.54
-  },
-  {
-   "w": "zu",
-   "t": 37.62,
-   "e": 37.7
+   "w": "und",
+   "t": 9.72,
+   "e": 9.8
   },
   {
    "w": "einem",
-   "t": 37.74,
-   "e": 37.94
+   "t": 9.84,
+   "e": 10.04
   },
   {
-   "w": "Symbol",
-   "t": 38.02,
-   "e": 38.5
+   "w": "blutigen",
+   "t": 10.12,
+   "e": 10.52
   },
   {
-   "w": "des",
-   "t": 38.62,
+   "w": "Bürgerkrieg",
+   "t": 10.6,
+   "e": 11.24
+  },
+  {
+   "w": "hatten",
+   "t": 11.56,
+   "e": 11.8
+  },
+  {
+   "w": "die",
+   "t": 11.84,
+   "e": 11.88
+  },
+  {
+   "w": "Bolschewiki",
+   "t": 11.96,
+   "e": 12.68
+  },
+  {
+   "w": "ihre",
+   "t": 12.72,
+   "e": 12.92
+  },
+  {
+   "w": "Macht",
+   "t": 13,
+   "e": 13.24
+  },
+  {
+   "w": "gefestigt.",
+   "t": 13.32,
+   "e": 14.005
+  },
+  {
+   "w": "Am",
+   "t": 14.205,
+   "e": 14.345
+  },
+  {
+   "w": "dreißigsten",
+   "t": 14.425,
+   "e": 14.905
+  },
+  {
+   "w": "Dezember",
+   "t": 14.985,
+   "e": 15.545
+  },
+  {
+   "w": "neunzehnhundertzweiundzwanzig",
+   "t": 15.625,
+   "e": 17.185
+  },
+  {
+   "w": "schlossen",
+   "t": 17.385,
+   "e": 17.625
+  },
+  {
+   "w": "sich",
+   "t": 17.705,
+   "e": 17.865
+  },
+  {
+   "w": "vier",
+   "t": 18.025,
+   "e": 18.185
+  },
+  {
+   "w": "Sowjetrepubliken",
+   "t": 18.265,
+   "e": 19.145
+  },
+  {
+   "w": "zusammen.",
+   "t": 19.225,
+   "e": 19.755
+  },
+  {
+   "w": "Russland,",
+   "t": 19.955,
+   "e": 20.755
+  },
+  {
+   "w": "die",
+   "t": 20.795,
+   "e": 20.835
+  },
+  {
+   "w": "Ukraine,",
+   "t": 20.915,
+   "e": 21.875
+  },
+  {
+   "w": "Belarus",
+   "t": 21.995,
+   "e": 22.515
+  },
+  {
+   "w": "und",
+   "t": 22.835,
+   "e": 22.995
+  },
+  {
+   "w": "die",
+   "t": 23.075,
+   "e": 23.235
+  },
+  {
+   "w": "Transkaukasische",
+   "t": 23.395,
+   "e": 24.195
+  },
+  {
+   "w": "Föderation.",
+   "t": 24.275,
+   "e": 25.04
+  },
+  {
+   "w": "Zu",
+   "t": 25.24,
+   "e": 25.4
+  },
+  {
+   "w": "ihr",
+   "t": 25.48,
+   "e": 25.64
+  },
+  {
+   "w": "gehörten",
+   "t": 25.72,
+   "e": 26.12
+  },
+  {
+   "w": "Armenien,",
+   "t": 26.2,
+   "e": 27
+  },
+  {
+   "w": "Georgien",
+   "t": 27.08,
+   "e": 27.64
+  },
+  {
+   "w": "und",
+   "t": 27.8,
+   "e": 27.96
+  },
+  {
+   "w": "Aserbaidschan.",
+   "t": 28.04,
+   "e": 28.875
+  },
+  {
+   "w": "Gemeinsam",
+   "t": 29.075,
+   "e": 29.655
+  },
+  {
+   "w": "gründeten",
+   "t": 29.735,
+   "e": 30.215
+  },
+  {
+   "w": "sie",
+   "t": 30.295,
+   "e": 30.375
+  },
+  {
+   "w": "die",
+   "t": 30.455,
+   "e": 30.535
+  },
+  {
+   "w": "Union",
+   "t": 30.615,
+   "e": 31.015
+  },
+  {
+   "w": "der",
+   "t": 31.095,
+   "e": 31.175
+  },
+  {
+   "w": "Sozialistischen",
+   "t": 31.255,
+   "e": 31.975
+  },
+  {
+   "w": "Sowjetrepubliken.",
+   "t": 32.055,
+   "e": 33.125
+  },
+  {
+   "w": "Aus",
+   "t": 33.325,
+   "e": 33.525
+  },
+  {
+   "w": "vier",
+   "t": 33.605,
+   "e": 33.845
+  },
+  {
+   "w": "Gründungsrepubliken",
+   "t": 33.885,
+   "e": 34.885
+  },
+  {
+   "w": "wurden",
+   "t": 35.045,
+   "e": 35.285
+  },
+  {
+   "w": "später",
+   "t": 35.365,
+   "e": 35.685
+  },
+  {
+   "w": "fünfzehn.",
+   "t": 35.845,
+   "e": 36.51
+  },
+  {
+   "w": "Fast",
+   "t": 36.71,
+   "e": 37.06
+  },
+  {
+   "w": "sieben",
+   "t": 37.14,
+   "e": 37.38
+  },
+  {
+   "w": "Jahrzehnte",
+   "t": 37.46,
+   "e": 38.02
+  },
+  {
+   "w": "lang",
+   "t": 38.14,
+   "e": 38.26
+  },
+  {
+   "w": "prägte",
+   "t": 38.34,
    "e": 38.74
   },
   {
-   "w": "britischen",
-   "t": 38.86,
-   "e": 39.22
+   "w": "dieser",
+   "t": 38.82,
+   "e": 38.98
   },
   {
-   "w": "Durchhaltewillens.",
-   "t": 39.3,
-   "e": 40.385
+   "w": "Staat",
+   "t": 39.06,
+   "e": 39.38
+  },
+  {
+   "w": "die",
+   "t": 39.46,
+   "e": 39.62
+  },
+  {
+   "w": "Weltpolitik.",
+   "t": 39.7,
+   "e": 40.5
+  },
+  {
+   "w": "Bis",
+   "t": 40.7,
+   "e": 40.895
+  },
+  {
+   "w": "er",
+   "t": 40.975,
+   "e": 41.055
+  },
+  {
+   "w": "im",
+   "t": 41.135,
+   "e": 41.215
+  },
+  {
+   "w": "Dezember",
+   "t": 41.335,
+   "e": 41.775
+  },
+  {
+   "w": "neunzehnhunderteinundneunzig",
+   "t": 41.855,
+   "e": 43.215
+  },
+  {
+   "w": "wieder",
+   "t": 43.455,
+   "e": 43.695
+  },
+  {
+   "w": "verschwand.",
+   "t": 43.815,
+   "e": 44.34
   }
  ],
  "sentences": [
   {
-   "text": "Ganz London schien zu brennen.",
+   "text": "Die Ukraine hat die Sowjetunion mitgegründet.",
    "t": 0.12,
-   "e": 2.03,
+   "e": 3.045,
    "beat": 0.29
   },
   {
-   "text": "Doch mitten im Feuer stand noch diese Kathedrale.",
-   "t": 2.11,
-   "e": 4.875,
-   "beat": 5.1
+   "text": "Heute vor 104 Jahren entstand in Moskau ein Staat, der die Welt verändern sollte.",
+   "t": 3.165,
+   "e": 8.29,
+   "beat": 7.65
   },
   {
-   "text": "Heute vor 86 Jahren startete die deutsche Luftwaffe einen verheerenden Angriff auf London.",
-   "t": 4.975,
-   "e": 10.765,
-   "beat": 12.02
+   "text": "Nach der Revolution und einem blutigen Bürgerkrieg hatten die Bolschewiki ihre Macht gefestigt.",
+   "t": 8.49,
+   "e": 14.005,
+   "beat": 20.52
   },
   {
-   "text": "Zehntausende Brandbomben trafen das Herz der britischen Hauptstadt.",
-   "t": 10.965,
-   "e": 14.825,
-   "beat": 26.5
+   "text": "Am 30. Dezember 1922 schlossen sich vier Sowjetrepubliken zusammen.",
+   "t": 14.205,
+   "e": 19.755,
+   "beat": 34.33
   },
   {
-   "text": "Straßen verwandelten sich in ein Flammenmeer.",
-   "t": 15.025,
-   "e": 17.585,
-   "beat": 36.32
+   "text": "Russland, die Ukraine, Belarus und die Transkaukasische Föderation.",
+   "t": 19.955,
+   "e": 25.04,
+   "beat": 48.23
   },
   {
-   "text": "Mitten darin stand die St.-Pauls-Kathedrale.",
-   "t": 17.765,
-   "e": 20.295,
-   "beat": 42.94
+   "text": "Zu ihr gehörten Armenien, Georgien und Aserbaidschan.",
+   "t": 25.24,
+   "e": 28.875,
+   "beat": 61.01
   },
   {
-   "text": "Auch auf ihr Dach fielen Brandbomben.",
-   "t": 20.495,
-   "e": 22.5,
-   "beat": 49.54
+   "text": "Gemeinsam gründeten sie die Union der Sozialistischen Sowjetrepubliken.",
+   "t": 29.075,
+   "e": 33.125,
+   "beat": 70.27
   },
   {
-   "text": "Doch freiwillige Helfer kämpften darum, das Gebäude vor dem Feuer zu retten.",
-   "t": 22.72,
-   "e": 26.9,
-   "beat": 54.91
+   "text": "Aus vier Gründungsrepubliken wurden später fünfzehn.",
+   "t": 33.325,
+   "e": 36.51,
+   "beat": 80.55
   },
   {
-   "text": "Während ringsherum Häuser abbrannten, blieb die gewaltige Kuppel sichtbar.",
-   "t": 27.15,
-   "e": 31.435,
-   "beat": 65.62
+   "text": "Fast sieben Jahrzehnte lang prägte dieser Staat die Weltpolitik.",
+   "t": 36.71,
+   "e": 40.5,
+   "beat": 88.73
   },
   {
-   "text": "Ein Fotograf namens Herbert Mason hielt diesen Moment für die Ewigkeit fest.",
-   "t": 31.615,
-   "e": 36.235,
-   "beat": 76.41
-  },
-  {
-   "text": "Seine Aufnahme wurde zu einem Symbol des britischen Durchhaltewillens.",
-   "t": 36.435,
-   "e": 40.385,
-   "beat": 88.06
+   "text": "Bis er im Dezember 1991 wieder verschwand.",
+   "t": 40.7,
+   "e": 44.34,
+   "beat": 98.37
   }
  ],
  "scenes": [
   {
    "id": "hook",
-   "type": "photo",
+   "type": "buehne",
    "at": "s:0",
-   "img": "rauch",
    "glitch": false,
-   "cam": [
-    [
-     0.5,
-     0.3,
-     1
-    ],
-    [
-     0.5,
-     0.28,
-     1.07
-    ]
+   "redbg": "schraffur",
+   "figuren": [
+    {
+     "img": "titel",
+     "x": 900,
+     "y": 20,
+     "w": 1060
+    }
    ],
-   "shade": "unten",
    "texts": [
     {
      "lines": [
-      "LONDON BRENNT"
+      "DIE UKRAINE"
      ],
-     "w": 1600,
-     "pos": "u",
+     "w": 940,
+     "h": 300,
+     "x": 70,
+     "y": 240,
      "color": "akzent"
+    },
+    {
+     "lines": [
+      "GRÜNDETE",
+      "DIE UdSSR MIT"
+     ],
+     "w": 900,
+     "h": 420,
+     "x": 74,
+     "y": 570,
+     "color": "weiss"
     }
-   ],
-   "hinweis": [
-    "DEZEMBER 1940",
-    84,
-    60
    ],
    "cuts": [
     {
      "at": "b:2",
-     "cam": [
-      [
-       0.42,
-       0.52,
-       1.25
-      ],
-      [
-       0.42,
-       0.52,
-       1.32
-      ]
-     ],
-     "img": "feuer"
+     "figuren": [
+      {
+       "img": "titel",
+       "x": 840,
+       "y": -60,
+       "w": 1240
+      }
+     ]
     },
     {
-     "at": "b:4",
-     "cam": [
-      [
-       0.45,
-       0.48,
-       1
-      ],
-      [
-       0.45,
-       0.48,
-       1.07
-      ]
-     ],
-     "img": "feuer"
-    }
-   ]
-  },
-  {
-   "id": "doch",
-   "type": "photo",
-   "at": "s:2.08",
-   "img": "rauch",
-   "glitch": true,
-   "cam": [
-    [
-     0.54,
-     0.2,
-     1.25
-    ],
-    [
-     0.54,
-     0.2,
-     1.33
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
+     "at": "w:Sowjetunion",
+     "figuren": [
+      {
+       "img": "titel",
+       "x": 960,
+       "y": 60,
+       "w": 980
+      }
+     ]
+    },
     {
-     "lines": [
-      "DOCH SIE STAND"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "weiss"
+     "at": "w:mitgegründet.",
+     "figuren": [
+      {
+       "img": "titel",
+       "x": 780,
+       "y": -140,
+       "w": 1400
+      }
+     ]
     }
    ],
    "hinweis": [
-    "JAHRESWECHSEL 1940/41",
+    "WLADIMIR LENIN, 1920",
     84,
     60
-   ],
-   "cues": {
-    "d": "w:diese"
-   },
-   "cuts": [
-    {
-     "at": "w:Feuer",
-     "cam": [
-      [
-       0.45,
-       0.4,
-       1
-      ],
-      [
-       0.45,
-       0.4,
-       1.07
-      ]
-     ]
-    },
-    {
-     "at": "w:diese",
-     "cam": [
-      [
-       0.54,
-       0.17,
-       1.7
-      ],
-      [
-       0.54,
-       0.17,
-       1.77
-      ]
-     ]
-    },
-    {
-     "at": "w:Kathedrale.",
-     "cam": [
-      [
-       0.55,
-       0.33,
-       1
-      ],
-      [
-       0.55,
-       0.33,
-       1.07
-      ]
-     ],
-     "img": "boegen"
-    }
    ]
   },
   {
    "id": "datum",
    "type": "photo",
-   "at": "s:4.9",
-   "img": "bomber",
+   "at": "s:3.08",
+   "img": "rede",
    "glitch": true,
    "cam": [
     [
-     0.4,
-     0.35,
-     1.15
-    ],
-    [
-     0.36,
-     0.32,
-     1.25
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "29. DEZEMBER 1940"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "weiss",
-     "bis": "l"
-    },
-    {
-     "lines": [
-      "DEUTSCHE LUFTWAFFE"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "akzent",
-     "von": "l"
-    }
-   ],
-   "hinweis": [
-    "DEUTSCHER BOMBER ÜBER LONDON, 7. SEPTEMBER 1940",
-    84,
-    60
-   ],
-   "cues": {
-    "l": "w:deutsche"
-   },
-   "cuts": [
-    {
-     "at": "w:Jahren",
-     "cam": [
-      [
-       0.5,
-       0.5,
-       1
-      ],
-      [
-       0.5,
-       0.5,
-       1.07
-      ]
-     ]
-    },
-    {
-     "at": "w:deutsche",
-     "cam": [
-      [
-       0.28,
-       0.22,
-       1.9
-      ],
-      [
-       0.28,
-       0.22,
-       1.97
-      ]
-     ]
-    },
-    {
-     "at": "w:verheerenden",
-     "cam": [
-      [
-       0.5,
-       0.55,
-       1
-      ],
-      [
-       0.5,
-       0.55,
-       1.07
-      ]
-     ],
-     "img": "bus"
-    },
-    {
-     "at": "w:London.",
-     "cam": [
-      [
-       0.5,
-       0.42,
-       1
-      ],
-      [
-       0.5,
-       0.42,
-       1.07
-      ]
-     ],
-     "img": "spaeher"
-    }
-   ]
-  },
-  {
-   "id": "bomben",
-   "type": "photo",
-   "at": "s:10.9",
-   "img": "feuer",
-   "glitch": true,
-   "cam": [
-    [
-     0.55,
+     0.5,
      0.45,
      1
     ],
     [
-     0.55,
+     0.5,
      0.42,
      1.08
     ]
@@ -1067,45 +854,84 @@
    "texts": [
     {
      "lines": [
-      "ZEHNTAUSENDE"
+      "HEUTE VOR 104 JAHREN"
      ],
      "w": 1600,
      "pos": "u",
      "color": "weiss",
-     "bis": "b"
+     "bis": "s"
     },
     {
      "lines": [
-      "BRANDBOMBEN"
+      "EIN NEUER STAAT"
      ],
      "w": 1600,
      "pos": "u",
      "color": "akzent",
-     "von": "b",
-     "bis": "h"
-    },
-    {
-     "lines": [
-      "DAS HERZ DER STADT"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "weiss",
-     "von": "h"
+     "von": "s"
     }
    ],
    "hinweis": [
-    "LONDON, 1941",
+    "LENIN VOR DEM BOLSCHOI-THEATER, 1920",
     84,
     60
    ],
    "cues": {
-    "b": "w:Brandbomben",
-    "h": "w:Herz"
+    "s": "w:Staat,"
    },
    "cuts": [
     {
-     "at": "w:Brandbomben",
+     "at": "w:Jahren",
+     "cam": [
+      [
+       0.3,
+       0.3,
+       1.8
+      ],
+      [
+       0.3,
+       0.3,
+       1.87
+      ]
+     ],
+     "zettel": "LENIN VOR DEM BOLSCHOI-THEATER, 1920"
+    },
+    {
+     "at": "w:entstand",
+     "cam": [
+      [
+       0.5,
+       0.45,
+       1
+      ],
+      [
+       0.5,
+       0.45,
+       1.07
+      ]
+     ],
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
+    },
+    {
+     "at": "w:Moskau",
+     "cam": [
+      [
+       0.45,
+       0.3,
+       1
+      ],
+      [
+       0.45,
+       0.3,
+       1.07
+      ]
+     ],
+     "img": "rat",
+     "zettel": "RAT DER VOLKSKOMMISSARE, 1920"
+    },
+    {
+     "at": "w:Staat,",
      "cam": [
       [
        0.5,
@@ -1118,47 +944,33 @@
        1.07
       ]
      ],
-     "img": "bomber"
+     "img": "demo",
+     "zettel": "PETROGRAD, 1917"
     },
     {
-     "at": "w:Herz",
+     "at": "w:Welt",
      "cam": [
       [
-       0.5,
-       0.55,
-       1.25
+       0.27,
+       0.45,
+       1.9
       ],
       [
-       0.5,
-       0.55,
-       1.32
+       0.27,
+       0.45,
+       1.97
       ]
      ],
-     "img": "spaeher"
-    },
-    {
-     "at": "w:Hauptstadt.",
-     "cam": [
-      [
-       0.5,
-       0.5,
-       1
-      ],
-      [
-       0.5,
-       0.5,
-       1.07
-      ]
-     ],
-     "img": "turm"
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
     }
    ]
   },
   {
-   "id": "flammen",
+   "id": "revolution",
    "type": "photo",
-   "at": "s:14.95",
-   "img": "einsturz",
+   "at": "s:8.42",
+   "img": "demo",
    "glitch": true,
    "cam": [
     [
@@ -1167,321 +979,541 @@
      1
     ],
     [
-     0.5,
-     0.5,
-     1.08
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "FLAMMENMEER"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "akzent",
-     "von": "f"
-    }
-   ],
-   "hinweis": [
-    "GEMÄLDE VON LEONARD ROSOMAN, SHOE LANE, DEZEMBER 1940",
-    84,
-    60
-   ],
-   "cues": {
-    "f": "w:Flammenmeer."
-   },
-   "cuts": [
-    {
-     "at": "w:verwandelten",
-     "cam": [
-      [
-       0.35,
-       0.6,
-       1.5
-      ],
-      [
-       0.35,
-       0.6,
-       1.57
-      ]
-     ],
-     "img": "feuer"
-    },
-    {
-     "at": "w:ein",
-     "cam": [
-      [
-       0.55,
-       0.62,
-       1.5
-      ],
-      [
-       0.55,
-       0.62,
-       1.57
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mitten",
-   "type": "photo",
-   "at": "s:17.7",
-   "img": "boegen",
-   "glitch": true,
-   "cam": [
-    [
-     0.55,
-     0.34,
+     0.45,
+     0.42,
      1.1
-    ],
-    [
-     0.55,
-     0.33,
-     1.2
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "MITTEN DARIN"
+      "REVOLUTION"
      ],
      "w": 1600,
      "pos": "u",
      "color": "weiss",
-     "bis": "p"
+     "bis": "k"
     },
     {
      "lines": [
-      "ST. PAUL’S"
+      "BÜRGERKRIEG"
      ],
      "w": 1600,
      "pos": "u",
      "color": "akzent",
-     "von": "p"
-    }
-   ],
-   "hinweis": [
-    "NACH DEM ANGRIFF VOM 29. DEZEMBER 1940",
-    84,
-    60
-   ],
-   "cues": {
-    "p": "w:Sankt-Pauls-Kathedrale."
-   },
-   "cuts": [
-    {
-     "at": "w:stand",
-     "cam": [
-      [
-       0.57,
-       0.38,
-       1.4
-      ],
-      [
-       0.57,
-       0.38,
-       1.47
-      ]
-     ]
+     "von": "k",
+     "bis": "m"
     },
     {
-     "at": "w:Sankt-Pauls-Kathedrale.",
-     "cam": [
-      [
-       0.5,
-       0.24,
-       1.05
-      ],
-      [
-       0.5,
-       0.24,
-       1.12
-      ]
-     ],
-     "img": "rauch"
-    }
-   ]
-  },
-  {
-   "id": "dach",
-   "type": "photo",
-   "at": "s:20.45",
-   "img": "rauch",
-   "glitch": true,
-   "cam": [
-    [
-     0.55,
-     0.14,
-     1.9
-    ],
-    [
-     0.55,
-     0.14,
-     2
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
      "lines": [
-      "AUCH AUF IHR DACH"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "weiss"
-    }
-   ],
-   "hinweis": [
-    "JAHRESWECHSEL 1940/41",
-    84,
-    60
-   ],
-   "cuts": [
-    {
-     "at": "w:Dach",
-     "cam": [
-      [
-       0.54,
-       0.2,
-       1.45
-      ],
-      [
-       0.54,
-       0.2,
-       1.52
-      ]
-     ]
-    },
-    {
-     "at": "w:Brandbomben.",
-     "cam": [
-      [
-       0.34,
-       0.28,
-       1.7
-      ],
-      [
-       0.34,
-       0.28,
-       1.77
-      ]
-     ],
-     "img": "bomber"
-    }
-   ]
-  },
-  {
-   "id": "wache",
-   "type": "photo",
-   "at": "s:22.65",
-   "img": "wache",
-   "glitch": true,
-   "cam": [
-    [
-     0.5,
-     0.55,
-     1
-    ],
-    [
-     0.5,
-     0.52,
-     1.08
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "FREIWILLIGE"
+      "DIE BOLSCHEWIKI"
      ],
      "w": 1600,
      "pos": "u",
      "color": "weiss",
-     "bis": "w"
+     "von": "m",
+     "bis": "g"
     },
     {
      "lines": [
-      "BRANDWACHE"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "akzent",
-     "von": "w",
-     "bis": "r"
-    },
-    {
-     "lines": [
-      "RETTEN, WAS GEHT"
+      "MACHT GESICHERT"
      ],
      "w": 1600,
      "pos": "u",
      "color": "weiss",
-     "von": "r"
+     "von": "g"
     }
    ],
    "hinweis": [
-    "BRANDWACHE VON ST. PAUL’S",
+    "PETROGRAD, 1917",
     84,
     60
    ],
    "cues": {
-    "w": "w:kämpften",
-    "r": "w:Gebäude"
+    "k": "w:blutigen",
+    "m": "w:Bolschewiki",
+    "g": "w:Macht"
    },
    "cuts": [
     {
-     "at": "w:Helfer",
-     "cam": [
-      [
-       0.75,
-       0.54,
-       1.6
-      ],
-      [
-       0.75,
-       0.54,
-       1.67
-      ]
-     ]
-    },
-    {
-     "at": "w:kämpften",
+     "at": "w:Revolution",
      "cam": [
       [
        0.3,
-       0.68,
-       1.45
+       0.3,
+       1.5
       ],
       [
        0.3,
-       0.68,
-       1.52
+       0.3,
+       1.57
       ]
-     ]
+     ],
+     "zettel": "PETROGRAD, 1917"
     },
     {
-     "at": "w:Gebäude",
+     "at": "w:blutigen",
      "cam": [
       [
        0.5,
-       0.4,
+       0.5,
        1
       ],
       [
        0.5,
-       0.4,
+       0.5,
        1.07
       ]
      ],
-     "img": "spaeher"
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
     },
     {
-     "at": "w:Feuer",
+     "at": "w:Bürgerkrieg",
+     "cam": [
+      [
+       0.6,
+       0.45,
+       1.5
+      ],
+      [
+       0.6,
+       0.45,
+       1.57
+      ]
+     ],
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
+    },
+    {
+     "at": "w:Bolschewiki",
+     "cam": [
+      [
+       0.5,
+       0.5,
+       1
+      ],
+      [
+       0.5,
+       0.5,
+       1.07
+      ]
+     ],
+     "img": "putilov",
+     "zettel": "PUTILOW-WERK, PETROGRAD 1917"
+    },
+    {
+     "at": "w:Macht",
+     "cam": [
+      [
+       0.5,
+       0.4,
+       1.05
+      ],
+      [
+       0.5,
+       0.4,
+       1.12
+      ]
+     ],
+     "img": "rede",
+     "zettel": "LENIN VOR DEM BOLSCHOI-THEATER, 1920"
+    },
+    {
+     "at": "w:gefestigt.",
+     "cam": [
+      [
+       0.3,
+       0.3,
+       1.9
+      ],
+      [
+       0.3,
+       0.3,
+       1.97
+      ]
+     ],
+     "img": "rede",
+     "zettel": "LENIN VOR DEM BOLSCHOI-THEATER, 1920"
+    }
+   ]
+  },
+  {
+   "id": "datum2",
+   "type": "photo",
+   "at": "s:14.12",
+   "img": "deckel",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1
+    ],
+    [
+     0.5,
+     0.32,
+     1.08
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "30. DEZEMBER 1922"
+     ],
+     "w": 1600,
+     "pos": "u",
+     "color": "akzent",
+     "bis": "v"
+    },
+    {
+     "lines": [
+      "VIER REPUBLIKEN"
+     ],
+     "w": 1600,
+     "pos": "u",
+     "color": "weiss",
+     "von": "v"
+    }
+   ],
+   "hinweis": [
+    "DEKLARATION ÜBER DIE UdSSR, 1922",
+    84,
+    60
+   ],
+   "cues": {
+    "v": "w:vier"
+   },
+   "cuts": [
+    {
+     "at": "w:dreißigsten",
+     "cam": [
+      [
+       0.5,
+       0.12,
+       2
+      ],
+      [
+       0.5,
+       0.12,
+       2.07
+      ]
+     ],
+     "zettel": "DEKLARATION ÜBER DIE UdSSR, 1922"
+    },
+    {
+     "at": "w:neunzehnhundertzweiundzwanzig",
+     "cam": [
+      [
+       0.5,
+       0.68,
+       1.4
+      ],
+      [
+       0.5,
+       0.68,
+       1.47
+      ]
+     ],
+     "zettel": "DEKLARATION ÜBER DIE UdSSR, 1922"
+    },
+    {
+     "at": "s:16.55",
+     "cam": [
+      [
+       0.5,
+       0.4,
+       1.5
+      ],
+      [
+       0.5,
+       0.4,
+       1.57
+      ]
+     ],
+     "zettel": "DEKLARATION ÜBER DIE UdSSR, 1922"
+    },
+    {
+     "at": "w:schlossen",
+     "cam": [
+      [
+       0.45,
+       0.3,
+       1
+      ],
+      [
+       0.45,
+       0.3,
+       1.07
+      ]
+     ],
+     "img": "rat",
+     "zettel": "RAT DER VOLKSKOMMISSARE, 1920"
+    },
+    {
+     "at": "w:vier",
+     "cam": [
+      [
+       0.5,
+       0.45,
+       1.5
+      ],
+      [
+       0.5,
+       0.45,
+       1.57
+      ]
+     ],
+     "img": "rat",
+     "zettel": "RAT DER VOLKSKOMMISSARE, 1920"
+    },
+    {
+     "at": "w:zusammen.",
+     "cam": [
+      [
+       0.5,
+       0.45,
+       1
+      ],
+      [
+       0.5,
+       0.45,
+       1.07
+      ]
+     ],
+     "img": "deckel",
+     "zettel": "DEKLARATION ÜBER DIE UdSSR, 1922"
+    }
+   ]
+  },
+  {
+   "id": "vier",
+   "type": "photo",
+   "at": "s:19.85",
+   "img": "rat",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "shade": "voll",
+   "texts": [
+    {
+     "lines": [
+      "1 RUSSLAND"
+     ],
+     "w": 1500,
+     "h": 200,
+     "x": 80,
+     "y": 130,
+     "von": "a",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "2 UKRAINE"
+     ],
+     "w": 1500,
+     "h": 200,
+     "x": 80,
+     "y": 345,
+     "von": "b",
+     "color": "akzent"
+    },
+    {
+     "lines": [
+      "3 BELARUS"
+     ],
+     "w": 1500,
+     "h": 200,
+     "x": 80,
+     "y": 560,
+     "von": "c",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "4 TRANSKAUKASIEN"
+     ],
+     "w": 1500,
+     "h": 200,
+     "x": 80,
+     "y": 775,
+     "von": "d",
+     "color": "weiss"
+    }
+   ],
+   "cues": {
+    "a": "w:Russland,",
+    "b": "w:die",
+    "c": "w:Belarus",
+    "d": "w:Transkaukasische"
+   },
+   "cuts": [
+    {
+     "at": "w:Ukraine,",
+     "cam": [
+      [
+       0.5,
+       0.5,
+       1
+      ],
+      [
+       0.5,
+       0.5,
+       1.07
+      ]
+     ],
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
+    },
+    {
+     "at": "w:Belarus",
+     "cam": [
+      [
+       0.5,
+       0.5,
+       1
+      ],
+      [
+       0.5,
+       0.5,
+       1.07
+      ]
+     ],
+     "img": "putilov",
+     "zettel": "PUTILOW-WERK, PETROGRAD 1917"
+    },
+    {
+     "at": "w:Transkaukasische",
+     "cam": [
+      [
+       0.5,
+       0.45,
+       1
+      ],
+      [
+       0.5,
+       0.45,
+       1.07
+      ]
+     ],
+     "img": "demo",
+     "zettel": "PETROGRAD, 1917"
+    },
+    {
+     "at": "w:Föderation.",
+     "cam": [
+      [
+       0.5,
+       0.5,
+       1.4
+      ],
+      [
+       0.5,
+       0.5,
+       1.47
+      ]
+     ],
+     "img": "demo",
+     "zettel": "PETROGRAD, 1917"
+    }
+   ],
+   "hinweis": [
+    "RAT DER VOLKSKOMMISSARE, 1920",
+    84,
+    60
+   ]
+  },
+  {
+   "id": "drei",
+   "type": "photo",
+   "at": "s:25.18",
+   "img": "rede",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.18
+    ]
+   ],
+   "shade": "voll",
+   "texts": [
+    {
+     "lines": [
+      "ARMENIEN"
+     ],
+     "w": 1500,
+     "h": 200,
+     "x": 80,
+     "y": 220,
+     "von": "a",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "GEORGIEN"
+     ],
+     "w": 1500,
+     "h": 200,
+     "x": 80,
+     "y": 480,
+     "von": "b",
+     "color": "weiss"
+    },
+    {
+     "lines": [
+      "ASERBAIDSCHAN"
+     ],
+     "w": 1500,
+     "h": 200,
+     "x": 80,
+     "y": 740,
+     "von": "c",
+     "color": "akzent"
+    }
+   ],
+   "cues": {
+    "a": "w:Armenien,",
+    "b": "w:Georgien",
+    "c": "w:Aserbaidschan."
+   },
+   "cuts": [
+    {
+     "at": "w:gehörten",
+     "cam": [
+      [
+       0.5,
+       0.5,
+       1
+      ],
+      [
+       0.5,
+       0.5,
+       1.07
+      ]
+     ],
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
+    },
+    {
+     "at": "w:Georgien",
      "cam": [
       [
        0.5,
@@ -1494,107 +1526,71 @@
        1.37
       ]
      ],
-     "img": "boegen"
+     "img": "rat",
+     "zettel": "RAT DER VOLKSKOMMISSARE, 1920"
     },
     {
-     "at": "w:retten.",
+     "at": "w:Aserbaidschan.",
      "cam": [
       [
-       0.68,
-       0.58,
-       1.45
+       0.5,
+       0.45,
+       1.2
       ],
       [
-       0.68,
-       0.58,
-       1.52
+       0.5,
+       0.45,
+       1.27
       ]
-     ]
+     ],
+     "img": "putilov",
+     "zettel": "PUTILOW-WERK, PETROGRAD 1917"
     }
+   ],
+   "hinweis": [
+    "LENIN VOR DEM BOLSCHOI-THEATER, 1920",
+    84,
+    60
    ]
   },
   {
-   "id": "ringsum",
+   "id": "union",
    "type": "photo",
-   "at": "s:27.05",
-   "img": "ruine",
+   "at": "s:29.0",
+   "img": "deckel",
    "glitch": true,
    "cam": [
     [
      0.5,
-     0.55,
-     1
+     0.66,
+     1.35
     ],
     [
      0.5,
-     0.52,
-     1.08
+     0.66,
+     1.45
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "HÄUSER BRENNEN"
+      "UNION DER",
+      "SOZIALISTISCHEN",
+      "SOWJETREPUBLIKEN"
      ],
      "w": 1600,
      "pos": "u",
      "color": "weiss",
-     "bis": "k"
-    },
-    {
-     "lines": [
-      "DIE KUPPEL BLEIBT"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "akzent",
-     "von": "k"
+     "von": "u"
     }
    ],
-   "hinweis": [
-    "LONDON, 1940",
-    84,
-    60
-   ],
    "cues": {
-    "k": "w:blieb"
+    "u": "w:Union"
    },
    "cuts": [
     {
-     "at": "w:Häuser",
-     "cam": [
-      [
-       0.6,
-       0.5,
-       1.1
-      ],
-      [
-       0.6,
-       0.5,
-       1.17
-      ]
-     ],
-     "img": "turm"
-    },
-    {
-     "at": "w:abbrannten,",
-     "cam": [
-      [
-       0.3,
-       0.55,
-       1.45
-      ],
-      [
-       0.3,
-       0.55,
-       1.52
-      ]
-     ],
-     "img": "feuer"
-    },
-    {
-     "at": "w:blieb",
+     "at": "w:gründeten",
      "cam": [
       [
        0.5,
@@ -1607,138 +1603,134 @@
        1.07
       ]
      ],
-     "img": "rauch"
+     "img": "duo",
+     "zettel": "LENIN UND STALIN, 1922"
     },
     {
-     "at": "w:Kuppel",
-     "cam": [
-      [
-       0.54,
-       0.18,
-       1.6
-      ],
-      [
-       0.54,
-       0.18,
-       1.67
-      ]
-     ]
-    },
-    {
-     "at": "w:sichtbar.",
-     "cam": [
-      [
-       0.55,
-       0.34,
-       1
-      ],
-      [
-       0.55,
-       0.34,
-       1.07
-      ]
-     ],
-     "img": "boegen"
-    }
-   ]
-  },
-  {
-   "id": "mason",
-   "type": "photo",
-   "at": "s:31.5",
-   "img": "spaeher",
-   "glitch": true,
-   "cam": [
-    [
-     0.5,
-     0.45,
-     1
-    ],
-    [
-     0.5,
-     0.42,
-     1.08
-    ]
-   ],
-   "shade": "unten",
-   "texts": [
-    {
-     "lines": [
-      "HERBERT MASON"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "weiss",
-     "bis": "e"
-    },
-    {
-     "lines": [
-      "EIN FOTO BLEIBT"
-     ],
-     "w": 1600,
-     "pos": "u",
-     "color": "akzent",
-     "von": "e"
-    }
-   ],
-   "hinweis": [
-    "ANDERE AUFNAHME – MASONS FOTO IST NOCH GESCHÜTZT",
-    84,
-    60
-   ],
-   "cues": {
-    "e": "w:diesen"
-   },
-   "cuts": [
-    {
-     "at": "w:namens",
-     "cam": [
-      [
-       0.73,
-       0.3,
-       1.8
-      ],
-      [
-       0.73,
-       0.3,
-       1.87
-      ]
-     ]
-    },
-    {
-     "at": "w:Mason",
+     "at": "w:Union",
      "cam": [
       [
        0.5,
-       0.5,
+       0.45,
        1
       ],
       [
        0.5,
-       0.5,
+       0.45,
        1.07
       ]
      ],
-     "img": "turm"
+     "img": "rede",
+     "zettel": "LENIN VOR DEM BOLSCHOI-THEATER, 1920"
     },
     {
-     "at": "w:diesen",
+     "at": "w:Sozialistischen",
      "cam": [
       [
-       0.39,
        0.5,
+       0.15,
        1.7
       ],
       [
-       0.39,
        0.5,
+       0.15,
        1.77
       ]
      ],
-     "img": "spaeher"
+     "img": "deckel",
+     "zettel": "DEKLARATION ÜBER DIE UdSSR, 1922"
     },
     {
-     "at": "w:Ewigkeit",
+     "at": "w:Sowjetrepubliken.",
+     "cam": [
+      [
+       0.5,
+       0.5,
+       1.05
+      ],
+      [
+       0.5,
+       0.5,
+       1.12
+      ]
+     ],
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
+    }
+   ],
+   "hinweis": [
+    "DEKLARATION ÜBER DIE UdSSR, 1922",
+    84,
+    60
+   ]
+  },
+  {
+   "id": "fuenfzehn",
+   "type": "photo",
+   "at": "s:33.26",
+   "img": "stalin",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1
+    ],
+    [
+     0.5,
+     0.28,
+     1.08
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "AUS 4 …"
+     ],
+     "w": 1600,
+     "pos": "u",
+     "color": "weiss",
+     "bis": "f"
+    },
+    {
+     "lines": [
+      "WURDEN 15"
+     ],
+     "w": 1600,
+     "pos": "u",
+     "color": "akzent",
+     "von": "f"
+    }
+   ],
+   "hinweis": [
+    "JOSEF STALIN, 1922",
+    84,
+    60
+   ],
+   "cues": {
+    "f": "w:wurden"
+   },
+   "cuts": [
+    {
+     "at": "w:Gründungsrepubliken",
+     "cam": [
+      [
+       0.5,
+       0.45,
+       1
+      ],
+      [
+       0.5,
+       0.45,
+       1.07
+      ]
+     ],
+     "img": "rat",
+     "zettel": "RAT DER VOLKSKOMMISSARE, 1920"
+    },
+    {
+     "at": "w:fünfzehn.",
      "cam": [
       [
        0.5,
@@ -1751,120 +1743,243 @@
        1.07
       ]
      ],
-     "img": "feuer"
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
     }
    ]
   },
   {
-   "id": "symbol",
+   "id": "jahrzehnte",
    "type": "photo",
-   "at": "s:36.4",
-   "img": "rauch",
+   "at": "s:36.63",
+   "img": "lenin",
    "glitch": true,
    "cam": [
     [
      0.5,
-     0.27,
+     0.3,
      1
     ],
     [
      0.5,
-     0.25,
-     1.12
+     0.28,
+     1.08
     ]
    ],
    "shade": "unten",
    "texts": [
     {
      "lines": [
-      "EIN SYMBOL"
+      "FAST 70 JAHRE"
      ],
      "w": 1600,
      "pos": "u",
      "color": "weiss",
-     "bis": "d"
+     "bis": "w"
     },
     {
      "lines": [
-      "DURCHHALTEN"
+      "WELTPOLITIK"
      ],
      "w": 1600,
      "pos": "u",
      "color": "akzent",
-     "von": "d"
+     "von": "w"
     }
    ],
    "hinweis": [
-    "JAHRESWECHSEL 1940/41",
+    "WLADIMIR LENIN, 1920",
     84,
     60
    ],
    "cues": {
-    "d": "w:britischen"
+    "w": "w:prägte"
    },
    "cuts": [
     {
-     "at": "w:Symbol",
+     "at": "w:sieben",
      "cam": [
       [
-       0.55,
-       0.33,
-       1.15
+       0.62,
+       0.3,
+       1
       ],
       [
-       0.55,
-       0.33,
-       1.22
+       0.62,
+       0.3,
+       1.07
       ]
      ],
-     "img": "boegen"
+     "img": "duo",
+     "zettel": "LENIN UND STALIN, 1922"
     },
     {
-     "at": "w:britischen",
-     "cam": [
-      [
-       0.54,
-       0.22,
-       1.35
-      ],
-      [
-       0.54,
-       0.22,
-       1.47
-      ]
-     ]
-    },
-    {
-     "at": "w:Durchhaltewillens.",
+     "at": "w:lang",
      "cam": [
       [
        0.5,
-       0.33,
-       1.25
-      ],
-      [
-       0.5,
-       0.33,
-       1.32
-      ]
-     ],
-     "img": "boegen"
-    },
-    {
-     "at": "b:100",
-     "cam": [
-      [
-       0.5,
-       0.27,
+       0.45,
        1
       ],
       [
        0.5,
-       0.27,
-       1.1
+       0.45,
+       1.07
       ]
      ],
-     "img": "rauch"
+     "img": "parade",
+     "zettel": "ROTE ARMEE IN MOSKAU, 1922"
+    },
+    {
+     "at": "w:dieser",
+     "cam": [
+      [
+       0.3,
+       0.3,
+       1
+      ],
+      [
+       0.3,
+       0.3,
+       1.07
+      ]
+     ],
+     "img": "stalin",
+     "zettel": "JOSEF STALIN, 1922"
+    },
+    {
+     "at": "w:Weltpolitik.",
+     "cam": [
+      [
+       0.45,
+       0.5,
+       1
+      ],
+      [
+       0.45,
+       0.5,
+       1.07
+      ]
+     ],
+     "img": "senat91",
+     "zettel": "KREML, SOMMER 1991"
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "type": "photo",
+   "at": "s:40.62",
+   "img": "akte",
+   "glitch": true,
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1
+    ],
+    [
+     0.5,
+     0.34,
+     1.1
+    ]
+   ],
+   "shade": "unten",
+   "texts": [
+    {
+     "lines": [
+      "DEZEMBER 1991"
+     ],
+     "w": 1600,
+     "pos": "u",
+     "color": "weiss",
+     "bis": "v"
+    },
+    {
+     "lines": [
+      "VERSCHWUNDEN"
+     ],
+     "w": 1600,
+     "pos": "u",
+     "color": "akzent",
+     "von": "v"
+    }
+   ],
+   "hinweis": [
+    "AKTE ZUM EINHOLEN DER FLAGGE, 1991",
+    84,
+    60
+   ],
+   "cues": {
+    "v": "w:wieder"
+   },
+   "cuts": [
+    {
+     "at": "w:Dezember",
+     "cam": [
+      [
+       0.5,
+       0.2,
+       1.6
+      ],
+      [
+       0.5,
+       0.2,
+       1.67
+      ]
+     ],
+     "zettel": "AKTE ZUM EINHOLEN DER FLAGGE, 1991"
+    },
+    {
+     "at": "w:wieder",
+     "cam": [
+      [
+       0.4,
+       0.5,
+       1
+      ],
+      [
+       0.4,
+       0.5,
+       1.07
+      ]
+     ],
+     "img": "senat91",
+     "zettel": "KREML, SOMMER 1991"
+    },
+    {
+     "at": "w:verschwand.",
+     "cam": [
+      [
+       0.4,
+       0.6,
+       1.8
+      ],
+      [
+       0.4,
+       0.6,
+       1.87
+      ]
+     ],
+     "img": "senat91",
+     "zettel": "KREML, SOMMER 1991"
+    },
+    {
+     "at": "b:108",
+     "cam": [
+      [
+       0.45,
+       0.5,
+       1.15
+      ],
+      [
+       0.45,
+       0.5,
+       1.27
+      ]
+     ],
+     "img": "senat91",
+     "zettel": "KREML, SOMMER 1991"
     }
    ]
   }
@@ -1876,92 +1991,100 @@
   "klar": 5
  },
  "media": {
-  "rauch": {
-   "motiv": "St.-Pauls-Kathedrale im Rauch von Sprengungen",
-   "datum": "Jahreswechsel 1940/41",
-   "urheber": "Newspaper Enterprise Association",
+  "lenin": {
+   "motiv": "Wladimir Lenin",
+   "datum": "1920",
+   "urheber": "Pawel Schukow",
    "lizenz": "Public domain",
-   "h": 2130,
-   "w": 1500
-  },
-  "spaeher": {
-   "motiv": "Luftraumbeobachter auf einem Londoner Dach, hinten St. Paul’s",
-   "datum": "Zweiter Weltkrieg",
-   "urheber": "New York Times Paris Bureau, U.S. National Archives",
-   "lizenz": "Public domain",
-   "h": 1456,
-   "w": 1920
-  },
-  "feuer": {
-   "motiv": "Londoner Feuerwehr nach einem Luftangriff",
-   "datum": "1941",
-   "urheber": "New York Times Paris Bureau, U.S. National Archives",
-   "lizenz": "Public domain",
-   "h": 1500,
-   "w": 1920
-  },
-  "einsturz": {
-   "motiv": "Gemälde: Hauseinsturz in der Shoe Lane, London",
-   "datum": "Dezember 1940",
-   "urheber": "Leonard Rosoman, Imperial War Museums",
-   "lizenz": "Public domain",
-   "h": 1791,
-   "w": 1500
-  },
-  "bomber": {
-   "motiv": "Deutscher Bomber He 111 über London",
-   "datum": "7. September 1940",
-   "urheber": "Deutsche Luftwaffe, Imperial War Museums",
-   "lizenz": "Public domain",
-   "h": 1898,
-   "w": 1920
-  },
-  "wache": {
-   "motiv": "Einsatzzentrale der Brandwache in St. Paul’s",
-   "datum": "Zweiter Weltkrieg",
-   "urheber": "Imperial War Museums",
-   "lizenz": "Public domain",
-   "h": 1808,
+   "h": 1864,
    "w": 1400
   },
-  "boegen": {
-   "motiv": "St. Paul’s durch die Trümmer, nach dem Angriff vom 29. Dezember",
-   "datum": "1940/41",
-   "urheber": "Cecil Beaton, Imperial War Museums",
+  "stalin": {
+   "motiv": "Josef Stalin in Gorki",
+   "datum": "1922",
+   "urheber": "Maria Uljanowa",
    "lizenz": "Public domain",
-   "h": 1644,
-   "w": 1500
-  },
-  "ruine": {
-   "motiv": "Londonerinnen retten Habseligkeiten aus den Trümmern",
-   "datum": "1940",
-   "urheber": "Imperial War Museums",
-   "lizenz": "Public domain",
-   "h": 1878,
+   "h": 1838,
    "w": 1400
   },
-  "turm": {
-   "motiv": "Sprengung eines beschädigten Turms am Markt Smithfield",
-   "datum": "um 1941",
-   "urheber": "New York Times Paris Bureau, U.S. National Archives",
+  "duo": {
+   "motiv": "Lenin und Stalin in Gorki",
+   "datum": "September 1922",
+   "urheber": "Maria Uljanowa",
    "lizenz": "Public domain",
-   "h": 1754,
+   "h": 1606,
    "w": 1400
   },
-  "bus": {
-   "motiv": "Bus in einem Bombenkrater in Balham",
-   "datum": "Oktober 1940",
-   "urheber": "Imperial War Museums",
+  "deckel": {
+   "motiv": "Einband der Deklaration über die Bildung der UdSSR",
+   "datum": "1922",
+   "urheber": "Russisches Staatsarchiv",
    "lizenz": "Public domain",
-   "h": 1514,
+   "h": 1904,
+   "w": 1400
+  },
+  "demo": {
+   "motiv": "Friedensdemonstration in Petrograd",
+   "datum": "17. Dezember 1917",
+   "urheber": "Unbekannt",
+   "lizenz": "Public domain",
+   "h": 972,
    "w": 1920
+  },
+  "putilov": {
+   "motiv": "Versammlung im Putilow-Werk, Petrograd",
+   "datum": "1917",
+   "urheber": "Albert Rhys Williams",
+   "lizenz": "Public domain",
+   "h": 1271,
+   "w": 1920
+  },
+  "parade": {
+   "motiv": "Rote Armee in Moskau",
+   "datum": "1922",
+   "urheber": "Agence Meurisse",
+   "lizenz": "Public domain",
+   "h": 1413,
+   "w": 1920
+  },
+  "rat": {
+   "motiv": "Sitzung des Rats der Volkskommissare, Moskau",
+   "datum": "1920",
+   "urheber": "Unbekannt",
+   "lizenz": "Public domain",
+   "h": 1415,
+   "w": 1920
+  },
+  "rede": {
+   "motiv": "Lenin vor dem Bolschoi-Theater",
+   "datum": "5. Mai 1920",
+   "urheber": "Grigori Goldstein",
+   "lizenz": "Public domain",
+   "h": 1286,
+   "w": 1920
+  },
+  "senat91": {
+   "motiv": "Kreml, Senatspalast mit Flagge der UdSSR",
+   "datum": "Sommer 1991",
+   "urheber": "fdecomite",
+   "lizenz": "CC BY 2.0",
+   "h": 1466,
+   "w": 2200
+  },
+  "akte": {
+   "motiv": "Akte über das Einholen der Flagge der UdSSR",
+   "datum": "25.12.1991",
+   "urheber": "Kommandantur des Moskauer Kremls (amtliches Dokument)",
+   "lizenz": "Public domain",
+   "h": 2994,
+   "w": 2000
   },
   "titel": {
-   "motiv": "St.-Pauls-Kathedrale im Rauch von Sprengungen",
-   "datum": "Jahreswechsel 1940/41",
-   "urheber": "Newspaper Enterprise Association",
+   "motiv": "Wladimir Lenin",
+   "datum": "1920",
+   "urheber": "Pawel Schukow",
    "lizenz": "Public domain",
-   "h": 1704,
+   "h": 1836,
    "w": 1500
   }
  }

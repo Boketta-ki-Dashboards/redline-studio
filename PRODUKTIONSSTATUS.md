@@ -4,8 +4,8 @@ Branch `claude/exciting-goldberg-7cjlb2`. Fortsetzen: erste offene Zeile nehmen,
 
 | Folge | Thema | Ordner | Bilder | Text | Vertonung | Titelbild und Caption | Render | Nächster Schritt |
 |---|---|---|---|---|---|---|---|---|
-| 013 | London 29.12.1940 (45,9 s, Upload 29.12.) | episodes/013-london | da | fertig | fertig | fertig | fertig, geprüft: [Lauf](https://github.com/Boketta-ki-Dashboards/redline-studio/actions/runs/52523234412), Artefakt 18146066699 | hochladen (Auftraggeber) |
-| 014 | Gründung der Sowjetunion (45 s, Upload 30.12.) | | offen | Vorlage im Auftrag | offen | offen | offen | Bilder |
+| 013 | London 29.12.1940 (45,9 s, Upload 29.12.) | episodes/013-london | da | fertig | fertig | fertig | Schildchen berichtigt, rendert neu | Ergebnis prüfen |
+| 014 | Gründung der UdSSR (48,4 s, Upload 30.12.) | episodes/014-udssr | da | fertig | fertig (narration/take.mp3) | fertig | läuft | Ergebnis prüfen |
 | 015 | Saddam Hussein (45 s, Upload 30.12.) | | offen | Vorlage im Auftrag | offen | offen | offen | Bilder |
 | 016 | Ende der Tschechoslowakei (30 s, Upload 31.12.) | | offen | Vorlage im Auftrag | offen | offen | offen | Bilder |
 | 017 | Jelzin und Putin (45 s, Upload 31.12.) | | offen | Vorlage im Auftrag | offen | offen | offen | Bilder |

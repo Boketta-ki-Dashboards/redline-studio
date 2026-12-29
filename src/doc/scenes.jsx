@@ -6,7 +6,7 @@ import emblem from './emblem.json';
 export const src=(ep,k,cut)=>staticFile(`${ep.name}/media/${k}${cut?'.cut.webp':'.jpg'}`);
 const beat=ep=>3600/ep.beatmap.bpm;
 export const note={position:'absolute',left:84,bottom:34,fontFamily:MONO,fontWeight:500,fontSize:21,color:C.weiss,opacity:.75};
-const SH={unten:'linear-gradient(0deg,#0a0304f0 6%,#0a0304b8 34%,transparent 66%)',oben:'linear-gradient(0deg,#0a0304c0,transparent 14%),linear-gradient(180deg,#0a0304f0 8%,#0a0304b0 40%,transparent 64%)'};
+const SH={voll:'linear-gradient(90deg,#0a0304d8,#0a030488)',unten:'linear-gradient(0deg,#0a0304f0 6%,#0a0304b8 34%,transparent 66%)',oben:'linear-gradient(0deg,#0a0304c0,transparent 14%),linear-gradient(180deg,#0a0304f0 8%,#0a0304b0 40%,transparent 64%)'};
 export const Shade=({k})=><div style={{...fill,background:SH[k]||'linear-gradient(0deg,#0a0304b0,transparent 20%)'}}/>;
 // aktueller Schnitt innerhalb der Szene, samt Start und Laenge
 export function take(s,f){let c=s,a=0,n=s.frames;s.cuts.forEach((q,i)=>{if(f>=q.f){c={...s,...q};a=q.f;}else n=Math.min(n,q.f);});return {...c,a,p:(f-a)/Math.max(1,n-a)};}

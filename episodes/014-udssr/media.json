@@ -1,0 +1,214 @@
+{
+ "lenin": {
+  "motiv": "Wladimir Lenin",
+  "datum": "1920",
+  "urheber": "Pawel Schukow",
+  "urheberOriginal": "Pavel Semyonovich Zhukov (1870-1942)",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Lenin_1920_(cropped).jpg",
+  "datei": "Lenin 1920 (cropped).jpg",
+  "credit": "",
+  "file": "lenin",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1400,
+   "local": 0.3
+  }
+ },
+ "stalin": {
+  "motiv": "Josef Stalin in Gorki",
+  "datum": "1922",
+  "urheber": "Maria Uljanowa",
+  "urheberOriginal": "Maria Ulyanova",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Stalin_Gorki_original_cropped.jpg",
+  "datei": "Stalin Gorki original cropped.jpg",
+  "credit": "Originally: RGASPI. F.393. OP.1. DOC.325. Digital: В.И. Ленин и И.В. Сталин в Горках.",
+  "file": "stalin",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1400,
+   "local": 0.3
+  }
+ },
+ "duo": {
+  "motiv": "Lenin und Stalin in Gorki",
+  "datum": "September 1922",
+  "urheber": "Maria Uljanowa",
+  "urheberOriginal": "Maria Ulyanova",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Lenin_and_stalin_crop.jpg",
+  "datei": "Lenin and stalin crop.jpg",
+  "credit": "WWII database: Vladimir Lenin and Josef Stalin in Gorki, Library of Congress,LC-USZ62-111092",
+  "file": "duo",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1400,
+   "local": 0.3
+  }
+ },
+ "deckel": {
+  "motiv": "Einband der Deklaration über die Bildung der UdSSR",
+  "datum": "1922",
+  "urheber": "Russisches Staatsarchiv",
+  "urheberOriginal": "State Register of Unique Documents of the Archival Fund of the Russian Federation",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Cover_of_the_1922_Declaration_and_Treaty_on_the_Formation_of_the_USSR.jpg",
+  "datei": "Cover of the 1922 Declaration and Treaty on the Formation of the USSR.jpg",
+  "credit": "http://unikdoc.rusarchives.ru/0003-deklaraciya-i-dogovor-ob-obrazovanii-soyuza-sovetskih-socialisticheskih-respublik",
+  "file": "deckel",
+  "grade": {
+   "pal": "natur",
+   "contrast": 1.1,
+   "gamma": 0.85,
+   "width": 1400
+  }
+ },
+ "demo": {
+  "motiv": "Friedensdemonstration in Petrograd",
+  "datum": "17. Dezember 1917",
+  "urheber": "Unbekannt",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Manifestaci%C3%B3n-petrogrado-diciembre-1917--russianbolshevik00rossuoft.png",
+  "datei": "Manifestación-petrogrado-diciembre-1917--russianbolshevik00rossuoft.png",
+  "credit": "Ross, Edward Alsworth: The Russian Bolshevik revolution (1921) https://archive.org/details/russianbolshevik00rossuoft",
+  "file": "demo",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1920
+  }
+ },
+ "putilov": {
+  "motiv": "Versammlung im Putilow-Werk, Petrograd",
+  "datum": "1917",
+  "urheber": "Albert Rhys Williams",
+  "urheberOriginal": "Williams, Albert Rhys, 1883-1962",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Reuni%C3%B3nPol%C3%ADticaEnLaF%C3%A1bricaPutilov--throughrussianre00willuoft.jpg",
+  "datei": "ReuniónPolíticaEnLaFábricaPutilov--throughrussianre00willuoft.jpg",
+  "credit": "https://archive.org/details/throughrussianre00willuoft",
+  "file": "putilov",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.45,
+   "gamma": 1.25,
+   "width": 1920
+  }
+ },
+ "parade": {
+  "motiv": "Rote Armee in Moskau",
+  "datum": "1922",
+  "urheber": "Agence Meurisse",
+  "urheberOriginal": "Agence de presse Meurisse. Agence photographique",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:DesfileDeInfanter%C3%ADaDelEj%C3%A9rcitoRojoEnMosc%C3%BA1922.jpeg",
+  "datei": "DesfileDeInfanteríaDelEjércitoRojoEnMoscú1922.jpeg",
+  "credit": "Bibliothèque nationale de France",
+  "file": "parade",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.35,
+   "gamma": 1.1,
+   "width": 1920
+  }
+ },
+ "rat": {
+  "motiv": "Sitzung des Rats der Volkskommissare, Moskau",
+  "datum": "1920",
+  "urheber": "Unbekannt",
+  "urheberOriginal": "Unknown photographer",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Council_of_People%27s_Commissars_of_Soviet_Russia_in_1920.jpg",
+  "datei": "Council of People's Commissars of Soviet Russia in 1920.jpg",
+  "credit": "This file comes from Gallica Digital Library and is available under the digital ID bpt6k6295872z/f12",
+  "file": "rat",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1920
+  }
+ },
+ "rede": {
+  "motiv": "Lenin vor dem Bolschoi-Theater",
+  "datum": "5. Mai 1920",
+  "urheber": "Grigori Goldstein",
+  "urheberOriginal": "Grigory Petrovich Goldstein",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:After_Lenin_Speech_1920.jpg",
+  "datei": "After Lenin Speech 1920.jpg",
+  "credit": "http://www.scalarchives.it/web/dettaglio_immagine_adv.asp?idImmagine=B007454&posizione=5&numImmagini=130&prmset=on&SC_PROV=COLL&IdCollection=88516&SC_Lang=eng&Sort=5",
+  "file": "rede",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1920
+  }
+ },
+ "senat91": {
+  "motiv": "Kreml, Senatspalast mit Flagge der UdSSR",
+  "datum": "Sommer 1991",
+  "urheber": "fdecomite",
+  "urheberOriginal": "fdecomite",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3ACCCP_1991_%284377694817%29.jpg",
+  "datei": "CCCP 1991 (4377694817).jpg",
+  "credit": "CCCP 1991 Uploaded by tm"
+ },
+ "akte": {
+  "motiv": "Akte über das Einholen der Flagge der UdSSR",
+  "datum": "25.12.1991",
+  "urheber": "Kommandantur des Moskauer Kremls (amtliches Dokument)",
+  "urheberOriginal": "Официальный документ",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File%3A%D0%90%D0%BA%D1%82_%D1%81%D0%BF%D1%83%D1%81%D0%BA%D0%B0_%D1%84%D0%BB%D0%B0%D0%B3%D0%B0_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%BD%D0%B0%D0%B4_%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D0%B5%D0%BC_%D0%B8_%D0%BF%D0%BE%D0%B4%D0%BD%D1%8F%D1%82%D0%B8%D0%B8_%D1%84%D0%BB%D0%B0%D0%B3%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_25_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2021_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+  "datei": "Акт спуска флага СССР над Кремлем и поднятии флага России 25 декабря 2021 года.jpg",
+  "credit": "Историк. - 2021. - № 12 (84). - С. 72."
+ },
+ "titel": {
+  "motiv": "Wladimir Lenin",
+  "datum": "1920",
+  "urheber": "Pawel Schukow",
+  "urheberOriginal": "Pavel Semyonovich Zhukov (1870-1942)",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Lenin_1920_(cropped).jpg",
+  "datei": "Lenin 1920 (cropped).jpg",
+  "credit": "",
+  "w": 1500,
+  "h": 1836
+ }
+}

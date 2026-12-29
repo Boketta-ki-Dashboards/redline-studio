@@ -1,0 +1,501 @@
+{
+ "sentences": [
+  {
+   "text": "Die Ukraine hat die Sowjetunion mitgegründet.",
+   "t": 0.12,
+   "e": 3.045,
+   "beat": 0.29
+  },
+  {
+   "text": "Heute vor 104 Jahren entstand in Moskau ein Staat, der die Welt verändern sollte.",
+   "t": 3.165,
+   "e": 8.29,
+   "beat": 7.65
+  },
+  {
+   "text": "Nach der Revolution und einem blutigen Bürgerkrieg hatten die Bolschewiki ihre Macht gefestigt.",
+   "t": 8.49,
+   "e": 14.005,
+   "beat": 20.52
+  },
+  {
+   "text": "Am 30. Dezember 1922 schlossen sich vier Sowjetrepubliken zusammen.",
+   "t": 14.205,
+   "e": 19.755,
+   "beat": 34.33
+  },
+  {
+   "text": "Russland, die Ukraine, Belarus und die Transkaukasische Föderation.",
+   "t": 19.955,
+   "e": 25.04,
+   "beat": 48.23
+  },
+  {
+   "text": "Zu ihr gehörten Armenien, Georgien und Aserbaidschan.",
+   "t": 25.24,
+   "e": 28.875,
+   "beat": 61.01
+  },
+  {
+   "text": "Gemeinsam gründeten sie die Union der Sozialistischen Sowjetrepubliken.",
+   "t": 29.075,
+   "e": 33.125,
+   "beat": 70.27
+  },
+  {
+   "text": "Aus vier Gründungsrepubliken wurden später fünfzehn.",
+   "t": 33.325,
+   "e": 36.51,
+   "beat": 80.55
+  },
+  {
+   "text": "Fast sieben Jahrzehnte lang prägte dieser Staat die Weltpolitik.",
+   "t": 36.71,
+   "e": 40.5,
+   "beat": 88.73
+  },
+  {
+   "text": "Bis er im Dezember 1991 wieder verschwand.",
+   "t": 40.7,
+   "e": 44.34,
+   "beat": 98.37
+  }
+ ],
+ "words": [
+  {
+   "w": "Die",
+   "t": 0.12,
+   "e": 0.28
+  },
+  {
+   "w": "Ukraine",
+   "t": 0.32,
+   "e": 0.84
+  },
+  {
+   "w": "hat",
+   "t": 1.0,
+   "e": 1.16
+  },
+  {
+   "w": "die",
+   "t": 1.2,
+   "e": 1.24
+  },
+  {
+   "w": "Sowjetunion",
+   "t": 1.32,
+   "e": 2.12
+  },
+  {
+   "w": "mitgegründet.",
+   "t": 2.24,
+   "e": 3.045
+  },
+  {
+   "w": "Heute",
+   "t": 3.165,
+   "e": 3.505
+  },
+  {
+   "w": "vor",
+   "t": 3.585,
+   "e": 3.745
+  },
+  {
+   "w": "hundertvier",
+   "t": 3.825,
+   "e": 4.385
+  },
+  {
+   "w": "Jahren",
+   "t": 4.465,
+   "e": 4.865
+  },
+  {
+   "w": "entstand",
+   "t": 5.025,
+   "e": 5.425
+  },
+  {
+   "w": "in",
+   "t": 5.505,
+   "e": 5.585
+  },
+  {
+   "w": "Moskau",
+   "t": 5.705,
+   "e": 5.985
+  },
+  {
+   "w": "ein",
+   "t": 6.065,
+   "e": 6.145
+  },
+  {
+   "w": "Staat,",
+   "t": 6.225,
+   "e": 6.785
+  },
+  {
+   "w": "der",
+   "t": 6.825,
+   "e": 6.865
+  },
+  {
+   "w": "die",
+   "t": 6.945,
+   "e": 7.025
+  },
+  {
+   "w": "Welt",
+   "t": 7.105,
+   "e": 7.345
+  },
+  {
+   "w": "verändern",
+   "t": 7.425,
+   "e": 7.785
+  },
+  {
+   "w": "sollte.",
+   "t": 7.825,
+   "e": 8.29
+  },
+  {
+   "w": "Nach",
+   "t": 8.49,
+   "e": 8.68
+  },
+  {
+   "w": "der",
+   "t": 8.76,
+   "e": 8.84
+  },
+  {
+   "w": "Revolution",
+   "t": 8.92,
+   "e": 9.64
+  },
+  {
+   "w": "und",
+   "t": 9.72,
+   "e": 9.8
+  },
+  {
+   "w": "einem",
+   "t": 9.84,
+   "e": 10.04
+  },
+  {
+   "w": "blutigen",
+   "t": 10.12,
+   "e": 10.52
+  },
+  {
+   "w": "Bürgerkrieg",
+   "t": 10.6,
+   "e": 11.24
+  },
+  {
+   "w": "hatten",
+   "t": 11.56,
+   "e": 11.8
+  },
+  {
+   "w": "die",
+   "t": 11.84,
+   "e": 11.88
+  },
+  {
+   "w": "Bolschewiki",
+   "t": 11.96,
+   "e": 12.68
+  },
+  {
+   "w": "ihre",
+   "t": 12.72,
+   "e": 12.92
+  },
+  {
+   "w": "Macht",
+   "t": 13.0,
+   "e": 13.24
+  },
+  {
+   "w": "gefestigt.",
+   "t": 13.32,
+   "e": 14.005
+  },
+  {
+   "w": "Am",
+   "t": 14.205,
+   "e": 14.345
+  },
+  {
+   "w": "dreißigsten",
+   "t": 14.425,
+   "e": 14.905
+  },
+  {
+   "w": "Dezember",
+   "t": 14.985,
+   "e": 15.545
+  },
+  {
+   "w": "neunzehnhundertzweiundzwanzig",
+   "t": 15.625,
+   "e": 17.185
+  },
+  {
+   "w": "schlossen",
+   "t": 17.385,
+   "e": 17.625
+  },
+  {
+   "w": "sich",
+   "t": 17.705,
+   "e": 17.865
+  },
+  {
+   "w": "vier",
+   "t": 18.025,
+   "e": 18.185
+  },
+  {
+   "w": "Sowjetrepubliken",
+   "t": 18.265,
+   "e": 19.145
+  },
+  {
+   "w": "zusammen.",
+   "t": 19.225,
+   "e": 19.755
+  },
+  {
+   "w": "Russland,",
+   "t": 19.955,
+   "e": 20.755
+  },
+  {
+   "w": "die",
+   "t": 20.795,
+   "e": 20.835
+  },
+  {
+   "w": "Ukraine,",
+   "t": 20.915,
+   "e": 21.875
+  },
+  {
+   "w": "Belarus",
+   "t": 21.995,
+   "e": 22.515
+  },
+  {
+   "w": "und",
+   "t": 22.835,
+   "e": 22.995
+  },
+  {
+   "w": "die",
+   "t": 23.075,
+   "e": 23.235
+  },
+  {
+   "w": "Transkaukasische",
+   "t": 23.395,
+   "e": 24.195
+  },
+  {
+   "w": "Föderation.",
+   "t": 24.275,
+   "e": 25.04
+  },
+  {
+   "w": "Zu",
+   "t": 25.24,
+   "e": 25.4
+  },
+  {
+   "w": "ihr",
+   "t": 25.48,
+   "e": 25.64
+  },
+  {
+   "w": "gehörten",
+   "t": 25.72,
+   "e": 26.12
+  },
+  {
+   "w": "Armenien,",
+   "t": 26.2,
+   "e": 27.0
+  },
+  {
+   "w": "Georgien",
+   "t": 27.08,
+   "e": 27.64
+  },
+  {
+   "w": "und",
+   "t": 27.8,
+   "e": 27.96
+  },
+  {
+   "w": "Aserbaidschan.",
+   "t": 28.04,
+   "e": 28.875
+  },
+  {
+   "w": "Gemeinsam",
+   "t": 29.075,
+   "e": 29.655
+  },
+  {
+   "w": "gründeten",
+   "t": 29.735,
+   "e": 30.215
+  },
+  {
+   "w": "sie",
+   "t": 30.295,
+   "e": 30.375
+  },
+  {
+   "w": "die",
+   "t": 30.455,
+   "e": 30.535
+  },
+  {
+   "w": "Union",
+   "t": 30.615,
+   "e": 31.015
+  },
+  {
+   "w": "der",
+   "t": 31.095,
+   "e": 31.175
+  },
+  {
+   "w": "Sozialistischen",
+   "t": 31.255,
+   "e": 31.975
+  },
+  {
+   "w": "Sowjetrepubliken.",
+   "t": 32.055,
+   "e": 33.125
+  },
+  {
+   "w": "Aus",
+   "t": 33.325,
+   "e": 33.525
+  },
+  {
+   "w": "vier",
+   "t": 33.605,
+   "e": 33.845
+  },
+  {
+   "w": "Gründungsrepubliken",
+   "t": 33.885,
+   "e": 34.885
+  },
+  {
+   "w": "wurden",
+   "t": 35.045,
+   "e": 35.285
+  },
+  {
+   "w": "später",
+   "t": 35.365,
+   "e": 35.685
+  },
+  {
+   "w": "fünfzehn.",
+   "t": 35.845,
+   "e": 36.51
+  },
+  {
+   "w": "Fast",
+   "t": 36.71,
+   "e": 37.06
+  },
+  {
+   "w": "sieben",
+   "t": 37.14,
+   "e": 37.38
+  },
+  {
+   "w": "Jahrzehnte",
+   "t": 37.46,
+   "e": 38.02
+  },
+  {
+   "w": "lang",
+   "t": 38.14,
+   "e": 38.26
+  },
+  {
+   "w": "prägte",
+   "t": 38.34,
+   "e": 38.74
+  },
+  {
+   "w": "dieser",
+   "t": 38.82,
+   "e": 38.98
+  },
+  {
+   "w": "Staat",
+   "t": 39.06,
+   "e": 39.38
+  },
+  {
+   "w": "die",
+   "t": 39.46,
+   "e": 39.62
+  },
+  {
+   "w": "Weltpolitik.",
+   "t": 39.7,
+   "e": 40.5
+  },
+  {
+   "w": "Bis",
+   "t": 40.7,
+   "e": 40.895
+  },
+  {
+   "w": "er",
+   "t": 40.975,
+   "e": 41.055
+  },
+  {
+   "w": "im",
+   "t": 41.135,
+   "e": 41.215
+  },
+  {
+   "w": "Dezember",
+   "t": 41.335,
+   "e": 41.775
+  },
+  {
+   "w": "neunzehnhunderteinundneunzig",
+   "t": 41.855,
+   "e": 43.215
+  },
+  {
+   "w": "wieder",
+   "t": 43.455,
+   "e": 43.695
+  },
+  {
+   "w": "verschwand.",
+   "t": 43.815,
+   "e": 44.34
+  }
+ ]
+}
