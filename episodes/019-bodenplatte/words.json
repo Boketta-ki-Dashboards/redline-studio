@@ -1,0 +1,541 @@
+{
+ "sentences": [
+  {
+   "text": "An Neujahr griffen Hunderte deutsche Jäger an.",
+   "t": 0.02,
+   "e": 2.775,
+   "beat": 0.05
+  },
+  {
+   "text": "Heute vor 82 Jahren begann Unternehmen Bodenplatte.",
+   "t": 2.795,
+   "e": 6.68,
+   "beat": 6.76
+  },
+  {
+   "text": "Am ersten Januar 1945 startete die Luftwaffe einen gewaltigen Überraschungsangriff.",
+   "t": 6.83,
+   "e": 13.075,
+   "beat": 16.51
+  },
+  {
+   "text": "Das Ziel waren alliierte Flugplätze in Westeuropa.",
+   "t": 13.225,
+   "e": 16.355,
+   "beat": 31.96
+  },
+  {
+   "text": "In Eindhoven wurden zahlreiche Maschinen bereits am Boden zerstört oder beschädigt.",
+   "t": 16.505,
+   "e": 21.3,
+   "beat": 39.89
+  },
+  {
+   "text": "Doch der Angriff wurde für Deutschland selbst zur Katastrophe.",
+   "t": 21.6,
+   "e": 24.765,
+   "beat": 52.21
+  },
+  {
+   "text": "Die Luftwaffe verlor Hunderte Flugzeuge und zahlreiche erfahrene Piloten.",
+   "t": 24.915,
+   "e": 29.45,
+   "beat": 60.22
+  },
+  {
+   "text": "Jahrzehnte später traf ein Kanadier aus Eindhoven einen Piloten der Luftwaffe, der damals ebenfalls dort war.",
+   "t": 29.8,
+   "e": 36.305,
+   "beat": 72.03
+  },
+  {
+   "text": "Die ehemaligen Gegner wurden Freunde.",
+   "t": 36.555,
+   "e": 38.99,
+   "beat": 88.35
+  },
+  {
+   "text": "Und telefonierten von da an jedes Jahr am ersten Januar um neun Uhr fünfzehn.",
+   "t": 39.19,
+   "e": 44.495,
+   "beat": 94.72
+  }
+ ],
+ "words": [
+  {
+   "w": "An",
+   "t": 0.02,
+   "e": 0.18
+  },
+  {
+   "w": "Neujahr",
+   "t": 0.26,
+   "e": 0.66
+  },
+  {
+   "w": "griffen",
+   "t": 0.74,
+   "e": 1.14
+  },
+  {
+   "w": "Hunderte",
+   "t": 1.18,
+   "e": 1.62
+  },
+  {
+   "w": "deutsche",
+   "t": 1.7,
+   "e": 2.02
+  },
+  {
+   "w": "Jäger",
+   "t": 2.1,
+   "e": 2.42
+  },
+  {
+   "w": "an.",
+   "t": 2.5,
+   "e": 2.775
+  },
+  {
+   "w": "Heute",
+   "t": 2.795,
+   "e": 3.07
+  },
+  {
+   "w": "vor",
+   "t": 3.15,
+   "e": 3.39
+  },
+  {
+   "w": "zweiundachtzig",
+   "t": 3.43,
+   "e": 4.11
+  },
+  {
+   "w": "Jahren",
+   "t": 4.19,
+   "e": 4.59
+  },
+  {
+   "w": "begann",
+   "t": 4.75,
+   "e": 5.07
+  },
+  {
+   "w": "Unternehmen",
+   "t": 5.15,
+   "e": 5.71
+  },
+  {
+   "w": "Bodenplatte.",
+   "t": 5.87,
+   "e": 6.68
+  },
+  {
+   "w": "Am",
+   "t": 6.83,
+   "e": 6.97
+  },
+  {
+   "w": "ersten",
+   "t": 7.05,
+   "e": 7.29
+  },
+  {
+   "w": "Januar",
+   "t": 7.45,
+   "e": 7.85
+  },
+  {
+   "w": "neunzehnhundertfünfundvierzig",
+   "t": 7.93,
+   "e": 9.37
+  },
+  {
+   "w": "startete",
+   "t": 9.69,
+   "e": 10.17
+  },
+  {
+   "w": "die",
+   "t": 10.21,
+   "e": 10.25
+  },
+  {
+   "w": "Luftwaffe",
+   "t": 10.33,
+   "e": 10.89
+  },
+  {
+   "w": "einen",
+   "t": 10.97,
+   "e": 11.21
+  },
+  {
+   "w": "gewaltigen",
+   "t": 11.33,
+   "e": 11.85
+  },
+  {
+   "w": "Überraschungsangriff.",
+   "t": 11.93,
+   "e": 13.075
+  },
+  {
+   "w": "Das",
+   "t": 13.225,
+   "e": 13.35
+  },
+  {
+   "w": "Ziel",
+   "t": 13.51,
+   "e": 13.75
+  },
+  {
+   "w": "waren",
+   "t": 13.91,
+   "e": 14.15
+  },
+  {
+   "w": "alliierte",
+   "t": 14.23,
+   "e": 14.71
+  },
+  {
+   "w": "Flugplätze",
+   "t": 14.79,
+   "e": 15.35
+  },
+  {
+   "w": "in",
+   "t": 15.43,
+   "e": 15.51
+  },
+  {
+   "w": "Westeuropa.",
+   "t": 15.55,
+   "e": 16.355
+  },
+  {
+   "w": "In",
+   "t": 16.505,
+   "e": 16.625
+  },
+  {
+   "w": "Eindhoven",
+   "t": 16.705,
+   "e": 17.265
+  },
+  {
+   "w": "wurden",
+   "t": 17.345,
+   "e": 17.665
+  },
+  {
+   "w": "zahlreiche",
+   "t": 17.825,
+   "e": 18.225
+  },
+  {
+   "w": "Maschinen",
+   "t": 18.305,
+   "e": 18.785
+  },
+  {
+   "w": "bereits",
+   "t": 18.865,
+   "e": 19.185
+  },
+  {
+   "w": "am",
+   "t": 19.265,
+   "e": 19.345
+  },
+  {
+   "w": "Boden",
+   "t": 19.385,
+   "e": 19.665
+  },
+  {
+   "w": "zerstört",
+   "t": 19.785,
+   "e": 20.305
+  },
+  {
+   "w": "oder",
+   "t": 20.385,
+   "e": 20.545
+  },
+  {
+   "w": "beschädigt.",
+   "t": 20.625,
+   "e": 21.3
+  },
+  {
+   "w": "Doch",
+   "t": 21.6,
+   "e": 21.695
+  },
+  {
+   "w": "der",
+   "t": 21.775,
+   "e": 21.855
+  },
+  {
+   "w": "Angriff",
+   "t": 21.935,
+   "e": 22.415
+  },
+  {
+   "w": "wurde",
+   "t": 22.495,
+   "e": 22.655
+  },
+  {
+   "w": "für",
+   "t": 22.735,
+   "e": 22.815
+  },
+  {
+   "w": "Deutschland",
+   "t": 22.895,
+   "e": 23.375
+  },
+  {
+   "w": "selbst",
+   "t": 23.455,
+   "e": 23.775
+  },
+  {
+   "w": "zur",
+   "t": 23.815,
+   "e": 23.935
+  },
+  {
+   "w": "Katastrophe.",
+   "t": 23.975,
+   "e": 24.765
+  },
+  {
+   "w": "Die",
+   "t": 24.915,
+   "e": 24.95
+  },
+  {
+   "w": "Luftwaffe",
+   "t": 25.03,
+   "e": 25.59
+  },
+  {
+   "w": "verlor",
+   "t": 25.67,
+   "e": 25.99
+  },
+  {
+   "w": "Hunderte",
+   "t": 26.07,
+   "e": 26.47
+  },
+  {
+   "w": "Flugzeuge",
+   "t": 26.55,
+   "e": 27.27
+  },
+  {
+   "w": "und",
+   "t": 27.43,
+   "e": 27.59
+  },
+  {
+   "w": "zahlreiche",
+   "t": 27.67,
+   "e": 28.23
+  },
+  {
+   "w": "erfahrene",
+   "t": 28.31,
+   "e": 28.79
+  },
+  {
+   "w": "Piloten.",
+   "t": 28.87,
+   "e": 29.45
+  },
+  {
+   "w": "Jahrzehnte",
+   "t": 29.8,
+   "e": 30.33
+  },
+  {
+   "w": "später",
+   "t": 30.41,
+   "e": 30.81
+  },
+  {
+   "w": "traf",
+   "t": 30.97,
+   "e": 31.21
+  },
+  {
+   "w": "ein",
+   "t": 31.29,
+   "e": 31.37
+  },
+  {
+   "w": "Kanadier",
+   "t": 31.45,
+   "e": 31.93
+  },
+  {
+   "w": "aus",
+   "t": 32.01,
+   "e": 32.17
+  },
+  {
+   "w": "Eindhoven",
+   "t": 32.25,
+   "e": 32.81
+  },
+  {
+   "w": "einen",
+   "t": 32.89,
+   "e": 33.13
+  },
+  {
+   "w": "Piloten",
+   "t": 33.17,
+   "e": 33.61
+  },
+  {
+   "w": "der",
+   "t": 33.65,
+   "e": 33.69
+  },
+  {
+   "w": "Luftwaffe,",
+   "t": 33.77,
+   "e": 34.57
+  },
+  {
+   "w": "der",
+   "t": 34.65,
+   "e": 34.73
+  },
+  {
+   "w": "damals",
+   "t": 34.81,
+   "e": 35.21
+  },
+  {
+   "w": "ebenfalls",
+   "t": 35.29,
+   "e": 35.77
+  },
+  {
+   "w": "dort",
+   "t": 35.81,
+   "e": 36.01
+  },
+  {
+   "w": "war.",
+   "t": 36.13,
+   "e": 36.305
+  },
+  {
+   "w": "Die",
+   "t": 36.555,
+   "e": 36.715
+  },
+  {
+   "w": "ehemaligen",
+   "t": 36.795,
+   "e": 37.355
+  },
+  {
+   "w": "Gegner",
+   "t": 37.435,
+   "e": 37.915
+  },
+  {
+   "w": "wurden",
+   "t": 38.155,
+   "e": 38.395
+  },
+  {
+   "w": "Freunde.",
+   "t": 38.475,
+   "e": 38.99
+  },
+  {
+   "w": "Und",
+   "t": 39.19,
+   "e": 39.43
+  },
+  {
+   "w": "telefonierten",
+   "t": 39.75,
+   "e": 40.39
+  },
+  {
+   "w": "von",
+   "t": 40.47,
+   "e": 40.63
+  },
+  {
+   "w": "da",
+   "t": 40.75,
+   "e": 40.87
+  },
+  {
+   "w": "an",
+   "t": 40.99,
+   "e": 41.11
+  },
+  {
+   "w": "jedes",
+   "t": 41.19,
+   "e": 41.51
+  },
+  {
+   "w": "Jahr",
+   "t": 41.59,
+   "e": 41.91
+  },
+  {
+   "w": "am",
+   "t": 42.03,
+   "e": 42.15
+  },
+  {
+   "w": "ersten",
+   "t": 42.23,
+   "e": 42.47
+  },
+  {
+   "w": "Januar",
+   "t": 42.63,
+   "e": 43.03
+  },
+  {
+   "w": "um",
+   "t": 43.19,
+   "e": 43.35
+  },
+  {
+   "w": "neun",
+   "t": 43.43,
+   "e": 43.59
+  },
+  {
+   "w": "Uhr",
+   "t": 43.67,
+   "e": 43.83
+  },
+  {
+   "w": "fünfzehn.",
+   "t": 43.87,
+   "e": 44.495
+  }
+ ]
+}
