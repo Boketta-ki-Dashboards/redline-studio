@@ -1,0 +1,82 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "24 Jahre lang regierte er den Irak.",
+   "spoken": "Vierundzwanzig Jahre lang regierte er den Irak.",
+   "a": 0.0,
+   "b": 2.955,
+   "gap": 0.12
+  },
+  {
+   "text": "Dann stand er selbst am Galgen.",
+   "spoken": "Dann stand er selbst am Galgen.",
+   "a": 3.475,
+   "b": 5.34,
+   "gap": 0.12
+  },
+  {
+   "text": "Heute vor genau 20 Jahren wurde Saddam Hussein in Bagdad hingerichtet.",
+   "spoken": "Heute vor genau zwanzig Jahren wurde Saddam Hussein in Bagdad hingerichtet.",
+   "a": 5.945,
+   "b": 10.71,
+   "gap": 0.15
+  },
+  {
+   "text": "1979 hatte er die Macht übernommen.",
+   "spoken": "Neunzehnhundertneunundsiebzig hatte er die Macht übernommen.",
+   "a": 11.585,
+   "b": 14.425,
+   "gap": 0.2
+  },
+  {
+   "text": "Seine Herrschaft war geprägt von Kriegen, Unterdrückung und brutaler Gewalt.",
+   "spoken": "Seine Herrschaft war geprägt von Kriegen, Unterdrückung und brutaler Gewalt.",
+   "a": 14.895,
+   "b": 19.605,
+   "gap": 0.2
+  },
+  {
+   "text": "Doch 2003 marschierten amerikanisch geführte Truppen in den Irak ein.",
+   "spoken": "Doch zweitausenddrei marschierten amerikanisch geführte Truppen in den Irak ein.",
+   "a": 20.035,
+   "b": 24.205,
+   "gap": 0.2
+  },
+  {
+   "text": "Sein Regime brach zusammen.",
+   "spoken": "Sein Regime brach zusammen.",
+   "a": 24.765,
+   "b": 26.425,
+   "gap": 0.18
+  },
+  {
+   "text": "Monatelang blieb Saddam verschwunden.",
+   "spoken": "Monatelang blieb Saddam verschwunden.",
+   "a": 27.02,
+   "b": 29.135,
+   "gap": 0.18
+  },
+  {
+   "text": "Bis amerikanische Soldaten ihn in einem Erdversteck nahe Tikrit entdeckten.",
+   "spoken": "Bis amerikanische Soldaten ihn in einem Erdversteck nahe Tikrit entdeckten.",
+   "a": 29.695,
+   "b": 34.03,
+   "gap": 0.2
+  },
+  {
+   "text": "Ein irakisches Gericht verurteilte ihn wegen Verbrechen gegen die Menschlichkeit, für das Massaker von Dudschail.",
+   "spoken": "Ein irakisches Gericht verurteilte ihn wegen Verbrechen gegen die Menschlichkeit, für das Massaker von Dudschail.",
+   "a": 34.685,
+   "b": 40.98,
+   "gap": 0.2
+  },
+  {
+   "text": "Am frühen Morgen des 30. Dezember 2006 wurde das Urteil vollstreckt.",
+   "spoken": "Am frühen Morgen des dreißigsten Dezember zweitausendsechs wurde das Urteil vollstreckt.",
+   "a": 41.505,
+   "b": 46.53,
+   "gap": 0.2
+  }
+ ]
+}
