@@ -1,0 +1,68 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Über Nacht bekam Deutschland neues Geld.",
+   "spoken": "Über Nacht bekam Deutschland neues Geld.",
+   "a": 0.0,
+   "b": 2.61,
+   "gap": 0.02
+  },
+  {
+   "text": "Vor genau 25 Jahren kam der Euro als Bargeld.",
+   "spoken": "Vor genau fünfundzwanzig Jahren kam der Euro als Bargeld.",
+   "a": 3.05,
+   "b": 6.845,
+   "gap": 0.02
+  },
+  {
+   "text": "Am ersten Januar 2002 führten zwölf europäische Länder gleichzeitig Euro-Scheine und Münzen ein.",
+   "spoken": "Am ersten Januar zweitausendzwei führten zwölf europäische Länder gleichzeitig Euro-Scheine und Münzen ein.",
+   "a": 7.265,
+   "b": 13.89,
+   "gap": 0.15
+  },
+  {
+   "text": "Mehr als 300 Millionen Menschen waren davon betroffen.",
+   "spoken": "Mehr als dreihundert Millionen Menschen waren davon betroffen.",
+   "a": 14.32,
+   "b": 17.575,
+   "gap": 0.15
+  },
+  {
+   "text": "In Deutschland ging damit eine Währung, die seit 1948 den Alltag ganzer Generationen geprägt hatte.",
+   "spoken": "In Deutschland ging damit eine Währung, die seit neunzehnhundertachtundvierzig den Alltag ganzer Generationen geprägt hatte.",
+   "a": 18.05,
+   "b": 25.09,
+   "gap": 0.2
+  },
+  {
+   "text": "Die Deutsche Mark.",
+   "spoken": "Die Deutsche Mark.",
+   "a": 25.505,
+   "b": 26.675,
+   "gap": 0.15
+  },
+  {
+   "text": "Für einen Euro bekam man umgerechnet knapp zwei D-Mark.",
+   "spoken": "Für einen Euro bekam man umgerechnet knapp zwei D-Mark.",
+   "a": 27.215,
+   "b": 30.77,
+   "gap": 0.2
+  },
+  {
+   "text": "Viele Menschen rechneten deshalb noch jahrelang jeden Preis in D-Mark um.",
+   "spoken": "Viele Menschen rechneten deshalb noch jahrelang jeden Preis in D-Mark um.",
+   "a": 31.175,
+   "b": 35.505,
+   "gap": 0.15
+  },
+  {
+   "text": "Doch wer noch alte D-Mark zu Hause hat, kann sie bei der Bundesbank weiterhin kostenlos in Euro umtauschen.",
+   "spoken": "Doch wer noch alte D-Mark zu Hause hat, kann sie bei der Bundesbank weiterhin kostenlos in Euro umtauschen.",
+   "a": 35.905,
+   "b": 41.935,
+   "gap": 0.2
+  }
+ ]
+}
