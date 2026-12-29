@@ -10,6 +10,6 @@ Branch `claude/exciting-goldberg-7cjlb2`. Fortsetzen: erste offene Zeile nehmen,
 | 016 | Das Land, das verschwand (31,9 s, Upload 31.12.) | episodes/016-tschechoslowakei | da | fertig | fertig, gesichert | fertig | [geprüft](https://github.com/Boketta-ki-Dashboards/redline-studio/actions/runs/52554415708) | fertig, geliefert |
 | 017 | Silvester kam Putin (44,3 s, Upload 31.12.) | episodes/017-putin | da | fertig | fertig, gesichert | fertig | [geprüft](https://github.com/Boketta-ki-Dashboards/redline-studio/actions/runs/52547651962) | fertig, geliefert |
 | 018 | Das Ende der D-Mark (44,3 s, Upload 1.1.) | episodes/018-dmark | da | fertig | fertig, gesichert | fertig | [geprüft](https://github.com/Boketta-ki-Dashboards/redline-studio/actions/runs/52550718435) | fertig, geliefert |
-| 019 | Unternehmen Bodenplatte (48 s, Upload 1.1., 20 Uhr) | episodes/019-bodenplatte | da | fertig | fertig, gesichert | fertig | Render gestartet | Ergebnis prüfen |
+| 019 | Unternehmen Bodenplatte (48 s, Upload 1.1., 20 Uhr) | episodes/019-bodenplatte | da | fertig | fertig, gesichert | fertig | fertig, geprüft (Lauf 52561511073) | geliefert |
 
 Auftragstexte, Thumbnail-Titel und Quellen stehen im Auftrag vom 29.12.2026 (Kurzfassung: docs/SERIE_013_018.md).
