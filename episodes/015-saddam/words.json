@@ -1,0 +1,542 @@
+{
+ "sentences": [
+  {
+   "text": "24 Jahre lang regierte er den Irak.",
+   "t": 0.12,
+   "e": 3.075,
+   "beat": 0.29
+  },
+  {
+   "text": "Dann stand er selbst am Galgen.",
+   "t": 3.095,
+   "e": 4.96,
+   "beat": 7.48
+  },
+  {
+   "text": "Heute vor genau 20 Jahren wurde Saddam Hussein in Bagdad hingerichtet.",
+   "t": 4.98,
+   "e": 9.745,
+   "beat": 12.04
+  },
+  {
+   "text": "1979 hatte er die Macht übernommen.",
+   "t": 9.945,
+   "e": 12.785,
+   "beat": 24.04
+  },
+  {
+   "text": "Seine Herrschaft war geprägt von Kriegen, Unterdrückung und brutaler Gewalt.",
+   "t": 12.985,
+   "e": 17.695,
+   "beat": 31.38
+  },
+  {
+   "text": "Doch 2003 marschierten amerikanisch geführte Truppen in den Irak ein.",
+   "t": 17.895,
+   "e": 22.065,
+   "beat": 43.25
+  },
+  {
+   "text": "Sein Regime brach zusammen.",
+   "t": 22.245,
+   "e": 23.905,
+   "beat": 53.77
+  },
+  {
+   "text": "Monatelang blieb Saddam verschwunden.",
+   "t": 24.085,
+   "e": 26.2,
+   "beat": 58.21
+  },
+  {
+   "text": "Bis amerikanische Soldaten ihn in einem Erdversteck nahe Tikrit entdeckten.",
+   "t": 26.4,
+   "e": 30.735,
+   "beat": 63.81
+  },
+  {
+   "text": "Ein irakisches Gericht verurteilte ihn wegen Verbrechen gegen die Menschlichkeit, für das Massaker von Dudschail.",
+   "t": 30.935,
+   "e": 37.23,
+   "beat": 74.77
+  },
+  {
+   "text": "Am frühen Morgen des 30. Dezember 2006 wurde das Urteil vollstreckt.",
+   "t": 37.43,
+   "e": 42.455,
+   "beat": 90.47
+  }
+ ],
+ "words": [
+  {
+   "w": "Vierundzwanzig",
+   "t": 0.12,
+   "e": 0.84
+  },
+  {
+   "w": "Jahre",
+   "t": 1.0,
+   "e": 1.24
+  },
+  {
+   "w": "lang",
+   "t": 1.32,
+   "e": 1.56
+  },
+  {
+   "w": "regierte",
+   "t": 1.64,
+   "e": 2.12
+  },
+  {
+   "w": "er",
+   "t": 2.2,
+   "e": 2.28
+  },
+  {
+   "w": "den",
+   "t": 2.36,
+   "e": 2.44
+  },
+  {
+   "w": "Irak.",
+   "t": 2.52,
+   "e": 3.075
+  },
+  {
+   "w": "Dann",
+   "t": 3.095,
+   "e": 3.38
+  },
+  {
+   "w": "stand",
+   "t": 3.62,
+   "e": 3.78
+  },
+  {
+   "w": "er",
+   "t": 3.86,
+   "e": 3.94
+  },
+  {
+   "w": "selbst",
+   "t": 4.02,
+   "e": 4.34
+  },
+  {
+   "w": "am",
+   "t": 4.42,
+   "e": 4.5
+  },
+  {
+   "w": "Galgen.",
+   "t": 4.62,
+   "e": 4.96
+  },
+  {
+   "w": "Heute",
+   "t": 4.98,
+   "e": 5.275
+  },
+  {
+   "w": "vor",
+   "t": 5.355,
+   "e": 5.515
+  },
+  {
+   "w": "genau",
+   "t": 5.595,
+   "e": 5.835
+  },
+  {
+   "w": "zwanzig",
+   "t": 5.995,
+   "e": 6.475
+  },
+  {
+   "w": "Jahren",
+   "t": 6.555,
+   "e": 6.955
+  },
+  {
+   "w": "wurde",
+   "t": 7.115,
+   "e": 7.275
+  },
+  {
+   "w": "Saddam",
+   "t": 7.355,
+   "e": 7.675
+  },
+  {
+   "w": "Hussein",
+   "t": 7.715,
+   "e": 8.235
+  },
+  {
+   "w": "in",
+   "t": 8.315,
+   "e": 8.395
+  },
+  {
+   "w": "Bagdad",
+   "t": 8.475,
+   "e": 8.875
+  },
+  {
+   "w": "hingerichtet.",
+   "t": 8.915,
+   "e": 9.745
+  },
+  {
+   "w": "Neunzehnhundertneunundsiebzig",
+   "t": 9.945,
+   "e": 11.32
+  },
+  {
+   "w": "hatte",
+   "t": 11.48,
+   "e": 11.72
+  },
+  {
+   "w": "er",
+   "t": 11.76,
+   "e": 11.8
+  },
+  {
+   "w": "die",
+   "t": 11.88,
+   "e": 11.96
+  },
+  {
+   "w": "Macht",
+   "t": 12.0,
+   "e": 12.2
+  },
+  {
+   "w": "übernommen.",
+   "t": 12.28,
+   "e": 12.785
+  },
+  {
+   "w": "Seine",
+   "t": 12.985,
+   "e": 13.13
+  },
+  {
+   "w": "Herrschaft",
+   "t": 13.21,
+   "e": 13.69
+  },
+  {
+   "w": "war",
+   "t": 13.77,
+   "e": 13.85
+  },
+  {
+   "w": "geprägt",
+   "t": 13.93,
+   "e": 14.33
+  },
+  {
+   "w": "von",
+   "t": 14.41,
+   "e": 14.49
+  },
+  {
+   "w": "Kriegen,",
+   "t": 14.57,
+   "e": 15.29
+  },
+  {
+   "w": "Unterdrückung",
+   "t": 15.37,
+   "e": 16.09
+  },
+  {
+   "w": "und",
+   "t": 16.25,
+   "e": 16.41
+  },
+  {
+   "w": "brutaler",
+   "t": 16.49,
+   "e": 17.05
+  },
+  {
+   "w": "Gewalt.",
+   "t": 17.13,
+   "e": 17.695
+  },
+  {
+   "w": "Doch",
+   "t": 17.895,
+   "e": 18.02
+  },
+  {
+   "w": "zweitausenddrei",
+   "t": 18.1,
+   "e": 18.82
+  },
+  {
+   "w": "marschierten",
+   "t": 19.06,
+   "e": 19.54
+  },
+  {
+   "w": "amerikanisch",
+   "t": 19.66,
+   "e": 20.26
+  },
+  {
+   "w": "geführte",
+   "t": 20.34,
+   "e": 20.66
+  },
+  {
+   "w": "Truppen",
+   "t": 20.74,
+   "e": 21.06
+  },
+  {
+   "w": "in",
+   "t": 21.14,
+   "e": 21.22
+  },
+  {
+   "w": "den",
+   "t": 21.3,
+   "e": 21.38
+  },
+  {
+   "w": "Irak",
+   "t": 21.46,
+   "e": 21.78
+  },
+  {
+   "w": "ein.",
+   "t": 21.9,
+   "e": 22.065
+  },
+  {
+   "w": "Sein",
+   "t": 22.245,
+   "e": 22.44
+  },
+  {
+   "w": "Regime",
+   "t": 22.56,
+   "e": 22.92
+  },
+  {
+   "w": "brach",
+   "t": 23.08,
+   "e": 23.32
+  },
+  {
+   "w": "zusammen.",
+   "t": 23.4,
+   "e": 23.905
+  },
+  {
+   "w": "Monatelang",
+   "t": 24.085,
+   "e": 24.825
+  },
+  {
+   "w": "blieb",
+   "t": 24.905,
+   "e": 25.065
+  },
+  {
+   "w": "Saddam",
+   "t": 25.145,
+   "e": 25.465
+  },
+  {
+   "w": "verschwunden.",
+   "t": 25.545,
+   "e": 26.2
+  },
+  {
+   "w": "Bis",
+   "t": 26.4,
+   "e": 26.545
+  },
+  {
+   "w": "amerikanische",
+   "t": 26.625,
+   "e": 27.345
+  },
+  {
+   "w": "Soldaten",
+   "t": 27.425,
+   "e": 27.985
+  },
+  {
+   "w": "ihn",
+   "t": 28.065,
+   "e": 28.225
+  },
+  {
+   "w": "in",
+   "t": 28.265,
+   "e": 28.305
+  },
+  {
+   "w": "einem",
+   "t": 28.345,
+   "e": 28.545
+  },
+  {
+   "w": "Erdversteck",
+   "t": 28.625,
+   "e": 29.345
+  },
+  {
+   "w": "nahe",
+   "t": 29.425,
+   "e": 29.585
+  },
+  {
+   "w": "Tikrit",
+   "t": 29.665,
+   "e": 30.065
+  },
+  {
+   "w": "entdeckten.",
+   "t": 30.145,
+   "e": 30.735
+  },
+  {
+   "w": "Ein",
+   "t": 30.935,
+   "e": 31.05
+  },
+  {
+   "w": "irakisches",
+   "t": 31.13,
+   "e": 31.61
+  },
+  {
+   "w": "Gericht",
+   "t": 31.69,
+   "e": 32.09
+  },
+  {
+   "w": "verurteilte",
+   "t": 32.21,
+   "e": 32.81
+  },
+  {
+   "w": "ihn",
+   "t": 32.93,
+   "e": 33.05
+  },
+  {
+   "w": "wegen",
+   "t": 33.13,
+   "e": 33.37
+  },
+  {
+   "w": "Verbrechen",
+   "t": 33.45,
+   "e": 33.93
+  },
+  {
+   "w": "gegen",
+   "t": 33.97,
+   "e": 34.17
+  },
+  {
+   "w": "die",
+   "t": 34.21,
+   "e": 34.25
+  },
+  {
+   "w": "Menschlichkeit,",
+   "t": 34.33,
+   "e": 35.45
+  },
+  {
+   "w": "für",
+   "t": 35.53,
+   "e": 35.61
+  },
+  {
+   "w": "das",
+   "t": 35.69,
+   "e": 35.77
+  },
+  {
+   "w": "Massaker",
+   "t": 35.89,
+   "e": 36.33
+  },
+  {
+   "w": "von",
+   "t": 36.41,
+   "e": 36.49
+  },
+  {
+   "w": "Dudschail.",
+   "t": 36.57,
+   "e": 37.23
+  },
+  {
+   "w": "Am",
+   "t": 37.43,
+   "e": 37.605
+  },
+  {
+   "w": "frühen",
+   "t": 37.645,
+   "e": 37.925
+  },
+  {
+   "w": "Morgen",
+   "t": 37.965,
+   "e": 38.245
+  },
+  {
+   "w": "des",
+   "t": 38.325,
+   "e": 38.485
+  },
+  {
+   "w": "dreißigsten",
+   "t": 38.565,
+   "e": 39.045
+  },
+  {
+   "w": "Dezember",
+   "t": 39.125,
+   "e": 39.605
+  },
+  {
+   "w": "zweitausendsechs",
+   "t": 39.765,
+   "e": 40.645
+  },
+  {
+   "w": "wurde",
+   "t": 40.885,
+   "e": 41.125
+  },
+  {
+   "w": "das",
+   "t": 41.205,
+   "e": 41.285
+  },
+  {
+   "w": "Urteil",
+   "t": 41.365,
+   "e": 41.685
+  },
+  {
+   "w": "vollstreckt.",
+   "t": 41.765,
+   "e": 42.455
+  }
+ ]
+}

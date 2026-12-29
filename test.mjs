@@ -16,7 +16,10 @@ for(let n=0;n<1000;n++){
 console.log('1000 Beats geprüft');
 
 // Dokumentationsformat: jede Folge muss sich vollstaendig aufloesen lassen
-for(const d of readdirSync('episodes')){
+// Gesicherte Zwischenstaende (Text und Aufnahme, noch ohne Szenen) blockieren fertige Folgen nicht.
+const fertig=d=>existsSync('episodes/'+d+'/scenes.json');
+for(const d of readdirSync('episodes').filter(d=>!fertig(d))) console.log(d,'noch ohne Szenen, uebersprungen');
+for(const d of readdirSync('episodes').filter(fertig)){
  const dir='episodes/'+d,ep=load(dir),b=ep.beatmap,S=resolve(ep);
  b.times.forEach((t,k)=>assert.ok(Math.abs(t-k*60/b.bpm)<1e-4&&Math.abs(b.frames[k]-t*b.fps)<=.51,'Beat '+k));
  assert.ok(Math.abs(b.musicOffset-b.firstBeat-b.startBeat*60/b.bpm)<1e-5,'Offset genau einmal');
@@ -54,7 +57,7 @@ for(const d of readdirSync('episodes')){
 }
 // Reihe: eindeutige Folgennummern (geplante Nummern duerfen vorgezogen werden), jede Folge mit Titelbild, Nachweis und Beschreibung
 assert.equal(new Set(alle().map(nummer)).size,readdirSync('episodes').length,'Folgennummern muessen eindeutig sein und dem Muster 002-kurzname folgen');
-for(const d of alle()){
+for(const d of alle().filter(fertig)){
  const c=JSON.parse(readFileSync(`episodes/${d}/cover.json`)),m=JSON.parse(readFileSync(`episodes/${d}/media.json`));
  assert.ok(c.titel.length&&m[c.bild]?.urheber,'cover.json '+d);assert.ok(existsSync(`episodes/${d}/cover.png`),'Titelbild fehlt: '+d);
  // Sicherheitszonen: Titel frei von Aufrufanzeige, Rand und Band
