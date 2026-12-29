@@ -38,9 +38,9 @@ Alle Einstellungen übernehmen `id`, `at`, `texts`, `cues` und `hinweis`. Bildsc
 | contrast | Zwei belegte Motive mit eigener Blickführung. `img`, `right`, `cam`, `rcam`, optional `split` in Prozent. Schräger Bildschnitt ohne Leuchtkante. |
 | payoff | Motiv aus dem Auftakt im veränderten Kontext. Felder wie cinePortrait. Den abschließenden Gedanken lange genug lesbar stehen lassen. |
 
-Die bisherigen Spezialgrafiken bleiben verfügbar. Sternmotive nur bei historischem Bezug ausdrücklich wählen. Das Bildfeld misst 1920 × 1080. `shade` nimmt left, right, top, bottom oder none an. Für Schlagzeilen oben mindestens 32 px und seitlich 48 px freilassen, unten spätestens bei y 988 enden und die Anzahl der Quellenzeilen berücksichtigen. Keine langsame Einblendung, keine Bewegung der Buchstaben. Der Übergangseffekt greift nur auf die Bildebene, wenn `turn` und `glitch` beide true sind. Bei Dokument und Karte entfällt er auch dann.
+Die bisherigen Spezialgrafiken bleiben verfügbar. Sternmotive nur bei historischem Bezug ausdrücklich wählen. Das Bildfeld misst 1920 × 1080. `shade` nimmt left, right, top, bottom oder none an. Für Schlagzeilen oben mindestens 32 px und seitlich 48 px freilassen, unten spätestens bei y 988 enden und die Anzahl der Quellenzeilen berücksichtigen. Keine langsame Einblendung. Nur der gesamte Block pulsiert um seinen Anker. Der Übergangseffekt greift nur auf die Bildebene, wenn `turn` und `glitch` beide true sind. Bei Dokument und Karte entfällt er auch dann.
 
-Die Kamera interpoliert den normierten Fokus und den Zoom zwischen zwei Punkten mit sanftem Anlauf und Auslauf. Zoom mindestens 1. Aufeinanderfolgende Fahrten aus der erreichten Perspektive entwickeln. Bei einem beabsichtigten harten Schnitt eine deutlich andere Bildgröße wählen. Cues ändern die Kamerazeit nicht. Für Schnitte weiterhin `w:Wort` oder `b:Beat` verwenden. Im bestehenden Beat-Raster reagieren Licht und Montage auf die Musik. Die Erzählstimme wird nie an das Raster beschleunigt.
+Die Kamera interpoliert den normierten Fokus und den Zoom zwischen zwei Punkten mit sanftem Anlauf und Auslauf. Zoom mindestens 1. Aufeinanderfolgende Fahrten aus der erreichten Perspektive entwickeln. Bei einem beabsichtigten harten Schnitt eine deutlich andere Bildgröße wählen. Cues ändern die Kamerazeit nicht. Für Schnitte weiterhin `w:Wort` oder `b:Beat` verwenden. Im bestehenden Beat-Raster reagieren Bild, Schrift, Licht und Montage auf die Musik. Die Erzählstimme wird nie an das Raster beschleunigt.
 
 ## Titelbild und Freigabe
 
@@ -61,8 +61,8 @@ Pro Szene eine Zone wählen und den Hintergrund dort abdunkeln. Zeilen in natür
  "anchor":{"zone":"middle","x":80,"width":940},
  "cues":{"detail":"b:4","wechsel":"b:7"},
  "texts":[
-  {"lines":["HEUTE VOR"],"bis":"wechsel"},
-  {"lines":["35 JAHREN"],"role":"number","accent":"35","von":"detail","bis":"wechsel"},
+  {"lines":["DAS ARCHIV"],"bis":"wechsel"},
+  {"lines":["35 JAHRE SPÄTER"],"role":"number","accent":"35","von":"detail","bis":"wechsel"},
   {"lines":["DIE EIGENE AKTE"],"von":"wechsel"}
  ]
 }

@@ -76,6 +76,8 @@ try{
  writeFileSync(path+'/scenes.json',JSON.stringify([{...raw,id:'start',at:'s:0',img:'letna',texts:[{lines:['BEISPIEL'],color:'rot'}]}]));
  const future=load(path);
  assert.equal(future.stil.cinematic,true);
+ assert.equal(future.stil.beatLayout,true);
+ assert.equal(resolve(future)[0].texts[0].origin,74);
  assert.equal(resolve(future)[0].type,'archive');
  assert.equal(resolve(future)[0].texts[0].color,ink.info);
  checkCinema(future,resolve(future));
@@ -106,3 +108,9 @@ assert.deepEqual(c2.lines,['AUFLÖSUNG']);
 assert.throws(()=>direct({...block,texts:[{lines:['A'],role:'number'},{lines:['B'],role:'decision'}]},true),/Akzent/);
 assert.throws(()=>direct({...block,texts:[{lines:['A','B','C','D']}]},true),/drei/);
 assert.throws(()=>direct({...block,texts:block.texts.slice().reverse()},true),/Leserichtung/);
+
+const anniversary=direct({...block,texts:[{lines:['HEUTE VOR']},{lines:['35 Jahren'],accent:'35',role:'number'}]},true);
+assert.equal(anniversary.texts[1].color,ink.detail);
+assert.equal(anniversary.texts[1].accent,'35');
+assert.throws(()=>direct({...block,texts:[{lines:['35 JAHREN'],accent:'25'}]},true),/Akzent/);
+assert.throws(()=>direct({...block,texts:[{lines:['A']},{lines:['B'],von:'next',bis:'turn'}]},true),/gemeinsam/);

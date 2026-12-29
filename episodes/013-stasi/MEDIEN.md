@@ -24,6 +24,6 @@ Alle Vorlagen stammen von den verlinkten Dateiseiten. Abruf und Lizenzprüfung a
 
 Eigene Grafiken
 
-Das Blatt zum Gesetz ist ein als Neusatz gekennzeichneter Auszug aus der heutigen Fassung. Der gesetzliche Wortlaut ist nach § 5 Abs. 1 UrhG gemeinfrei. Die grafische Gestaltung von gesetz.svg gibt Redline Studio unter CC0 frei. Kein Faksimile von 1991. Das Logo und die Tonspuren sind separat geschützt.
+Das Blatt zum Gesetz ist ein als Neusatz gekennzeichneter Auszug aus der heutigen Fassung. Der gesetzliche Wortlaut ist nach § 5 Abs. 1 UrhG gemeinfrei. Die Angabe „gemeinfrei“ bezieht sich ausschließlich auf den Gesetzestext. Die Gestaltung in gesetz.svg stammt von Redline Studio. Das Blatt ist kein Faksimile von 1991. Das Logo und die Tonspuren sind separat geschützt.
 
 Das Titelbild vereint „akte“ und „regal“. Die bearbeiteten Fotoebenen des Titelbilds stehen unter CC BY-SA 4.0. Das Foto vom Berliner Lesesaal ist ein Symbolbild. Die abgebildeten Personen werden weder als Stasi-Betroffene noch als Teilnehmer der Einsicht von 1992 bezeichnet. Das Foto der ersten Akteneinsicht aus dem Ausstellungskatalog wird mangels freier Freigabe nicht übernommen. Die Berliner Besetzung 1990 und die Aktenrettung in Erfurt 1989 sind getrennt datiert.

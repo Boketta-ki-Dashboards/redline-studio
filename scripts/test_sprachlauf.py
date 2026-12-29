@@ -47,6 +47,18 @@ class Sprachlauf(unittest.TestCase):
         env.start()
         self.addCleanup(env.stop)
 
+    def test_fixed_window_preserves_original_grid(self):
+        normal = run.beatmap.build(beats=103, outro=6)
+        window = run.beatmap.build(beats=103, outro=6, total_seconds=45)
+        for field in ('bpm', 'musicOffset', 'frames', 'times', 'durationInFrames'):
+            self.assertEqual(normal[field], window[field])
+        self.assertEqual(window['totalFrames'], 2700)
+        self.assertEqual(window['durationInFrames'], 2557)
+        self.assertFalse(normal.get('fixedDuration'))
+        for value in (43, 45.001, 46):
+            with self.assertRaises(ValueError):
+                run.beatmap.build(beats=103, outro=6, total_seconds=value)
+
     def simulate(self):
         mp3 = subprocess.check_output(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i',
             'sine=frequency=250:duration=1', '-af', "volume=0:enable='between(t,0.4,0.6)'",
