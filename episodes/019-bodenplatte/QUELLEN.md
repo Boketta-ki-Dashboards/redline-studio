@@ -20,4 +20,4 @@ Alle Abrufe am 29. Dezember 2026.
 - Von Colton und Boesch gibt es kein frei nutzbares Foto. Die Szenen zeigen Archivaufnahmen anderer Flieger, im Bild als Symbolbild gekennzeichnet.
 - Aufnahmen deutscher Jäger aus anderen Jahren und von anderen Orten (auch aus Finnland 1944) tragen Ort und Jahr im Bild.
 - Die Karte zeigt heutige Grenzen, der Angriffsweg ist schematisch.
-- Hakenkreuze auf den Leitwerken dreier Fotos sind unkenntlich gemacht.
+- Hakenkreuze auf den Leitwerken von vier Fotos sind unkenntlich gemacht.

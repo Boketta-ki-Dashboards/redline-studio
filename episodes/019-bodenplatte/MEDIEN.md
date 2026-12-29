@@ -18,5 +18,6 @@
 | fw8 | Deutsche Fw 190 F-8 (Finnland) | Juni 1944 | SA-kuva, Eino Nurmi | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Focke-Wulf_Fw_190_F-8_(SA-kuva_155390).jpg) |
 | fwb | Deutsche Fw 190 A-6 (Finnland) | Juli 1944 | SA-kuva, Kauko Kivi | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Focke-Wulf_Fw_190_A-6_(SA-kuva_155669).jpg) |
 | jaeger | Freigestellte deutsche Fw 190 A-6 (Montage) | Juli 1944 | SA-kuva, Kauko Kivi | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Focke-Wulf_Fw_190_A-6_(SA-kuva_155669).jpg) |
+| titel | Montage: Fw 190 vor dem Flugplatz Melsbroek | Juli 1944 | SA-kuva, Kauko Kivi; Hintergrund: Royal Air Force | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Focke-Wulf_Fw_190_A-6_(SA-kuva_155669).jpg) |
 
-Eigene Grafiken (Montage, Karte, Schrift, Schildchen) stammen von Redline Studio. Hakenkreuze auf drei Fotos wurden unkenntlich gemacht.
+Eigene Grafiken (Montage, Karte, Schrift, Schildchen) stammen von Redline Studio. Hakenkreuze auf vier Fotos wurden unkenntlich gemacht.
