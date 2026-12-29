@@ -5,14 +5,14 @@
    "text": "Russland begann diesen Silvestertag mit Jelzin.",
    "spoken": "Russland begann diesen Silvestertag mit Jelzin.",
    "a": 0.0,
-   "b": 3.015,
+   "b": 2.93,
    "gap": 0.02
   },
   {
    "text": "Und beendete ihn mit Putin.",
    "spoken": "Und beendete ihn mit Putin.",
    "a": 3.48,
-   "b": 5.55,
+   "b": 5.47,
    "gap": 0.02
   },
   {
@@ -20,7 +20,7 @@
    "spoken": "Heute vor siebenundzwanzig Jahren überraschte Boris Jelzin sein ganzes Land.",
    "a": 6.42,
    "b": 11.23,
-   "gap": 0.1
+   "gap": 0.02
   },
   {
    "text": "Während sich Millionen auf den Jahreswechsel vorbereiteten, erschien er im Fernsehen.",

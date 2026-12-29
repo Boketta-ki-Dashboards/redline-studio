@@ -1,0 +1,20 @@
+# Medien · Folge 017
+
+| Datei | Motiv | Datum | Urheber | Lizenz | Quelle |
+|---|---|---|---|---|---|
+| tvp | Jelzins Fernsehansprache zum Rücktritt | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boris_Yeltsin-2_(cropped).jpg) |
+| kreml | Jelzin verabschiedet sich am Kreml | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boris_Yeltsin_31_December_1999.jpg) |
+| verfassung | Jelzin übergibt Putin ein Exemplar der Verfassung | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_with_Boris_Yeltsin-2.jpg) |
+| treffen | Jelzin und Ministerpräsident Putin im Kreml | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_with_Boris_Yeltsin-4.jpg) |
+| patriarch | Jelzin, Patriarch Alexius II. und Putin | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_with_Boris_Yeltsin-5.jpg) |
+| abschied | Jelzin übergibt die Amtsgeschäfte an Putin | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yeltsin%27s_last_day_01.jpg) |
+| tuer | Abschied am Ausgang des Kreml | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yeltsin%27s_last_day_04.jpg) |
+| junge | Putin im Regierungssitz | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_31_December_1999-3.jpg) |
+| haus | Putin als Ministerpräsident im Regierungssitz | 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Putin_in_Government_House_1999_(cropped).jpg) |
+| platz | Roter Platz in Moskau | Sommer 1999 | Okino | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Red_Square_99.jpg) |
+| manege | Manegenplatz in Moskau bei Nacht | 1999 | Okino | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manezhnaya_at_night.jpg) |
+| jelzin | Jelzins Fernsehansprache zum Rücktritt | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boris_Yeltsin-2_(cropped).jpg) |
+| putin | Putin im Regierungssitz | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_31_December_1999-3.jpg) |
+| titel | Montage: Jelzin und Putin vor dem Roten Platz | 31. Dezember 1999 | Pressedienst des Präsidenten Russlands (kremlin.ru); Roter Platz: Okino | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_31_December_1999-3.jpg) |
+
+Eigene Grafiken (Titelmontage, Freisteller, Schrift, Schildchen) stammen von Redline Studio.
