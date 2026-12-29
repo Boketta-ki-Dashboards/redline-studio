@@ -18,7 +18,7 @@ def main(ep, film):
     e = ff('-i', film, '-af', 'ebur128=peak=true', '-vn', '-f', 'null', '-').stderr.decode(); L = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', e)[-1]); pk = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', e)[-1]); ok('Lautheit', f'{L} LUFS', -16 < L < -12); ok('Spitzenpegel', f'{pk} dBFS', pk < 0)
     m = pathlib.Path('public') / ep.name / 'mix.wav'
     if m.exists():
-        x, y = ton(film), ton(m); n = 8000 * 12; i = 8000 * 20; k = max(range(-800, 801), key=lambda k: float(np.dot(x[i + k:i + k + n], y[i:i + n]))); ok('Versatz Ton gegen Mischung', f'{k / 8:.1f} ms', abs(k / 8) < 40)
+        x, y = ton(film), ton(m); i = 8000 * 20; n = min(8000 * 12, len(y) - i - 800, len(x) - i - 800); k = max(range(-800, 801), key=lambda k: float(np.dot(x[i + k:i + k + n], y[i:i + n]))); ok('Versatz Ton gegen Mischung', f'{k / 8:.1f} ms', abs(k / 8) < 40)
     # Bildinhalt: verkleinert dekodieren
     W, H = 96, 54; F = np.frombuffer(ff('-v', 'error', '-i', film, '-an', '-vf', f'scale={W}:{H}:flags=area', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-').stdout, np.uint8).reshape(-1, H, W, 3); hell = F.max((1, 2, 3)); schwarz = np.flatnonzero(hell < 40); ok('Leere schwarze Bilder', str(len(schwarz)), len(schwarz) == 0)
     s = F.astype(np.float32) / 255; l = np.where(s <= .04045, s / 12.92, ((s + .055) / 1.055) ** 2.4) @ np.array([.2126, .7152, .0722], np.float32); lo = l[0].copy(); hi = l[0].copy(); d = np.zeros_like(lo); E = np.zeros(l.shape, np.int16)
