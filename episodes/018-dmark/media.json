@@ -1,0 +1,191 @@
+{
+ "note100": {
+  "motiv": "Banknote über 100 D-Mark",
+  "datum": "Foto 2018",
+  "urheber": "YavarPS",
+  "urheberOriginal": "YavarPS",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:100_Mark_(Obverse).jpg",
+  "datei": "100 Mark (Obverse).jpg",
+  "credit": "Own work",
+  "file": "note100",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.05,
+   "width": 1280
+  }
+ },
+ "note50": {
+  "motiv": "Banknote über 50 D-Mark",
+  "datum": "Ausgabe 1996",
+  "urheber": "Deutsche Bundesbank",
+  "urheberOriginal": "Deutsche Bundesbank, Frankfurt am Main, Germany",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:50_DM_1996.jpg",
+  "datei": "50 DM 1996.jpg",
+  "credit": "http://www.bundesbank.de/Redaktion/DE/Standardartikel/Kerngeschaeftsfelder/Bargeld/dm_banknoten.html#doc18118bodyText4",
+  "file": "note50",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.05,
+   "width": 1280
+  }
+ },
+ "note20": {
+  "motiv": "Banknote über 20 D-Mark",
+  "datum": "Foto 2018",
+  "urheber": "YavarPS",
+  "urheberOriginal": "YavarPS",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:20_Mark_(Obverse).jpg",
+  "datei": "20 Mark (Obverse).jpg",
+  "credit": "Own work",
+  "file": "note20",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.05,
+   "width": 1280
+  }
+ },
+ "note1000": {
+  "motiv": "Banknote über 1000 D-Mark",
+  "datum": "Foto 2024",
+  "urheber": "Almanbet Janışev",
+  "urheberOriginal": "Almanbet Janışev",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1000_Deutsche_Mark_(Obverse).jpg",
+  "datei": "1000 Deutsche Mark (Obverse).jpg",
+  "credit": "Own work",
+  "file": "note1000",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.05,
+   "width": 1280
+  }
+ },
+ "muenzen": {
+  "motiv": "D-Mark- und Pfennig-Münzen",
+  "datum": "2013",
+  "urheber": "Dirk Vorderstraße",
+  "urheberOriginal": "Dirk Vorderstraße",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Echtes_Geld_(10564652194).jpg",
+  "datei": "Echtes Geld (10564652194).jpg",
+  "credit": "Echtes Geld",
+  "file": "muenzen",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1280,
+   "local": 0.2
+  }
+ },
+ "stapel": {
+  "motiv": "Euro-Scheine der ersten Serie",
+  "datum": "2011",
+  "urheber": "Images Money",
+  "urheberOriginal": "Images Money",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Pile_of_Euro_Notes_(5856649637).jpg",
+  "datei": "Pile of Euro Notes (5856649637).jpg",
+  "credit": "Pile of Euro Notes",
+  "file": "stapel",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1920,
+   "local": 0.15
+  }
+ },
+ "muenzeuro": {
+  "motiv": "Euro-Münzen und Euro-Scheine der ersten Serie",
+  "datum": "2006",
+  "urheber": "Avij",
+  "urheberOriginal": "Avij (talk · contribs)",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg",
+  "datei": "Euro coins and banknotes.jpg",
+  "credit": "Own work",
+  "file": "muenzeuro",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1920,
+   "local": 0.15
+  }
+ },
+ "platten": {
+  "motiv": "Schallplattengeschäft in Bonn mit Preisen in D-Mark",
+  "datum": "Juni 1988",
+  "urheber": "Bundesarchiv, B 145 Bild-F079073-0006",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "nennung": "Bundesarchiv, B 145 Bild-F079073-0006 / CC-BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F079073-0006,_Bonn,_Sternstra%C3%9Fe,_Schallplattengesch%C3%A4ft.jpg",
+  "datei": "Bundesarchiv B 145 Bild-F079073-0006, Bonn, Sternstraße, Schallplattengeschäft.jpg",
+  "credit": "This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project. The German Federal Archive guarantees an authentic representation ",
+  "file": "platten",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 800,
+   "local": 0.2
+  }
+ },
+ "beleg": {
+  "motiv": "Umtauschbeleg der Deutschen Bundesbank",
+  "datum": "5. September 2023",
+  "urheber": "Mateus2019",
+  "urheberOriginal": "User:Mateus2019",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%93_Oberbayern_%E2%80%94_M%C3%BCnchen_%E2%80%94_Milbertshofen_%E2%80%94_Leopoldstra%C3%9Fe_234_(Bundesbank_%C2%B7_Umtauschbeleg)_2023-09-05_Mattes.jpg",
+  "datei": "GER — BY – Oberbayern — München — Milbertshofen — Leopoldstraße 234 (Bundesbank · Umtauschbeleg) 2023-09-05 Mattes.jpg",
+  "credit": "Self-photographed",
+  "file": "beleg",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.25,
+   "width": 1280
+  }
+ },
+ "titel": {
+  "motiv": "Montage: 100-D-Mark-Schein vor Euro-Scheinen",
+  "datum": "Foto 2018",
+  "urheber": "YavarPS; Euro-Scheine: Images Money (CC BY 2.0)",
+  "urheberOriginal": "YavarPS",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:100_Mark_(Obverse).jpg",
+  "datei": "100 Mark (Obverse).jpg",
+  "credit": "Own work",
+  "w": 1500,
+  "h": 1100
+ }
+}
