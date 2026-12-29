@@ -1,0 +1,75 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "An Neujahr griffen Hunderte deutsche Jäger an.",
+   "spoken": "An Neujahr griffen Hunderte deutsche Jäger an.",
+   "a": 0.0,
+   "b": 2.755,
+   "gap": 0.02
+  },
+  {
+   "text": "Heute vor 82 Jahren begann Unternehmen Bodenplatte.",
+   "spoken": "Heute vor zweiundachtzig Jahren begann Unternehmen Bodenplatte.",
+   "a": 3.485,
+   "b": 7.37,
+   "gap": 0.02
+  },
+  {
+   "text": "Am ersten Januar 1945 startete die Luftwaffe einen gewaltigen Überraschungsangriff.",
+   "spoken": "Am ersten Januar neunzehnhundertfünfundvierzig startete die Luftwaffe einen gewaltigen Überraschungsangriff.",
+   "a": 8.02,
+   "b": 14.265,
+   "gap": 0.15
+  },
+  {
+   "text": "Das Ziel waren alliierte Flugplätze in Westeuropa.",
+   "spoken": "Das Ziel waren alliierte Flugplätze in Westeuropa.",
+   "a": 14.835,
+   "b": 17.965,
+   "gap": 0.15
+  },
+  {
+   "text": "In Eindhoven wurden zahlreiche Maschinen bereits am Boden zerstört oder beschädigt.",
+   "spoken": "In Eindhoven wurden zahlreiche Maschinen bereits am Boden zerstört oder beschädigt.",
+   "a": 18.52,
+   "b": 23.315,
+   "gap": 0.15
+  },
+  {
+   "text": "Doch der Angriff wurde für Deutschland selbst zur Katastrophe.",
+   "spoken": "Doch der Angriff wurde für Deutschland selbst zur Katastrophe.",
+   "a": 23.745,
+   "b": 26.91,
+   "gap": 0.3
+  },
+  {
+   "text": "Die Luftwaffe verlor Hunderte Flugzeuge und zahlreiche erfahrene Piloten.",
+   "spoken": "Die Luftwaffe verlor Hunderte Flugzeuge und zahlreiche erfahrene Piloten.",
+   "a": 27.405,
+   "b": 31.94,
+   "gap": 0.15
+  },
+  {
+   "text": "Jahrzehnte später traf ein Kanadier aus Eindhoven einen Piloten der Luftwaffe, der damals ebenfalls dort war.",
+   "spoken": "Jahrzehnte später traf ein Kanadier aus Eindhoven einen Piloten der Luftwaffe, der damals ebenfalls dort war.",
+   "a": 32.67,
+   "b": 39.175,
+   "gap": 0.35
+  },
+  {
+   "text": "Die ehemaligen Gegner wurden Freunde.",
+   "spoken": "Die ehemaligen Gegner wurden Freunde.",
+   "a": 39.6,
+   "b": 42.035,
+   "gap": 0.25
+  },
+  {
+   "text": "Und telefonierten von da an jedes Jahr am ersten Januar um neun Uhr fünfzehn.",
+   "spoken": "Und telefonierten von da an jedes Jahr am ersten Januar um neun Uhr fünfzehn.",
+   "a": 42.4,
+   "b": 47.705,
+   "gap": 0.2
+  }
+ ]
+}
