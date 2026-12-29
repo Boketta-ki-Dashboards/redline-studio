@@ -1,0 +1,537 @@
+{
+ "sentences": [
+  {
+   "text": "Ganz London schien zu brennen.",
+   "t": 0.12,
+   "e": 2.03,
+   "beat": 0.29
+  },
+  {
+   "text": "Doch mitten im Feuer stand noch diese Kathedrale.",
+   "t": 2.11,
+   "e": 4.875,
+   "beat": 5.1
+  },
+  {
+   "text": "Heute vor 86 Jahren startete die deutsche Luftwaffe einen verheerenden Angriff auf London.",
+   "t": 4.975,
+   "e": 10.765,
+   "beat": 12.02
+  },
+  {
+   "text": "Zehntausende Brandbomben trafen das Herz der britischen Hauptstadt.",
+   "t": 10.965,
+   "e": 14.825,
+   "beat": 26.5
+  },
+  {
+   "text": "Straßen verwandelten sich in ein Flammenmeer.",
+   "t": 15.025,
+   "e": 17.585,
+   "beat": 36.32
+  },
+  {
+   "text": "Mitten darin stand die St.-Pauls-Kathedrale.",
+   "t": 17.765,
+   "e": 20.295,
+   "beat": 42.94
+  },
+  {
+   "text": "Auch auf ihr Dach fielen Brandbomben.",
+   "t": 20.495,
+   "e": 22.5,
+   "beat": 49.54
+  },
+  {
+   "text": "Doch freiwillige Helfer kämpften darum, das Gebäude vor dem Feuer zu retten.",
+   "t": 22.72,
+   "e": 26.9,
+   "beat": 54.91
+  },
+  {
+   "text": "Während ringsherum Häuser abbrannten, blieb die gewaltige Kuppel sichtbar.",
+   "t": 27.15,
+   "e": 31.435,
+   "beat": 65.62
+  },
+  {
+   "text": "Ein Fotograf namens Herbert Mason hielt diesen Moment für die Ewigkeit fest.",
+   "t": 31.615,
+   "e": 36.235,
+   "beat": 76.41
+  },
+  {
+   "text": "Seine Aufnahme wurde zu einem Symbol des britischen Durchhaltewillens.",
+   "t": 36.435,
+   "e": 40.385,
+   "beat": 88.06
+  }
+ ],
+ "words": [
+  {
+   "w": "Ganz",
+   "t": 0.12,
+   "e": 0.52
+  },
+  {
+   "w": "London",
+   "t": 0.6,
+   "e": 1.08
+  },
+  {
+   "w": "schien",
+   "t": 1.12,
+   "e": 1.32
+  },
+  {
+   "w": "zu",
+   "t": 1.4,
+   "e": 1.48
+  },
+  {
+   "w": "brennen.",
+   "t": 1.52,
+   "e": 2.03
+  },
+  {
+   "w": "Doch",
+   "t": 2.11,
+   "e": 2.255
+  },
+  {
+   "w": "mitten",
+   "t": 2.335,
+   "e": 2.575
+  },
+  {
+   "w": "im",
+   "t": 2.655,
+   "e": 2.735
+  },
+  {
+   "w": "Feuer",
+   "t": 2.815,
+   "e": 3.135
+  },
+  {
+   "w": "stand",
+   "t": 3.215,
+   "e": 3.455
+  },
+  {
+   "w": "noch",
+   "t": 3.575,
+   "e": 3.695
+  },
+  {
+   "w": "diese",
+   "t": 3.775,
+   "e": 4.015
+  },
+  {
+   "w": "Kathedrale.",
+   "t": 4.095,
+   "e": 4.875
+  },
+  {
+   "w": "Heute",
+   "t": 4.975,
+   "e": 5.23
+  },
+  {
+   "w": "vor",
+   "t": 5.31,
+   "e": 5.47
+  },
+  {
+   "w": "sechsundachtzig",
+   "t": 5.55,
+   "e": 6.19
+  },
+  {
+   "w": "Jahren",
+   "t": 6.27,
+   "e": 6.67
+  },
+  {
+   "w": "startete",
+   "t": 6.83,
+   "e": 7.31
+  },
+  {
+   "w": "die",
+   "t": 7.39,
+   "e": 7.47
+  },
+  {
+   "w": "deutsche",
+   "t": 7.55,
+   "e": 7.87
+  },
+  {
+   "w": "Luftwaffe",
+   "t": 7.91,
+   "e": 8.51
+  },
+  {
+   "w": "einen",
+   "t": 8.55,
+   "e": 8.83
+  },
+  {
+   "w": "verheerenden",
+   "t": 8.95,
+   "e": 9.55
+  },
+  {
+   "w": "Angriff",
+   "t": 9.63,
+   "e": 10.03
+  },
+  {
+   "w": "auf",
+   "t": 10.11,
+   "e": 10.19
+  },
+  {
+   "w": "London.",
+   "t": 10.27,
+   "e": 10.765
+  },
+  {
+   "w": "Zehntausende",
+   "t": 10.965,
+   "e": 11.805
+  },
+  {
+   "w": "Brandbomben",
+   "t": 11.885,
+   "e": 12.525
+  },
+  {
+   "w": "trafen",
+   "t": 12.605,
+   "e": 13.005
+  },
+  {
+   "w": "das",
+   "t": 13.085,
+   "e": 13.165
+  },
+  {
+   "w": "Herz",
+   "t": 13.245,
+   "e": 13.565
+  },
+  {
+   "w": "der",
+   "t": 13.645,
+   "e": 13.725
+  },
+  {
+   "w": "britischen",
+   "t": 13.845,
+   "e": 14.125
+  },
+  {
+   "w": "Hauptstadt.",
+   "t": 14.205,
+   "e": 14.825
+  },
+  {
+   "w": "Straßen",
+   "t": 15.025,
+   "e": 15.615
+  },
+  {
+   "w": "verwandelten",
+   "t": 15.695,
+   "e": 16.255
+  },
+  {
+   "w": "sich",
+   "t": 16.295,
+   "e": 16.415
+  },
+  {
+   "w": "in",
+   "t": 16.495,
+   "e": 16.575
+  },
+  {
+   "w": "ein",
+   "t": 16.655,
+   "e": 16.735
+  },
+  {
+   "w": "Flammenmeer.",
+   "t": 16.815,
+   "e": 17.585
+  },
+  {
+   "w": "Mitten",
+   "t": 17.765,
+   "e": 18.0
+  },
+  {
+   "w": "darin",
+   "t": 18.08,
+   "e": 18.48
+  },
+  {
+   "w": "stand",
+   "t": 18.56,
+   "e": 18.8
+  },
+  {
+   "w": "die",
+   "t": 18.84,
+   "e": 18.88
+  },
+  {
+   "w": "Sankt-Pauls-Kathedrale.",
+   "t": 18.96,
+   "e": 20.295
+  },
+  {
+   "w": "Auch",
+   "t": 20.495,
+   "e": 20.635
+  },
+  {
+   "w": "auf",
+   "t": 20.715,
+   "e": 20.875
+  },
+  {
+   "w": "ihr",
+   "t": 20.915,
+   "e": 21.035
+  },
+  {
+   "w": "Dach",
+   "t": 21.115,
+   "e": 21.355
+  },
+  {
+   "w": "fielen",
+   "t": 21.435,
+   "e": 21.675
+  },
+  {
+   "w": "Brandbomben.",
+   "t": 21.755,
+   "e": 22.5
+  },
+  {
+   "w": "Doch",
+   "t": 22.72,
+   "e": 22.86
+  },
+  {
+   "w": "freiwillige",
+   "t": 22.98,
+   "e": 23.42
+  },
+  {
+   "w": "Helfer",
+   "t": 23.5,
+   "e": 23.9
+  },
+  {
+   "w": "kämpften",
+   "t": 23.94,
+   "e": 24.38
+  },
+  {
+   "w": "darum,",
+   "t": 24.46,
+   "e": 24.94
+  },
+  {
+   "w": "das",
+   "t": 25.02,
+   "e": 25.1
+  },
+  {
+   "w": "Gebäude",
+   "t": 25.18,
+   "e": 25.58
+  },
+  {
+   "w": "vor",
+   "t": 25.66,
+   "e": 25.74
+  },
+  {
+   "w": "dem",
+   "t": 25.82,
+   "e": 25.9
+  },
+  {
+   "w": "Feuer",
+   "t": 25.98,
+   "e": 26.3
+  },
+  {
+   "w": "zu",
+   "t": 26.38,
+   "e": 26.46
+  },
+  {
+   "w": "retten.",
+   "t": 26.54,
+   "e": 26.9
+  },
+  {
+   "w": "Während",
+   "t": 27.15,
+   "e": 27.425
+  },
+  {
+   "w": "ringsherum",
+   "t": 27.465,
+   "e": 28.065
+  },
+  {
+   "w": "Häuser",
+   "t": 28.145,
+   "e": 28.465
+  },
+  {
+   "w": "abbrannten,",
+   "t": 28.545,
+   "e": 29.345
+  },
+  {
+   "w": "blieb",
+   "t": 29.425,
+   "e": 29.585
+  },
+  {
+   "w": "die",
+   "t": 29.625,
+   "e": 29.665
+  },
+  {
+   "w": "gewaltige",
+   "t": 29.745,
+   "e": 30.305
+  },
+  {
+   "w": "Kuppel",
+   "t": 30.465,
+   "e": 30.785
+  },
+  {
+   "w": "sichtbar.",
+   "t": 30.865,
+   "e": 31.435
+  },
+  {
+   "w": "Ein",
+   "t": 31.615,
+   "e": 31.73
+  },
+  {
+   "w": "Fotograf",
+   "t": 31.77,
+   "e": 32.37
+  },
+  {
+   "w": "namens",
+   "t": 32.45,
+   "e": 32.85
+  },
+  {
+   "w": "Herbert",
+   "t": 32.93,
+   "e": 33.25
+  },
+  {
+   "w": "Mason",
+   "t": 33.33,
+   "e": 33.81
+  },
+  {
+   "w": "hielt",
+   "t": 33.89,
+   "e": 34.13
+  },
+  {
+   "w": "diesen",
+   "t": 34.17,
+   "e": 34.45
+  },
+  {
+   "w": "Moment",
+   "t": 34.65,
+   "e": 34.85
+  },
+  {
+   "w": "für",
+   "t": 34.93,
+   "e": 35.01
+  },
+  {
+   "w": "die",
+   "t": 35.09,
+   "e": 35.17
+  },
+  {
+   "w": "Ewigkeit",
+   "t": 35.25,
+   "e": 35.81
+  },
+  {
+   "w": "fest.",
+   "t": 36.01,
+   "e": 36.235
+  },
+  {
+   "w": "Seine",
+   "t": 36.435,
+   "e": 36.66
+  },
+  {
+   "w": "Aufnahme",
+   "t": 36.74,
+   "e": 37.22
+  },
+  {
+   "w": "wurde",
+   "t": 37.38,
+   "e": 37.54
+  },
+  {
+   "w": "zu",
+   "t": 37.62,
+   "e": 37.7
+  },
+  {
+   "w": "einem",
+   "t": 37.74,
+   "e": 37.94
+  },
+  {
+   "w": "Symbol",
+   "t": 38.02,
+   "e": 38.5
+  },
+  {
+   "w": "des",
+   "t": 38.62,
+   "e": 38.74
+  },
+  {
+   "w": "britischen",
+   "t": 38.86,
+   "e": 39.22
+  },
+  {
+   "w": "Durchhaltewillens.",
+   "t": 39.3,
+   "e": 40.385
+  }
+ ]
+}
