@@ -1,0 +1,289 @@
+{
+ "akte": {
+  "motiv": "OV „Ruine“, Kopie",
+  "datum": "1982",
+  "urheber": "MfS Dresden-Stadt",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1982-OV-Ruine-des-MfS-der-DDR-Titelseite.jpg",
+  "file": "xx2_5",
+  "grade": {
+   "width": 1450,
+   "pal": "papier",
+   "gamma": 0.82,
+   "contrast": 1.04,
+   "local": 0.16,
+   "mask": "akte.png",
+   "spot": [
+    0.23,
+    0.29,
+    0.86,
+    0.49
+   ],
+   "crop": [
+    0,
+    0.05,
+    1,
+    0.95
+   ]
+  }
+ },
+ "regal": {
+  "motiv": "Stasi-Unterlagen-Archiv Berlin",
+  "datum": "2018",
+  "urheber": "Maximilian Schönherr",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Archivalien_im_Depot_der_Stasiunterlagenbeh%C3%B6rde_7_%E2%80%93_360%C2%B0_Foto.jpg",
+  "file": "f10",
+  "grade": {
+   "width": 2304,
+   "pal": "glut",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "kartons": {
+  "motiv": "Stasi-Unterlagen-Archiv Berlin",
+  "datum": "2018",
+  "urheber": "Maximilian Schönherr",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Archivalien_im_Depot_der_Stasiunterlagenbeh%C3%B6rde_11_%E2%80%93_360%C2%B0_Foto.jpg",
+  "file": "f5",
+  "grade": {
+   "width": 2232,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "gang": {
+  "motiv": "Stasi-Unterlagen-Archiv Berlin",
+  "datum": "2018",
+  "urheber": "Maximilian Schönherr",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Archivalien_im_Depot_der_Stasiunterlagenbeh%C3%B6rde_6_%E2%80%93_360%C2%B0_Foto.jpg",
+  "file": "gang",
+  "grade": {
+   "width": 2000,
+   "pal": "dunkel",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "magazin": {
+  "motiv": "IM-Akten, Berlin",
+  "datum": "2016",
+  "urheber": "Dr. Hubertus Knabe",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Roland_Jahn_mit_IM-Akten_20160429.jpg",
+  "file": "magazin",
+  "grade": {
+   "width": 1850,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.12,
+   "local": 0.16
+  }
+ },
+ "bogen": {
+  "motiv": "Personenkontrolle, MfS",
+  "datum": "1981",
+  "urheber": "Goesseln",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%C3%9Cbersichtsbogen_zur_operativen_Personenkontrolle_1981.jpg",
+  "file": "oben",
+  "grade": {
+   "width": 1780,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.04,
+   "local": 0.16
+  }
+ },
+ "bericht": {
+  "motiv": "OV „Ausweg“, Eröffnungsbericht",
+  "datum": "14.12.1981",
+  "urheber": "Vtg",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Erste_Seite_des_Eroefnungsberichtes_des_OV_Aushang_01.jpg",
+  "file": "c3_18",
+  "grade": {
+   "width": 1560,
+   "pal": "papier",
+   "gamma": 2.2,
+   "contrast": 1.05,
+   "local": 0.16,
+   "clip": [
+    6,
+    99
+   ]
+  }
+ },
+ "kamera": {
+  "motiv": "Stasi-Kamera, Museumsfoto",
+  "datum": "2008",
+  "urheber": "Appaloosa",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:GDR_Stasi_Camera.jpg",
+  "file": "de36",
+  "grade": {
+   "width": 1740,
+   "pal": "papier",
+   "gamma": 0.84,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "ton": {
+  "motiv": "MfS-Telefonüberwachung, Museumsfoto",
+  "datum": "2006",
+  "urheber": "Appaloosa",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:GDR_Stasi_TA_Telefonabh.jpg",
+  "file": "de33",
+  "grade": {
+   "width": 1600,
+   "pal": "glut",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "zentrale": {
+  "motiv": "Ehem. MfS-Zentrale, Berlin",
+  "datum": "Jan. 1990",
+  "urheber": "Bundesarchiv, Bild 183-1990-0116-031 / Rainer Mittelstädt",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0116-031%2C_Berlin%2C_Stasi-Zentrale_Ruschestra%C3%9Fe.jpg",
+  "file": "xx0_11",
+  "grade": {
+   "width": 1610,
+   "pal": "dunkel",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "leipzig": {
+  "motiv": "Montagsdemo Leipzig",
+  "datum": "23.10.1989",
+  "urheber": "Bundesarchiv, Bild 183-1989-1023-022 / Friedrich Gahlbeck",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1023-022%2C_Leipzig%2C_Montagsdemonstration.jpg",
+  "file": "r0",
+  "grade": {
+   "width": 1620,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "erfurt": {
+  "motiv": "Bezirksarchiv Erfurt",
+  "datum": "04.12.1989",
+  "urheber": "Bundesarchiv, Bild 183-1989-1204-023 / Heinz Hirndorf",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1204-023%2C_Erfurt%2C_Bezirks-Archiv_des_Ministeriums_f%C3%BCr_Staatssicherheit.jpg",
+  "file": "xx0_0",
+  "grade": {
+   "width": 1620,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "protest": {
+  "motiv": "Protest in Berlin",
+  "datum": "16.01.1990",
+  "urheber": "Bundesarchiv, Bild 183-1990-0116-013 / Thomas Uhlemann",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0116-013%2C_Berlin%2C_St%C3%BCrmung_Stasi-Zentrale.jpg",
+  "file": "en6",
+  "grade": {
+   "width": 1620,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "besetzung": {
+  "motiv": "Besetzung, Berlin",
+  "datum": "05.09.1990",
+  "urheber": "Bundesarchiv, Bild 183-1990-0905-029 / Uhlemann, Thomas",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0905-029%2C_Berlin%2C_Besetzer_der_Stasi-Zentrale_Normannenstrasse.jpg",
+  "file": "xx0_20",
+  "grade": {
+   "width": 1620,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "schredder": {
+  "motiv": "Aktenvernichter, Runde Ecke Leipzig",
+  "datum": "2007",
+  "urheber": "Hajotthu",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Runde_Ecke_Schredder.JPG",
+  "file": "xx1_0",
+  "grade": {
+   "width": 1980,
+   "pal": "glut",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16
+  }
+ },
+ "lesen": {
+  "motiv": "Symbolbild · Lesesaal Berlin",
+  "datum": "09.09.1985",
+  "urheber": "Bundesarchiv, Bild 183-1985-0909-017 / Gabriele Senft",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0909-017%2C_Berlin%2C_Staatsbibliothek%2C_Lesesaal.jpg",
+  "file": "rlf_32",
+  "grade": {
+   "width": 1650,
+   "pal": "papier",
+   "gamma": 1,
+   "contrast": 1.07,
+   "local": 0.16,
+   "crop": [
+    0.01,
+    0.01,
+    0.99,
+    0.94
+   ]
+  }
+ },
+ "gesetz": {
+  "motiv": "§ 13 Abs. 3 StUG · Neusatz",
+  "datum": "aktuelle Fassung",
+  "urheber": "Redline Studio",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "quelle": "https://www.gesetze-im-internet.de/stug/__13.html"
+ }
+}

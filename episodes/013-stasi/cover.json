@@ -1,0 +1,8 @@
+{
+ "titel":["DIE GEHEIMEN","STASI-AKTEN"],
+ "rollen":["info","conflict"],
+ "bild":"akte",
+ "kulisse":"regal",
+ "figur":{"x":121,"y":114,"w":649,"dreh":-10,"schultern":false},
+ "nachweis":"MfS Dresden-Stadt · M. Schönherr · CC BY-SA 4.0 · bearbeitet"
+}

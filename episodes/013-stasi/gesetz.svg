@@ -1,0 +1,23 @@
+<svg width="1500" height="1850" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1500" height="1850" fill="#efe6d4"/>
+ <g fill="#251416">
+  <g font-family="DejaVu Sans Mono" font-size="38" letter-spacing="3">
+   <text x="115" y="146" fill="#86101b">NEUSATZ   /   AKTUELLE FASSUNG</text>
+   <text x="115" y="1320">STASI-UNTERLAGEN-GESETZ</text>
+  </g>
+  <g font-family="Liberation Serif">
+   <text font-weight="bold" font-size="158" x="106" y="375">§ 13</text>
+   <g font-size="77" font-weight="bold">
+    <text x="115" y="525">Recht von Betroffenen und</text>
+    <text x="115" y="611">Dritten auf Auskunft, Einsicht</text>
+    <text x="115" y="697">und Herausgabe</text>
+   </g>
+   <g font-size="74">
+    <text x="115" y="872">(3) Dem Betroffenen ist auf Antrag</text>
+    <text x="115" y="965">Einsicht in die zu seiner Person</text>
+    <text x="115" y="1058">vorhandenen und erschlossenen</text>
+    <text x="115" y="1151">Unterlagen zu gewähren.</text>
+   </g>
+  </g>
+ </g>
+</svg>
