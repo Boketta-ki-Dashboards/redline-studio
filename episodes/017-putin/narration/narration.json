@@ -1,0 +1,75 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Russland begann diesen Silvestertag mit Jelzin.",
+   "spoken": "Russland begann diesen Silvestertag mit Jelzin.",
+   "a": 0.0,
+   "b": 3.015,
+   "gap": 0.02
+  },
+  {
+   "text": "Und beendete ihn mit Putin.",
+   "spoken": "Und beendete ihn mit Putin.",
+   "a": 3.48,
+   "b": 5.55,
+   "gap": 0.02
+  },
+  {
+   "text": "Heute vor 27 Jahren überraschte Boris Jelzin sein ganzes Land.",
+   "spoken": "Heute vor siebenundzwanzig Jahren überraschte Boris Jelzin sein ganzes Land.",
+   "a": 6.42,
+   "b": 11.23,
+   "gap": 0.1
+  },
+  {
+   "text": "Während sich Millionen auf den Jahreswechsel vorbereiteten, erschien er im Fernsehen.",
+   "spoken": "Während sich Millionen auf den Jahreswechsel vorbereiteten, erschien er im Fernsehen.",
+   "a": 11.815,
+   "b": 16.445,
+   "gap": 0.2
+  },
+  {
+   "text": "Doch statt einer gewöhnlichen Neujahrsansprache verkündete er seinen Rücktritt.",
+   "spoken": "Doch statt einer gewöhnlichen Neujahrsansprache verkündete er seinen Rücktritt.",
+   "a": 16.99,
+   "b": 21.305,
+   "gap": 0.15
+  },
+  {
+   "text": "Sein Nachfolger war wenige Monate zuvor international noch kaum bekannt.",
+   "spoken": "Sein Nachfolger war wenige Monate zuvor international noch kaum bekannt.",
+   "a": 21.92,
+   "b": 26.44,
+   "gap": 0.2
+  },
+  {
+   "text": "Wladimir Putin.",
+   "spoken": "Wladimir Putin.",
+   "a": 26.925,
+   "b": 28.185,
+   "gap": 0.15
+  },
+  {
+   "text": "Der ehemalige Geheimdienstoffizier war erst im August Ministerpräsident geworden.",
+   "spoken": "Der ehemalige Geheimdienstoffizier war erst im August Ministerpräsident geworden.",
+   "a": 28.785,
+   "b": 33.4,
+   "gap": 0.15
+  },
+  {
+   "text": "Nun übernahm er kommissarisch das Präsidentenamt.",
+   "spoken": "Nun übernahm er kommissarisch das Präsidentenamt.",
+   "a": 33.86,
+   "b": 36.805,
+   "gap": 0.2
+  },
+  {
+   "text": "Und als Russland das Jahr 2000 begrüßte, hielt bereits Putin die Neujahrsansprache.",
+   "spoken": "Und als Russland das Jahr zweitausend begrüßte, hielt bereits Putin die Neujahrsansprache.",
+   "a": 37.335,
+   "b": 42.85,
+   "gap": 0.2
+  }
+ ]
+}
