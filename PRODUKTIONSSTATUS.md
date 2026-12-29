@@ -7,7 +7,7 @@ Branch `claude/exciting-goldberg-7cjlb2`. Fortsetzen: erste offene Zeile nehmen,
 | 013 | London 29.12.1940 (45,9 s, Upload 29.12.) | episodes/013-london | da | fertig | fertig | fertig | fertig, geprüft: [Lauf](https://github.com/Boketta-ki-Dashboards/redline-studio/actions/runs/52526124883), Artefakt 18147660614 | hochladen (Auftraggeber) |
 | 014 | Gründung der UdSSR (48,4 s, Upload 30.12.) | episodes/014-udssr | da | fertig | fertig | fertig | fertig, geprüft: [Lauf](https://github.com/Boketta-ki-Dashboards/redline-studio/actions/runs/52526136956), Artefakt 18147960261 | hochladen (Auftraggeber) |
 | 015 | Saddams letzte Stunden (47,6 s, Upload 30.12.) | episodes/015-saddam | da | fertig | fertig | fertig | fertig, geprüft: [Lauf](https://github.com/Boketta-ki-Dashboards/redline-studio/actions/runs/52531401263), Artefakt 18149053973 | hochladen (Auftraggeber) |
-| 016 | Das Land, das verschwand | Karte erzeugt, Fotos offen | fertig | fertig, gesichert (narration/take) | offen | offen | offen | Fotos, Szenen, Dokumente |
+| 016 | Das Land, das verschwand (31,9 s, Upload 31.12.) | episodes/016-tschechoslowakei | da | fertig | fertig, gesichert | fertig | Render gestartet | Ergebnis prüfen |
 | 017 | Jelzin und Putin (44,3 s, Upload 31.12.) | episodes/017-putin | offen | fertig | fertig, gesichert (narration/take) | offen | offen | Fotos, Szenen, Dokumente |
 | 018 | Euro-Bargeld (45 s, Upload 01.01.) | | offen | Vorlage im Auftrag | offen | offen | offen | Bilder |
 

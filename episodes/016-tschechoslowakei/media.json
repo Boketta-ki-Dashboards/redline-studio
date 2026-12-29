@@ -1,0 +1,151 @@
+{
+ "klaus": {
+  "motiv": "Václav Klaus zu Gast beim Freiburger Oberbürgermeister",
+  "datum": "Juli 1992",
+  "urheber": "Marlis Decker, Landesarchiv Baden-Württemberg",
+  "urheberOriginal": "Marlis Decker",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 140 Nr. 12399 / Fotograf: Marlis Decker",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_V%C3%A1clav_Klaus,_Premierminister_der_Tschechoslowakei,_zu_Gast_bei_Oberb%C3%BCrgermeister_Rolf_B%C3%B6hme_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._12399.jpeg",
+  "datei": "Freiburg im Breisgau- Václav Klaus, Premierminister der Tschechoslowakei, zu Gast bei Oberbürgermeister Rolf Böhme - LABW - Staatsarchiv Freiburg W 140 Nr. 12399.jpeg",
+  "credit": "This image was catalogued by Staatsarchiv Freiburg of the Landesarchiv Baden-Württemberg under ID: W 140 Nr. 12399.",
+  "file": "klaus",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1000,
+   "local": 0.2
+  }
+ },
+ "meciar": {
+  "motiv": "Vladimír Mečiar und Jacques Delors in Brüssel",
+  "datum": "24. Februar 1993",
+  "urheber": "Europäische Gemeinschaften, Audiovisueller Dienst",
+  "urheberOriginal": "European Communities (Audiovisual Service)",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "© European Union, 2026",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vladim%C3%ADr_Me%C4%8Diar_and_Jacques_Delors.png",
+  "datei": "Vladimír Mečiar and Jacques Delors.png",
+  "credit": "Visite de Vladimír Mečiar, Premier ministre slovaque et président de la république Slovaque faisant function, à la CCE",
+  "file": "meciar",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1200
+  }
+ },
+ "fs": {
+  "motiv": "Gebäude der früheren Föderalversammlung in Prag",
+  "datum": "August 2010",
+  "urheber": "High Contrast",
+  "urheberOriginal": "High Contrast",
+  "lizenz": "CC BY 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Feder%C3%A1ln%C3%AD_shrom%C3%A1%C5%BEd%C4%9Bn%C3%AD,_2010.jpg",
+  "datei": "Federální shromáždění, 2010.jpg",
+  "credit": "Own work",
+  "file": "fs",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1600
+  }
+ },
+ "zeitung": {
+  "motiv": "Fernsehprogramm der Zeitung Rudé právo",
+  "datum": "31. Dezember 1992",
+  "urheber": "Rudé právo",
+  "urheberOriginal": "Unknown authorUnknown author",
+  "lizenz": "Public domain",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Rud%C3%A9_pr%C3%A1vo,_31._prosince_1992,_TV_program.jpg",
+  "datei": "Rudé právo, 31. prosince 1992, TV program.jpg",
+  "credit": "Rudé právo",
+  "file": "zeitung",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.0,
+   "width": 960
+  }
+ },
+ "bratislava": {
+  "motiv": "Altstadt von Bratislava mit Michaelerturm",
+  "datum": "Juli 1993",
+  "urheber": "Smiley.toerist",
+  "urheberOriginal": "Smiley.toerist",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bratislava_stad_1993.jpg",
+  "datei": "Bratislava stad 1993.jpg",
+  "credit": "Own work",
+  "file": "bratislava",
+  "grade": {
+   "pal": "papier",
+   "contrast": 1.3,
+   "gamma": 1.1,
+   "width": 1100
+  }
+ },
+ "portrait": {
+  "motiv": "Václav Havel, Prager Burg",
+  "datum": "Juli 1990",
+  "urheber": "Fortepan / Zoltán Szalay",
+  "urheberOriginal": "Fortepan/Szalay Zoltán",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Havel_in_1990_portrait.jpg",
+  "datei": "Václav Havel in 1990 portrait.jpg",
+  "credit": "FOTO:Fortepan — ID 138489: Adományozó/Donor: Szalay Zoltán.",
+  "file": "h90"
+ },
+ "fahnen": {
+  "motiv": "Demonstranten mit Fahnen in Prag",
+  "datum": "November 1989",
+  "urheber": "Robbie Ian Morrison",
+  "urheberOriginal": "RobbieIanMorrison",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_two_individuals_waving_flags.jpg",
+  "datei": "1989 November Prague Velvet Revolution two individuals waving flags.jpg",
+  "credit": "Own work",
+  "file": "flags"
+ },
+ "menge": {
+  "motiv": "Kundgebung in Prag",
+  "datum": "November 1989",
+  "urheber": "Robbie Ian Morrison",
+  "urheberOriginal": "RobbieIanMorrison",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+  "nennung": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_protester_crowd_fingers_in_air_general_shot.jpg",
+  "datei": "1989 November Prague Velvet Revolution protester crowd fingers in air general shot.jpg",
+  "credit": "Own work",
+  "file": "fing"
+ },
+ "titel": {
+  "motiv": "Montage: Karte, Uhr kurz vor zwölf und Flagge der Tschechoslowakei",
+  "datum": "2026",
+  "urheber": "Redline Studio, Grundkarte Natural Earth",
+  "urheberOriginal": "",
+  "lizenz": "Eigene Grafik",
+  "lizenzUrl": "",
+  "nennung": "",
+  "quelle": "https://www.naturalearthdata.com/",
+  "datei": "",
+  "credit": "",
+  "w": 1500,
+  "h": 1100
+ }
+}
