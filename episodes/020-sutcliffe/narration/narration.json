@@ -16,66 +16,80 @@
    "gap": 0.02
   },
   {
+   "text": "Darin saß ein Mann mit einer Frau, die er kurz zuvor mitgenommen hatte.",
+   "spoken": "Darin saß ein Mann mit einer Frau, die er kurz zuvor mitgenommen hatte.",
+   "a": 9.81,
+   "b": 13.845,
+   "gap": 0.15
+  },
+  {
    "text": "Der Mann am Steuer nannte einen falschen Namen.",
    "spoken": "Der Mann am Steuer nannte einen falschen Namen.",
-   "a": 9.615,
-   "b": 12.14,
+   "a": 14.755,
+   "b": 17.28,
    "gap": 0.15
   },
   {
    "text": "Und die Nummernschilder gehörten zu einem anderen Wagen.",
    "spoken": "Und die Nummernschilder gehörten zu einem anderen Wagen.",
-   "a": 12.72,
-   "b": 15.475,
+   "a": 17.86,
+   "b": 20.615,
    "gap": 0.15
   },
   {
    "text": "Deshalb wurde er festgenommen.",
    "spoken": "Deshalb wurde er festgenommen.",
-   "a": 15.98,
-   "b": 17.55,
+   "a": 21.12,
+   "b": 22.69,
    "gap": 0.25
   },
   {
    "text": "Tatsächlich war es Peter Sutcliffe, der sogenannte Yorkshire Ripper.",
    "spoken": "Tatsächlich war es Peter Sutcliffe, der sogenannte Yorkshire Ripper.",
-   "a": 18.24,
-   "b": 22.54,
+   "a": 23.38,
+   "b": 27.68,
    "gap": 0.2
   },
   {
    "text": "Dreizehn Frauen hatte er ermordet.",
    "spoken": "Dreizehn Frauen hatte er ermordet.",
-   "a": 23.105,
-   "b": 25.185,
+   "a": 28.245,
+   "b": 30.325,
    "gap": 0.2
   },
   {
    "text": "Neunmal hatte die Polizei ihn befragt und wieder gehen lassen.",
    "spoken": "Neunmal hatte die Polizei ihn befragt und wieder gehen lassen.",
-   "a": 25.72,
-   "b": 29.405,
+   "a": 30.86,
+   "b": 34.545,
    "gap": 0.3
   },
   {
    "text": "Am nächsten Tag fand sie nahe der Kontrollstelle einen versteckten Hammer.",
    "spoken": "Am nächsten Tag fand sie nahe der Kontrollstelle einen versteckten Hammer.",
-   "a": 30.02,
-   "b": 33.905,
+   "a": 35.16,
+   "b": 39.045,
    "gap": 0.15
   },
   {
    "text": "Dann gestand Sutcliffe.",
    "spoken": "Dann gestand Sutcliffe.",
-   "a": 34.48,
-   "b": 35.96,
+   "a": 39.62,
+   "b": 41.1,
+   "gap": 0.25
+  },
+  {
+   "text": "Im Mai 1981 wurde er zu lebenslanger Haft verurteilt.",
+   "spoken": "Im Mai neunzehnhunderteinundachtzig wurde er zu lebenslanger Haft verurteilt.",
+   "a": 41.82,
+   "b": 46.175,
    "gap": 0.25
   },
   {
    "text": "Eine riesige Fahndung, und am Ende entschied ein Nummernschild.",
    "spoken": "Eine riesige Fahndung, und am Ende entschied ein Nummernschild.",
-   "a": 36.465,
-   "b": 40.55,
+   "a": 46.925,
+   "b": 51.01,
    "gap": 0.1
   }
  ]

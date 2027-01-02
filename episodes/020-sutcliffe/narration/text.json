@@ -10,6 +10,11 @@
   "gap": 0.02
  },
  {
+  "text": "Darin saß ein Mann mit einer Frau, die er kurz zuvor mitgenommen hatte.",
+  "spoken": "Darin saß ein Mann mit einer Frau, die er kurz zuvor mitgenommen hatte.",
+  "gap": 0.15
+ },
+ {
   "text": "Der Mann am Steuer nannte einen falschen Namen.",
   "spoken": "Der Mann am Steuer nannte einen falschen Namen.",
   "gap": 0.15
@@ -47,6 +52,11 @@
  {
   "text": "Dann gestand Sutcliffe.",
   "spoken": "Dann gestand Sutcliffe.",
+  "gap": 0.25
+ },
+ {
+  "text": "Im Mai 1981 wurde er zu lebenslanger Haft verurteilt.",
+  "spoken": "Im Mai neunzehnhunderteinundachtzig wurde er zu lebenslanger Haft verurteilt.",
   "gap": 0.25
  },
  {
