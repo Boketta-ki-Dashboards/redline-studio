@@ -1,0 +1,82 @@
+{
+ "take": "take.mp3",
+ "sentences": [
+  {
+   "text": "Ein Kennzeichen verriet den Serienmörder.",
+   "spoken": "Ein Kennzeichen verriet den Serienmörder.",
+   "a": 0.0,
+   "b": 2.48,
+   "gap": 0.02
+  },
+  {
+   "text": "Heute vor 46 Jahren kontrollierten zwei Polizisten in Sheffield ein geparktes Auto.",
+   "spoken": "Heute vor sechsundvierzig Jahren kontrollierten zwei Polizisten in Sheffield ein geparktes Auto.",
+   "a": 3.34,
+   "b": 9.01,
+   "gap": 0.02
+  },
+  {
+   "text": "Der Mann am Steuer nannte einen falschen Namen.",
+   "spoken": "Der Mann am Steuer nannte einen falschen Namen.",
+   "a": 9.615,
+   "b": 12.14,
+   "gap": 0.15
+  },
+  {
+   "text": "Und die Nummernschilder gehörten zu einem anderen Wagen.",
+   "spoken": "Und die Nummernschilder gehörten zu einem anderen Wagen.",
+   "a": 12.72,
+   "b": 15.475,
+   "gap": 0.15
+  },
+  {
+   "text": "Deshalb wurde er festgenommen.",
+   "spoken": "Deshalb wurde er festgenommen.",
+   "a": 15.98,
+   "b": 17.55,
+   "gap": 0.25
+  },
+  {
+   "text": "Tatsächlich war es Peter Sutcliffe, der sogenannte Yorkshire Ripper.",
+   "spoken": "Tatsächlich war es Peter Sutcliffe, der sogenannte Yorkshire Ripper.",
+   "a": 18.24,
+   "b": 22.54,
+   "gap": 0.2
+  },
+  {
+   "text": "Dreizehn Frauen hatte er ermordet.",
+   "spoken": "Dreizehn Frauen hatte er ermordet.",
+   "a": 23.105,
+   "b": 25.185,
+   "gap": 0.2
+  },
+  {
+   "text": "Neunmal hatte die Polizei ihn befragt und wieder gehen lassen.",
+   "spoken": "Neunmal hatte die Polizei ihn befragt und wieder gehen lassen.",
+   "a": 25.72,
+   "b": 29.405,
+   "gap": 0.3
+  },
+  {
+   "text": "Am nächsten Tag fand sie nahe der Kontrollstelle einen versteckten Hammer.",
+   "spoken": "Am nächsten Tag fand sie nahe der Kontrollstelle einen versteckten Hammer.",
+   "a": 30.02,
+   "b": 33.905,
+   "gap": 0.15
+  },
+  {
+   "text": "Dann gestand Sutcliffe.",
+   "spoken": "Dann gestand Sutcliffe.",
+   "a": 34.48,
+   "b": 35.96,
+   "gap": 0.25
+  },
+  {
+   "text": "Eine riesige Fahndung, und am Ende entschied ein Nummernschild.",
+   "spoken": "Eine riesige Fahndung, und am Ende entschied ein Nummernschild.",
+   "a": 36.465,
+   "b": 40.55,
+   "gap": 0.1
+  }
+ ]
+}
