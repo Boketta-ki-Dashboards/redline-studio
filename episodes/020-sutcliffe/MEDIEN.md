@@ -1,0 +1,20 @@
+# Medien · Folge 020
+
+| Datei | Motiv | Datum | Urheber | Lizenz | Quelle |
+|---|---|---|---|---|---|
+| pc1 | Britischer Polizeiwagen Rover SD1 (Sammlerfahrzeug) | 2022 | Calreyn88 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1986_Rover_SD1_3500_Base_Police_Car.jpg) |
+| pc2 | Britischer Polizeiwagen Rover SD1 (Ausstellung) | 2025 | kitmasterbloke | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C307BYO_Rover_3500_SD1_Police_car.jpg) |
+| pc3 | Polizeiwagen Rover SD1 der West Midlands Police | um 1985 | West Midlands Police | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_Midlands_Police_Rover_SD_1_Traffic_Car_c.1985.jpg) |
+| pc4 | Polizeiwagen Rover SD1 der West Midlands Police | 1980er | West Midlands Police | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Day_118_-_West_Midlands_Police_-_Rover_SD1_3500_(13958225937).jpg) |
+| pc5 | Britischer Polizeiwagen Rover SD1 (Museum) | 2026 | kitmasterbloke | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C356YST_Rover_SD1_Police_car.jpg) |
+| grig | Blick über Sheffield | um 1970 | Victor Albert Grigas | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photography_by_Victor_Albert_Grigas_(1919-2017)_2_Loughborough_to_Sheffield_UK_circa_1970_00568_(48353464011).jpg) |
+| hosp | Abriss des Royal Hospital in Sheffield | 1981 | Nigel Thompson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sheffield_in_the_1980s_-_Royal_Hospital_being_demolished,_1981_-_geograph.org.uk_-_6882074.jpg) |
+| mid | Bahnhof Sheffield Midland | 1978 | Dr Neil Clifton | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sheffield_(Midland)_station_-_geograph.org.uk_-_510057.jpg) |
+| tins | Rangierbahnhof Tinsley in Sheffield | 1981 | Nigel Thompson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tinsley_Marshalling_Yard,_Sheffield,_1981_(geograph_6888732).jpg) |
+| street | Straße in Sheffield | 2010 | Terry Robinson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andover_Street,_Woodside,_Sheffield_-_geograph.org.uk_-_1762612.jpg) |
+| bail | Historische Postkarte des Old Bailey in London | um 1903 | Unbekannt | Gemeinfrei | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:London,_Central_Criminal_Court,_Old_Bailey._(NBY_442098).jpg) |
+| bail2 | Straße Old Bailey in London | 2022 | Nick-D | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_Bailey_October_2022.jpg) |
+| wagen | Freigestellter Polizeiwagen Rover SD1 (Symbolbild, Montage) | 1980er | West Midlands Police | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Day_118_-_West_Midlands_Police_-_Rover_SD1_3500_(13958225937).jpg) |
+| titel | Montage: Polizeiwagen (Symbolbild) vor Sheffield 1981 | 1980er | West Midlands Police; Hintergrund: Nigel Thompson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Day_118_-_West_Midlands_Police_-_Rover_SD1_3500_(13958225937).jpg) |
+
+Eigene Grafiken (Montage, Schrift, Schildchen) stammen von Redline Studio. Von Peter Sutcliffe, den Opfern, den Fahndungsplakaten und den Zeitungen jener Tage gibt es kein frei nutzbares Material, deshalb werden sie nicht gezeigt.
